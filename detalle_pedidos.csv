@@ -1,0 +1,3007 @@
+pedido_id,producto,cantidad,precio_unitario,total_producto
+2000,Hamburguesa BBQ,1,9.5,9.5
+2000,Limonada,3,2.5,7.5
+2001,Hamburguesa Doble,1,11.0,11.0
+2001,Lomo Saltado,1,13.25,13.25
+2001,Papas Supreme,3,6.0,18.0
+2001,Alitas BBQ,2,14.75,29.5
+2002,Pizza Hawaiana Mediana,3,15.0,45.0
+2002,Nachos Supremos,2,10.5,21.0
+2002,Alitas BBQ,3,14.75,44.25
+2002,Cola 1L,1,3.0,3.0
+2003,Limonada,1,2.5,2.5
+2003,Cola 1L,3,3.0,9.0
+2003,Brownie con Helado,3,5.5,16.5
+2004,Hamburguesa Doble,3,11.0,33.0
+2005,Nachos Supremos,1,10.5,10.5
+2005,Lomo Saltado,1,13.25,13.25
+2006,Brownie con Helado,2,5.5,11.0
+2006,Alitas BBQ,2,14.75,29.5
+2006,Cola 1L,1,3.0,3.0
+2006,Tacos Mixtos,2,12.0,24.0
+2006,Pizza Hawaiana Mediana,1,15.0,15.0
+2007,Pizza Pepperoni Familiar,1,18.5,18.5
+2007,Papas Supreme,2,6.0,12.0
+2007,Tacos Mixtos,2,12.0,24.0
+2007,Lomo Saltado,1,13.25,13.25
+2007,Ceviche Mixto,1,16.25,16.25
+2008,Encebollado,2,7.5,15.0
+2008,Hamburguesa Doble,3,11.0,33.0
+2008,Nachos Supremos,3,10.5,31.5
+2008,Brownie con Helado,2,5.5,11.0
+2008,Alitas BBQ,2,14.75,29.5
+2009,Hamburguesa Doble,1,11.0,11.0
+2010,Pizza Hawaiana Mediana,3,15.0,45.0
+2010,Ceviche Mixto,2,16.25,32.5
+2011,Lomo Saltado,2,13.25,26.5
+2011,Hamburguesa Doble,3,11.0,33.0
+2011,Pizza Hawaiana Mediana,1,15.0,15.0
+2012,Alitas BBQ,2,14.75,29.5
+2012,Brownie con Helado,3,5.5,16.5
+2012,Lomo Saltado,3,13.25,39.75
+2012,Ceviche Mixto,3,16.25,48.75
+2013,Hamburguesa BBQ,1,9.5,9.5
+2013,Pizza Pepperoni Familiar,3,18.5,55.5
+2013,Nachos Supremos,1,10.5,10.5
+2013,Pizza Hawaiana Mediana,3,15.0,45.0
+2013,Ceviche Mixto,1,16.25,16.25
+2014,Alitas BBQ,1,14.75,14.75
+2014,Encebollado,3,7.5,22.5
+2015,Hamburguesa Doble,2,11.0,22.0
+2016,Hamburguesa BBQ,3,9.5,28.5
+2016,Alitas BBQ,2,14.75,29.5
+2016,Brownie con Helado,1,5.5,5.5
+2016,Papas Supreme,3,6.0,18.0
+2016,Hamburguesa Doble,3,11.0,33.0
+2017,Nachos Supremos,1,10.5,10.5
+2017,Limonada,1,2.5,2.5
+2017,Encebollado,1,7.5,7.5
+2017,Ceviche Mixto,3,16.25,48.75
+2018,Hamburguesa Doble,3,11.0,33.0
+2018,Cola 1L,1,3.0,3.0
+2018,Ceviche Mixto,2,16.25,32.5
+2019,Alitas BBQ,3,14.75,44.25
+2019,Hamburguesa BBQ,1,9.5,9.5
+2020,Brownie con Helado,2,5.5,11.0
+2021,Encebollado,1,7.5,7.5
+2021,Papas Supreme,2,6.0,12.0
+2021,Nachos Supremos,3,10.5,31.5
+2022,Nachos Supremos,2,10.5,21.0
+2022,Alitas BBQ,2,14.75,29.5
+2022,Cola 1L,2,3.0,6.0
+2023,Encebollado,3,7.5,22.5
+2023,Brownie con Helado,3,5.5,16.5
+2024,Hamburguesa Doble,1,11.0,11.0
+2024,Brownie con Helado,1,5.5,5.5
+2024,Ceviche Mixto,1,16.25,16.25
+2025,Brownie con Helado,2,5.5,11.0
+2026,Encebollado,2,7.5,15.0
+2026,Nachos Supremos,2,10.5,21.0
+2026,Lomo Saltado,1,13.25,13.25
+2026,Hamburguesa BBQ,3,9.5,28.5
+2026,Limonada,2,2.5,5.0
+2027,Limonada,1,2.5,2.5
+2027,Hamburguesa BBQ,2,9.5,19.0
+2027,Ceviche Mixto,2,16.25,32.5
+2027,Hamburguesa Doble,2,11.0,22.0
+2028,Nachos Supremos,3,10.5,31.5
+2028,Limonada,1,2.5,2.5
+2028,Brownie con Helado,2,5.5,11.0
+2028,Ceviche Mixto,1,16.25,16.25
+2029,Cola 1L,2,3.0,6.0
+2030,Alitas BBQ,3,14.75,44.25
+2030,Pizza Hawaiana Mediana,3,15.0,45.0
+2030,Lomo Saltado,1,13.25,13.25
+2030,Pizza Pepperoni Familiar,2,18.5,37.0
+2031,Lomo Saltado,2,13.25,26.5
+2031,Limonada,2,2.5,5.0
+2032,Pizza Hawaiana Mediana,2,15.0,30.0
+2032,Limonada,3,2.5,7.5
+2033,Encebollado,2,7.5,15.0
+2034,Ceviche Mixto,2,16.25,32.5
+2034,Hamburguesa Doble,2,11.0,22.0
+2034,Pizza Hawaiana Mediana,1,15.0,15.0
+2035,Limonada,1,2.5,2.5
+2035,Alitas BBQ,1,14.75,14.75
+2035,Nachos Supremos,1,10.5,10.5
+2035,Pizza Pepperoni Familiar,3,18.5,55.5
+2035,Ceviche Mixto,2,16.25,32.5
+2036,Nachos Supremos,2,10.5,21.0
+2036,Tacos Mixtos,3,12.0,36.0
+2036,Encebollado,2,7.5,15.0
+2036,Ceviche Mixto,2,16.25,32.5
+2036,Brownie con Helado,2,5.5,11.0
+2037,Papas Supreme,1,6.0,6.0
+2037,Alitas BBQ,2,14.75,29.5
+2037,Pizza Hawaiana Mediana,1,15.0,15.0
+2037,Hamburguesa Doble,2,11.0,22.0
+2037,Brownie con Helado,1,5.5,5.5
+2038,Pizza Pepperoni Familiar,2,18.5,37.0
+2038,Alitas BBQ,1,14.75,14.75
+2039,Papas Supreme,2,6.0,12.0
+2039,Brownie con Helado,2,5.5,11.0
+2039,Ceviche Mixto,2,16.25,32.5
+2039,Hamburguesa Doble,2,11.0,22.0
+2039,Nachos Supremos,3,10.5,31.5
+2040,Encebollado,2,7.5,15.0
+2041,Encebollado,3,7.5,22.5
+2041,Pizza Hawaiana Mediana,1,15.0,15.0
+2042,Alitas BBQ,2,14.75,29.5
+2042,Nachos Supremos,1,10.5,10.5
+2042,Brownie con Helado,3,5.5,16.5
+2042,Lomo Saltado,1,13.25,13.25
+2043,Cola 1L,2,3.0,6.0
+2043,Lomo Saltado,3,13.25,39.75
+2043,Alitas BBQ,2,14.75,29.5
+2043,Hamburguesa BBQ,1,9.5,9.5
+2043,Papas Supreme,2,6.0,12.0
+2044,Tacos Mixtos,3,12.0,36.0
+2044,Pizza Hawaiana Mediana,1,15.0,15.0
+2044,Encebollado,3,7.5,22.5
+2045,Lomo Saltado,1,13.25,13.25
+2045,Limonada,1,2.5,2.5
+2045,Ceviche Mixto,3,16.25,48.75
+2046,Limonada,2,2.5,5.0
+2046,Alitas BBQ,2,14.75,29.5
+2046,Nachos Supremos,2,10.5,21.0
+2046,Brownie con Helado,1,5.5,5.5
+2047,Ceviche Mixto,3,16.25,48.75
+2047,Papas Supreme,2,6.0,12.0
+2047,Brownie con Helado,1,5.5,5.5
+2048,Tacos Mixtos,3,12.0,36.0
+2049,Encebollado,1,7.5,7.5
+2049,Cola 1L,1,3.0,3.0
+2050,Hamburguesa Doble,2,11.0,22.0
+2050,Limonada,1,2.5,2.5
+2050,Pizza Hawaiana Mediana,3,15.0,45.0
+2051,Papas Supreme,1,6.0,6.0
+2051,Cola 1L,1,3.0,3.0
+2051,Hamburguesa BBQ,3,9.5,28.5
+2051,Limonada,2,2.5,5.0
+2052,Lomo Saltado,2,13.25,26.5
+2053,Pizza Pepperoni Familiar,2,18.5,37.0
+2053,Cola 1L,1,3.0,3.0
+2053,Encebollado,3,7.5,22.5
+2054,Cola 1L,3,3.0,9.0
+2054,Pizza Hawaiana Mediana,3,15.0,45.0
+2055,Nachos Supremos,1,10.5,10.5
+2055,Ceviche Mixto,2,16.25,32.5
+2055,Alitas BBQ,2,14.75,29.5
+2056,Pizza Hawaiana Mediana,3,15.0,45.0
+2056,Lomo Saltado,2,13.25,26.5
+2056,Tacos Mixtos,3,12.0,36.0
+2056,Cola 1L,2,3.0,6.0
+2056,Alitas BBQ,1,14.75,14.75
+2057,Pizza Pepperoni Familiar,2,18.5,37.0
+2058,Papas Supreme,3,6.0,18.0
+2058,Encebollado,2,7.5,15.0
+2058,Alitas BBQ,1,14.75,14.75
+2058,Pizza Pepperoni Familiar,2,18.5,37.0
+2059,Cola 1L,3,3.0,9.0
+2059,Ceviche Mixto,1,16.25,16.25
+2060,Pizza Pepperoni Familiar,2,18.5,37.0
+2060,Alitas BBQ,1,14.75,14.75
+2060,Hamburguesa BBQ,1,9.5,9.5
+2060,Limonada,3,2.5,7.5
+2060,Nachos Supremos,1,10.5,10.5
+2061,Brownie con Helado,1,5.5,5.5
+2061,Tacos Mixtos,2,12.0,24.0
+2061,Nachos Supremos,3,10.5,31.5
+2061,Papas Supreme,1,6.0,6.0
+2062,Tacos Mixtos,3,12.0,36.0
+2063,Ceviche Mixto,3,16.25,48.75
+2064,Tacos Mixtos,2,12.0,24.0
+2064,Hamburguesa BBQ,1,9.5,9.5
+2064,Cola 1L,1,3.0,3.0
+2065,Ceviche Mixto,3,16.25,48.75
+2065,Limonada,2,2.5,5.0
+2065,Pizza Pepperoni Familiar,2,18.5,37.0
+2065,Alitas BBQ,1,14.75,14.75
+2066,Papas Supreme,3,6.0,18.0
+2066,Cola 1L,3,3.0,9.0
+2066,Brownie con Helado,3,5.5,16.5
+2066,Nachos Supremos,2,10.5,21.0
+2066,Pizza Pepperoni Familiar,1,18.5,18.5
+2067,Encebollado,2,7.5,15.0
+2067,Lomo Saltado,2,13.25,26.5
+2067,Tacos Mixtos,3,12.0,36.0
+2067,Hamburguesa BBQ,2,9.5,19.0
+2068,Lomo Saltado,1,13.25,13.25
+2068,Encebollado,2,7.5,15.0
+2068,Alitas BBQ,2,14.75,29.5
+2068,Hamburguesa Doble,1,11.0,11.0
+2068,Nachos Supremos,2,10.5,21.0
+2069,Alitas BBQ,1,14.75,14.75
+2069,Tacos Mixtos,2,12.0,24.0
+2069,Pizza Hawaiana Mediana,3,15.0,45.0
+2070,Papas Supreme,2,6.0,12.0
+2070,Encebollado,3,7.5,22.5
+2070,Ceviche Mixto,3,16.25,48.75
+2071,Pizza Hawaiana Mediana,2,15.0,30.0
+2071,Encebollado,1,7.5,7.5
+2071,Alitas BBQ,1,14.75,14.75
+2071,Tacos Mixtos,3,12.0,36.0
+2071,Hamburguesa Doble,3,11.0,33.0
+2072,Hamburguesa BBQ,3,9.5,28.5
+2073,Pizza Pepperoni Familiar,2,18.5,37.0
+2073,Tacos Mixtos,2,12.0,24.0
+2073,Nachos Supremos,1,10.5,10.5
+2073,Pizza Hawaiana Mediana,1,15.0,15.0
+2073,Alitas BBQ,2,14.75,29.5
+2074,Pizza Pepperoni Familiar,1,18.5,18.5
+2074,Lomo Saltado,2,13.25,26.5
+2075,Brownie con Helado,1,5.5,5.5
+2075,Tacos Mixtos,3,12.0,36.0
+2075,Cola 1L,3,3.0,9.0
+2075,Papas Supreme,2,6.0,12.0
+2076,Hamburguesa BBQ,2,9.5,19.0
+2076,Papas Supreme,3,6.0,18.0
+2076,Limonada,2,2.5,5.0
+2076,Pizza Hawaiana Mediana,3,15.0,45.0
+2077,Hamburguesa BBQ,1,9.5,9.5
+2077,Ceviche Mixto,2,16.25,32.5
+2078,Brownie con Helado,2,5.5,11.0
+2078,Hamburguesa BBQ,2,9.5,19.0
+2078,Limonada,3,2.5,7.5
+2078,Lomo Saltado,3,13.25,39.75
+2078,Pizza Pepperoni Familiar,1,18.5,18.5
+2079,Nachos Supremos,1,10.5,10.5
+2079,Ceviche Mixto,3,16.25,48.75
+2079,Encebollado,1,7.5,7.5
+2079,Hamburguesa BBQ,2,9.5,19.0
+2080,Hamburguesa Doble,2,11.0,22.0
+2081,Brownie con Helado,1,5.5,5.5
+2081,Hamburguesa BBQ,2,9.5,19.0
+2081,Ceviche Mixto,2,16.25,32.5
+2082,Brownie con Helado,2,5.5,11.0
+2083,Encebollado,2,7.5,15.0
+2083,Pizza Pepperoni Familiar,1,18.5,18.5
+2083,Papas Supreme,3,6.0,18.0
+2084,Alitas BBQ,2,14.75,29.5
+2084,Limonada,1,2.5,2.5
+2084,Pizza Pepperoni Familiar,2,18.5,37.0
+2085,Pizza Hawaiana Mediana,2,15.0,30.0
+2085,Limonada,1,2.5,2.5
+2086,Ceviche Mixto,3,16.25,48.75
+2086,Brownie con Helado,2,5.5,11.0
+2086,Pizza Pepperoni Familiar,2,18.5,37.0
+2087,Limonada,2,2.5,5.0
+2088,Limonada,2,2.5,5.0
+2088,Lomo Saltado,2,13.25,26.5
+2089,Pizza Pepperoni Familiar,3,18.5,55.5
+2089,Hamburguesa BBQ,2,9.5,19.0
+2089,Pizza Hawaiana Mediana,2,15.0,30.0
+2089,Hamburguesa Doble,2,11.0,22.0
+2090,Hamburguesa Doble,3,11.0,33.0
+2090,Pizza Hawaiana Mediana,1,15.0,15.0
+2090,Pizza Pepperoni Familiar,2,18.5,37.0
+2091,Hamburguesa BBQ,3,9.5,28.5
+2091,Limonada,2,2.5,5.0
+2091,Lomo Saltado,3,13.25,39.75
+2091,Pizza Hawaiana Mediana,2,15.0,30.0
+2092,Pizza Pepperoni Familiar,2,18.5,37.0
+2092,Tacos Mixtos,2,12.0,24.0
+2092,Nachos Supremos,3,10.5,31.5
+2092,Papas Supreme,1,6.0,6.0
+2093,Cola 1L,3,3.0,9.0
+2093,Nachos Supremos,3,10.5,31.5
+2093,Tacos Mixtos,3,12.0,36.0
+2093,Hamburguesa BBQ,1,9.5,9.5
+2094,Alitas BBQ,2,14.75,29.5
+2094,Pizza Hawaiana Mediana,1,15.0,15.0
+2094,Ceviche Mixto,3,16.25,48.75
+2094,Hamburguesa Doble,2,11.0,22.0
+2094,Nachos Supremos,3,10.5,31.5
+2095,Alitas BBQ,3,14.75,44.25
+2095,Cola 1L,3,3.0,9.0
+2095,Hamburguesa Doble,1,11.0,11.0
+2095,Papas Supreme,2,6.0,12.0
+2095,Encebollado,3,7.5,22.5
+2096,Hamburguesa BBQ,2,9.5,19.0
+2096,Tacos Mixtos,1,12.0,12.0
+2096,Limonada,2,2.5,5.0
+2096,Brownie con Helado,3,5.5,16.5
+2096,Cola 1L,3,3.0,9.0
+2097,Ceviche Mixto,3,16.25,48.75
+2097,Tacos Mixtos,3,12.0,36.0
+2098,Pizza Pepperoni Familiar,2,18.5,37.0
+2098,Ceviche Mixto,3,16.25,48.75
+2098,Alitas BBQ,3,14.75,44.25
+2099,Tacos Mixtos,2,12.0,24.0
+2099,Nachos Supremos,1,10.5,10.5
+2100,Papas Supreme,2,6.0,12.0
+2100,Nachos Supremos,3,10.5,31.5
+2101,Papas Supreme,3,6.0,18.0
+2101,Tacos Mixtos,3,12.0,36.0
+2101,Nachos Supremos,2,10.5,21.0
+2102,Papas Supreme,2,6.0,12.0
+2102,Hamburguesa Doble,1,11.0,11.0
+2102,Limonada,3,2.5,7.5
+2102,Pizza Pepperoni Familiar,3,18.5,55.5
+2102,Ceviche Mixto,3,16.25,48.75
+2103,Brownie con Helado,3,5.5,16.5
+2103,Papas Supreme,1,6.0,6.0
+2103,Lomo Saltado,3,13.25,39.75
+2103,Pizza Pepperoni Familiar,2,18.5,37.0
+2103,Hamburguesa BBQ,3,9.5,28.5
+2104,Hamburguesa Doble,3,11.0,33.0
+2104,Alitas BBQ,1,14.75,14.75
+2104,Brownie con Helado,3,5.5,16.5
+2105,Alitas BBQ,2,14.75,29.5
+2105,Pizza Pepperoni Familiar,3,18.5,55.5
+2106,Hamburguesa Doble,3,11.0,33.0
+2106,Pizza Pepperoni Familiar,3,18.5,55.5
+2107,Lomo Saltado,2,13.25,26.5
+2107,Cola 1L,2,3.0,6.0
+2107,Hamburguesa Doble,3,11.0,33.0
+2107,Alitas BBQ,1,14.75,14.75
+2108,Pizza Pepperoni Familiar,3,18.5,55.5
+2108,Ceviche Mixto,3,16.25,48.75
+2108,Alitas BBQ,1,14.75,14.75
+2109,Limonada,3,2.5,7.5
+2109,Hamburguesa BBQ,2,9.5,19.0
+2109,Pizza Pepperoni Familiar,2,18.5,37.0
+2110,Alitas BBQ,2,14.75,29.5
+2111,Encebollado,3,7.5,22.5
+2111,Cola 1L,3,3.0,9.0
+2112,Brownie con Helado,1,5.5,5.5
+2112,Nachos Supremos,3,10.5,31.5
+2112,Cola 1L,3,3.0,9.0
+2112,Hamburguesa Doble,1,11.0,11.0
+2113,Cola 1L,1,3.0,3.0
+2114,Limonada,2,2.5,5.0
+2114,Pizza Pepperoni Familiar,1,18.5,18.5
+2114,Encebollado,3,7.5,22.5
+2115,Tacos Mixtos,2,12.0,24.0
+2115,Encebollado,1,7.5,7.5
+2115,Lomo Saltado,3,13.25,39.75
+2115,Brownie con Helado,3,5.5,16.5
+2116,Encebollado,2,7.5,15.0
+2116,Nachos Supremos,2,10.5,21.0
+2116,Ceviche Mixto,1,16.25,16.25
+2116,Hamburguesa Doble,2,11.0,22.0
+2116,Cola 1L,1,3.0,3.0
+2117,Hamburguesa Doble,3,11.0,33.0
+2118,Hamburguesa Doble,3,11.0,33.0
+2118,Encebollado,3,7.5,22.5
+2118,Alitas BBQ,3,14.75,44.25
+2118,Limonada,1,2.5,2.5
+2118,Pizza Pepperoni Familiar,3,18.5,55.5
+2119,Hamburguesa Doble,2,11.0,22.0
+2119,Ceviche Mixto,1,16.25,16.25
+2119,Alitas BBQ,3,14.75,44.25
+2119,Hamburguesa BBQ,2,9.5,19.0
+2120,Pizza Pepperoni Familiar,2,18.5,37.0
+2120,Alitas BBQ,3,14.75,44.25
+2121,Hamburguesa Doble,2,11.0,22.0
+2121,Limonada,1,2.5,2.5
+2121,Papas Supreme,3,6.0,18.0
+2121,Ceviche Mixto,2,16.25,32.5
+2122,Hamburguesa Doble,2,11.0,22.0
+2122,Tacos Mixtos,1,12.0,12.0
+2122,Brownie con Helado,3,5.5,16.5
+2123,Lomo Saltado,3,13.25,39.75
+2123,Nachos Supremos,3,10.5,31.5
+2124,Ceviche Mixto,3,16.25,48.75
+2125,Lomo Saltado,3,13.25,39.75
+2125,Cola 1L,3,3.0,9.0
+2125,Ceviche Mixto,2,16.25,32.5
+2125,Pizza Pepperoni Familiar,1,18.5,18.5
+2125,Brownie con Helado,1,5.5,5.5
+2126,Alitas BBQ,1,14.75,14.75
+2126,Brownie con Helado,2,5.5,11.0
+2126,Encebollado,2,7.5,15.0
+2127,Lomo Saltado,2,13.25,26.5
+2128,Papas Supreme,1,6.0,6.0
+2128,Cola 1L,1,3.0,3.0
+2128,Pizza Pepperoni Familiar,3,18.5,55.5
+2128,Hamburguesa BBQ,1,9.5,9.5
+2128,Tacos Mixtos,3,12.0,36.0
+2129,Limonada,1,2.5,2.5
+2129,Tacos Mixtos,1,12.0,12.0
+2129,Pizza Pepperoni Familiar,2,18.5,37.0
+2129,Pizza Hawaiana Mediana,3,15.0,45.0
+2129,Encebollado,3,7.5,22.5
+2130,Brownie con Helado,3,5.5,16.5
+2131,Tacos Mixtos,1,12.0,12.0
+2131,Brownie con Helado,1,5.5,5.5
+2131,Alitas BBQ,1,14.75,14.75
+2131,Pizza Hawaiana Mediana,2,15.0,30.0
+2132,Limonada,3,2.5,7.5
+2133,Encebollado,1,7.5,7.5
+2133,Alitas BBQ,2,14.75,29.5
+2133,Lomo Saltado,2,13.25,26.5
+2134,Lomo Saltado,3,13.25,39.75
+2134,Tacos Mixtos,3,12.0,36.0
+2134,Encebollado,1,7.5,7.5
+2135,Tacos Mixtos,3,12.0,36.0
+2135,Pizza Hawaiana Mediana,3,15.0,45.0
+2135,Papas Supreme,1,6.0,6.0
+2135,Hamburguesa Doble,3,11.0,33.0
+2136,Brownie con Helado,3,5.5,16.5
+2136,Encebollado,2,7.5,15.0
+2136,Pizza Hawaiana Mediana,3,15.0,45.0
+2136,Lomo Saltado,2,13.25,26.5
+2137,Brownie con Helado,1,5.5,5.5
+2137,Tacos Mixtos,1,12.0,12.0
+2137,Encebollado,2,7.5,15.0
+2137,Pizza Hawaiana Mediana,1,15.0,15.0
+2138,Pizza Hawaiana Mediana,2,15.0,30.0
+2138,Ceviche Mixto,2,16.25,32.5
+2138,Limonada,2,2.5,5.0
+2138,Hamburguesa BBQ,2,9.5,19.0
+2139,Cola 1L,1,3.0,3.0
+2139,Pizza Hawaiana Mediana,3,15.0,45.0
+2139,Ceviche Mixto,1,16.25,16.25
+2140,Limonada,3,2.5,7.5
+2141,Tacos Mixtos,1,12.0,12.0
+2141,Hamburguesa Doble,2,11.0,22.0
+2141,Lomo Saltado,3,13.25,39.75
+2142,Papas Supreme,3,6.0,18.0
+2142,Ceviche Mixto,1,16.25,16.25
+2142,Pizza Hawaiana Mediana,2,15.0,30.0
+2143,Nachos Supremos,2,10.5,21.0
+2143,Hamburguesa BBQ,2,9.5,19.0
+2144,Encebollado,1,7.5,7.5
+2144,Limonada,1,2.5,2.5
+2144,Lomo Saltado,3,13.25,39.75
+2144,Brownie con Helado,1,5.5,5.5
+2145,Brownie con Helado,3,5.5,16.5
+2145,Nachos Supremos,1,10.5,10.5
+2145,Tacos Mixtos,3,12.0,36.0
+2146,Hamburguesa Doble,3,11.0,33.0
+2146,Brownie con Helado,3,5.5,16.5
+2147,Alitas BBQ,3,14.75,44.25
+2147,Papas Supreme,3,6.0,18.0
+2147,Ceviche Mixto,1,16.25,16.25
+2148,Encebollado,1,7.5,7.5
+2148,Lomo Saltado,2,13.25,26.5
+2148,Pizza Hawaiana Mediana,3,15.0,45.0
+2148,Cola 1L,3,3.0,9.0
+2149,Ceviche Mixto,2,16.25,32.5
+2149,Hamburguesa Doble,2,11.0,22.0
+2149,Lomo Saltado,2,13.25,26.5
+2149,Alitas BBQ,3,14.75,44.25
+2150,Hamburguesa Doble,2,11.0,22.0
+2150,Limonada,1,2.5,2.5
+2150,Hamburguesa BBQ,2,9.5,19.0
+2150,Cola 1L,1,3.0,3.0
+2151,Papas Supreme,3,6.0,18.0
+2151,Hamburguesa Doble,3,11.0,33.0
+2152,Hamburguesa BBQ,3,9.5,28.5
+2152,Encebollado,3,7.5,22.5
+2152,Ceviche Mixto,1,16.25,16.25
+2153,Papas Supreme,3,6.0,18.0
+2154,Hamburguesa Doble,3,11.0,33.0
+2154,Nachos Supremos,1,10.5,10.5
+2154,Papas Supreme,3,6.0,18.0
+2155,Encebollado,2,7.5,15.0
+2155,Tacos Mixtos,1,12.0,12.0
+2155,Nachos Supremos,1,10.5,10.5
+2155,Cola 1L,3,3.0,9.0
+2155,Hamburguesa BBQ,1,9.5,9.5
+2156,Alitas BBQ,2,14.75,29.5
+2156,Pizza Hawaiana Mediana,1,15.0,15.0
+2157,Pizza Hawaiana Mediana,1,15.0,15.0
+2157,Lomo Saltado,2,13.25,26.5
+2157,Papas Supreme,3,6.0,18.0
+2157,Limonada,3,2.5,7.5
+2158,Limonada,2,2.5,5.0
+2158,Pizza Hawaiana Mediana,2,15.0,30.0
+2158,Pizza Pepperoni Familiar,2,18.5,37.0
+2159,Cola 1L,1,3.0,3.0
+2159,Limonada,1,2.5,2.5
+2159,Pizza Hawaiana Mediana,1,15.0,15.0
+2159,Hamburguesa Doble,1,11.0,11.0
+2159,Nachos Supremos,1,10.5,10.5
+2160,Nachos Supremos,3,10.5,31.5
+2161,Alitas BBQ,2,14.75,29.5
+2161,Papas Supreme,3,6.0,18.0
+2162,Tacos Mixtos,1,12.0,12.0
+2163,Encebollado,3,7.5,22.5
+2163,Limonada,1,2.5,2.5
+2163,Tacos Mixtos,3,12.0,36.0
+2163,Lomo Saltado,1,13.25,13.25
+2163,Pizza Hawaiana Mediana,3,15.0,45.0
+2164,Lomo Saltado,1,13.25,13.25
+2164,Alitas BBQ,1,14.75,14.75
+2164,Hamburguesa Doble,1,11.0,11.0
+2165,Pizza Hawaiana Mediana,1,15.0,15.0
+2166,Pizza Pepperoni Familiar,2,18.5,37.0
+2166,Encebollado,3,7.5,22.5
+2167,Papas Supreme,3,6.0,18.0
+2168,Ceviche Mixto,1,16.25,16.25
+2168,Limonada,2,2.5,5.0
+2168,Encebollado,3,7.5,22.5
+2168,Lomo Saltado,2,13.25,26.5
+2169,Pizza Pepperoni Familiar,1,18.5,18.5
+2169,Pizza Hawaiana Mediana,2,15.0,30.0
+2169,Alitas BBQ,1,14.75,14.75
+2169,Encebollado,3,7.5,22.5
+2170,Tacos Mixtos,3,12.0,36.0
+2171,Brownie con Helado,1,5.5,5.5
+2172,Nachos Supremos,1,10.5,10.5
+2172,Alitas BBQ,1,14.75,14.75
+2172,Hamburguesa BBQ,1,9.5,9.5
+2172,Lomo Saltado,1,13.25,13.25
+2173,Brownie con Helado,3,5.5,16.5
+2173,Pizza Hawaiana Mediana,2,15.0,30.0
+2174,Limonada,1,2.5,2.5
+2174,Papas Supreme,2,6.0,12.0
+2174,Tacos Mixtos,2,12.0,24.0
+2174,Hamburguesa Doble,3,11.0,33.0
+2174,Brownie con Helado,3,5.5,16.5
+2175,Hamburguesa Doble,2,11.0,22.0
+2176,Pizza Pepperoni Familiar,2,18.5,37.0
+2177,Alitas BBQ,1,14.75,14.75
+2178,Papas Supreme,1,6.0,6.0
+2178,Encebollado,1,7.5,7.5
+2179,Hamburguesa BBQ,2,9.5,19.0
+2179,Pizza Pepperoni Familiar,1,18.5,18.5
+2179,Tacos Mixtos,2,12.0,24.0
+2179,Brownie con Helado,3,5.5,16.5
+2180,Pizza Hawaiana Mediana,2,15.0,30.0
+2180,Cola 1L,1,3.0,3.0
+2180,Nachos Supremos,2,10.5,21.0
+2181,Pizza Hawaiana Mediana,3,15.0,45.0
+2182,Nachos Supremos,3,10.5,31.5
+2183,Hamburguesa Doble,2,11.0,22.0
+2183,Cola 1L,2,3.0,6.0
+2183,Hamburguesa BBQ,3,9.5,28.5
+2183,Papas Supreme,1,6.0,6.0
+2184,Papas Supreme,1,6.0,6.0
+2184,Brownie con Helado,2,5.5,11.0
+2184,Pizza Hawaiana Mediana,3,15.0,45.0
+2184,Limonada,2,2.5,5.0
+2184,Ceviche Mixto,2,16.25,32.5
+2185,Pizza Pepperoni Familiar,2,18.5,37.0
+2185,Limonada,2,2.5,5.0
+2186,Papas Supreme,2,6.0,12.0
+2186,Cola 1L,1,3.0,3.0
+2186,Pizza Hawaiana Mediana,2,15.0,30.0
+2186,Hamburguesa Doble,3,11.0,33.0
+2187,Ceviche Mixto,1,16.25,16.25
+2187,Pizza Pepperoni Familiar,1,18.5,18.5
+2188,Ceviche Mixto,3,16.25,48.75
+2188,Lomo Saltado,3,13.25,39.75
+2189,Cola 1L,1,3.0,3.0
+2189,Encebollado,3,7.5,22.5
+2189,Nachos Supremos,1,10.5,10.5
+2190,Hamburguesa Doble,3,11.0,33.0
+2190,Lomo Saltado,3,13.25,39.75
+2190,Alitas BBQ,3,14.75,44.25
+2191,Ceviche Mixto,3,16.25,48.75
+2191,Alitas BBQ,3,14.75,44.25
+2191,Brownie con Helado,3,5.5,16.5
+2192,Encebollado,3,7.5,22.5
+2192,Limonada,3,2.5,7.5
+2192,Pizza Pepperoni Familiar,1,18.5,18.5
+2192,Papas Supreme,2,6.0,12.0
+2193,Brownie con Helado,1,5.5,5.5
+2193,Hamburguesa BBQ,2,9.5,19.0
+2193,Cola 1L,1,3.0,3.0
+2193,Tacos Mixtos,3,12.0,36.0
+2193,Pizza Hawaiana Mediana,2,15.0,30.0
+2194,Nachos Supremos,1,10.5,10.5
+2194,Alitas BBQ,1,14.75,14.75
+2194,Encebollado,1,7.5,7.5
+2194,Pizza Pepperoni Familiar,2,18.5,37.0
+2195,Hamburguesa Doble,3,11.0,33.0
+2195,Brownie con Helado,1,5.5,5.5
+2195,Hamburguesa BBQ,2,9.5,19.0
+2196,Tacos Mixtos,3,12.0,36.0
+2197,Lomo Saltado,3,13.25,39.75
+2197,Limonada,3,2.5,7.5
+2197,Nachos Supremos,2,10.5,21.0
+2198,Hamburguesa BBQ,2,9.5,19.0
+2198,Pizza Hawaiana Mediana,3,15.0,45.0
+2198,Tacos Mixtos,2,12.0,24.0
+2198,Cola 1L,3,3.0,9.0
+2198,Pizza Pepperoni Familiar,3,18.5,55.5
+2199,Alitas BBQ,2,14.75,29.5
+2200,Papas Supreme,2,6.0,12.0
+2200,Hamburguesa Doble,3,11.0,33.0
+2201,Pizza Hawaiana Mediana,3,15.0,45.0
+2202,Ceviche Mixto,2,16.25,32.5
+2203,Hamburguesa BBQ,2,9.5,19.0
+2203,Pizza Hawaiana Mediana,2,15.0,30.0
+2203,Encebollado,2,7.5,15.0
+2204,Papas Supreme,3,6.0,18.0
+2204,Pizza Pepperoni Familiar,1,18.5,18.5
+2204,Cola 1L,2,3.0,6.0
+2205,Pizza Hawaiana Mediana,2,15.0,30.0
+2205,Encebollado,3,7.5,22.5
+2205,Cola 1L,3,3.0,9.0
+2205,Hamburguesa Doble,3,11.0,33.0
+2205,Lomo Saltado,2,13.25,26.5
+2206,Pizza Pepperoni Familiar,3,18.5,55.5
+2206,Nachos Supremos,3,10.5,31.5
+2206,Hamburguesa Doble,2,11.0,22.0
+2207,Encebollado,2,7.5,15.0
+2208,Ceviche Mixto,2,16.25,32.5
+2208,Lomo Saltado,3,13.25,39.75
+2209,Pizza Pepperoni Familiar,1,18.5,18.5
+2210,Pizza Pepperoni Familiar,1,18.5,18.5
+2210,Cola 1L,2,3.0,6.0
+2210,Brownie con Helado,2,5.5,11.0
+2210,Papas Supreme,3,6.0,18.0
+2211,Hamburguesa BBQ,3,9.5,28.5
+2211,Limonada,3,2.5,7.5
+2211,Ceviche Mixto,3,16.25,48.75
+2211,Pizza Hawaiana Mediana,2,15.0,30.0
+2211,Encebollado,3,7.5,22.5
+2212,Alitas BBQ,3,14.75,44.25
+2212,Limonada,1,2.5,2.5
+2212,Nachos Supremos,1,10.5,10.5
+2212,Tacos Mixtos,1,12.0,12.0
+2212,Brownie con Helado,3,5.5,16.5
+2213,Alitas BBQ,1,14.75,14.75
+2213,Encebollado,2,7.5,15.0
+2213,Pizza Pepperoni Familiar,1,18.5,18.5
+2213,Nachos Supremos,1,10.5,10.5
+2213,Pizza Hawaiana Mediana,3,15.0,45.0
+2214,Ceviche Mixto,2,16.25,32.5
+2214,Hamburguesa Doble,1,11.0,11.0
+2214,Limonada,3,2.5,7.5
+2214,Cola 1L,3,3.0,9.0
+2214,Nachos Supremos,2,10.5,21.0
+2215,Ceviche Mixto,2,16.25,32.5
+2215,Hamburguesa Doble,3,11.0,33.0
+2215,Cola 1L,3,3.0,9.0
+2215,Limonada,3,2.5,7.5
+2216,Papas Supreme,1,6.0,6.0
+2216,Alitas BBQ,2,14.75,29.5
+2217,Hamburguesa BBQ,1,9.5,9.5
+2217,Nachos Supremos,3,10.5,31.5
+2218,Nachos Supremos,1,10.5,10.5
+2218,Brownie con Helado,3,5.5,16.5
+2218,Cola 1L,2,3.0,6.0
+2218,Pizza Pepperoni Familiar,2,18.5,37.0
+2219,Brownie con Helado,2,5.5,11.0
+2219,Nachos Supremos,3,10.5,31.5
+2219,Lomo Saltado,1,13.25,13.25
+2219,Limonada,2,2.5,5.0
+2219,Pizza Pepperoni Familiar,3,18.5,55.5
+2220,Cola 1L,1,3.0,3.0
+2220,Pizza Hawaiana Mediana,1,15.0,15.0
+2220,Limonada,2,2.5,5.0
+2220,Ceviche Mixto,3,16.25,48.75
+2221,Pizza Pepperoni Familiar,1,18.5,18.5
+2221,Encebollado,3,7.5,22.5
+2221,Cola 1L,1,3.0,3.0
+2222,Encebollado,1,7.5,7.5
+2222,Cola 1L,3,3.0,9.0
+2222,Pizza Pepperoni Familiar,1,18.5,18.5
+2222,Lomo Saltado,1,13.25,13.25
+2223,Nachos Supremos,1,10.5,10.5
+2223,Pizza Hawaiana Mediana,2,15.0,30.0
+2223,Alitas BBQ,3,14.75,44.25
+2223,Hamburguesa Doble,3,11.0,33.0
+2223,Tacos Mixtos,1,12.0,12.0
+2224,Pizza Hawaiana Mediana,3,15.0,45.0
+2224,Hamburguesa Doble,2,11.0,22.0
+2224,Limonada,2,2.5,5.0
+2225,Tacos Mixtos,1,12.0,12.0
+2225,Brownie con Helado,2,5.5,11.0
+2225,Ceviche Mixto,1,16.25,16.25
+2225,Encebollado,1,7.5,7.5
+2225,Hamburguesa BBQ,3,9.5,28.5
+2226,Pizza Hawaiana Mediana,2,15.0,30.0
+2226,Alitas BBQ,3,14.75,44.25
+2226,Hamburguesa BBQ,3,9.5,28.5
+2226,Nachos Supremos,1,10.5,10.5
+2226,Hamburguesa Doble,3,11.0,33.0
+2227,Tacos Mixtos,1,12.0,12.0
+2227,Encebollado,3,7.5,22.5
+2228,Brownie con Helado,1,5.5,5.5
+2228,Nachos Supremos,2,10.5,21.0
+2229,Nachos Supremos,2,10.5,21.0
+2229,Brownie con Helado,2,5.5,11.0
+2230,Nachos Supremos,2,10.5,21.0
+2231,Hamburguesa Doble,1,11.0,11.0
+2231,Hamburguesa BBQ,2,9.5,19.0
+2231,Brownie con Helado,3,5.5,16.5
+2232,Papas Supreme,1,6.0,6.0
+2232,Hamburguesa BBQ,3,9.5,28.5
+2232,Brownie con Helado,1,5.5,5.5
+2232,Cola 1L,1,3.0,3.0
+2232,Nachos Supremos,1,10.5,10.5
+2233,Papas Supreme,3,6.0,18.0
+2233,Hamburguesa BBQ,3,9.5,28.5
+2233,Ceviche Mixto,3,16.25,48.75
+2233,Brownie con Helado,2,5.5,11.0
+2234,Cola 1L,1,3.0,3.0
+2234,Encebollado,2,7.5,15.0
+2234,Hamburguesa BBQ,3,9.5,28.5
+2234,Papas Supreme,3,6.0,18.0
+2234,Pizza Hawaiana Mediana,1,15.0,15.0
+2235,Encebollado,3,7.5,22.5
+2235,Hamburguesa Doble,3,11.0,33.0
+2235,Lomo Saltado,3,13.25,39.75
+2235,Ceviche Mixto,3,16.25,48.75
+2235,Tacos Mixtos,1,12.0,12.0
+2236,Nachos Supremos,3,10.5,31.5
+2236,Pizza Hawaiana Mediana,1,15.0,15.0
+2236,Ceviche Mixto,3,16.25,48.75
+2236,Pizza Pepperoni Familiar,2,18.5,37.0
+2236,Encebollado,2,7.5,15.0
+2237,Lomo Saltado,2,13.25,26.5
+2237,Hamburguesa BBQ,2,9.5,19.0
+2237,Tacos Mixtos,2,12.0,24.0
+2237,Nachos Supremos,3,10.5,31.5
+2237,Cola 1L,2,3.0,6.0
+2238,Hamburguesa BBQ,2,9.5,19.0
+2239,Encebollado,2,7.5,15.0
+2239,Papas Supreme,3,6.0,18.0
+2239,Cola 1L,3,3.0,9.0
+2239,Nachos Supremos,1,10.5,10.5
+2240,Hamburguesa BBQ,1,9.5,9.5
+2241,Papas Supreme,3,6.0,18.0
+2241,Tacos Mixtos,1,12.0,12.0
+2241,Brownie con Helado,2,5.5,11.0
+2241,Alitas BBQ,2,14.75,29.5
+2241,Hamburguesa Doble,3,11.0,33.0
+2242,Encebollado,2,7.5,15.0
+2242,Papas Supreme,2,6.0,12.0
+2242,Lomo Saltado,3,13.25,39.75
+2242,Hamburguesa Doble,2,11.0,22.0
+2243,Hamburguesa Doble,2,11.0,22.0
+2243,Alitas BBQ,3,14.75,44.25
+2243,Pizza Hawaiana Mediana,3,15.0,45.0
+2244,Ceviche Mixto,1,16.25,16.25
+2244,Alitas BBQ,1,14.75,14.75
+2245,Tacos Mixtos,1,12.0,12.0
+2245,Lomo Saltado,3,13.25,39.75
+2245,Papas Supreme,2,6.0,12.0
+2245,Alitas BBQ,2,14.75,29.5
+2245,Brownie con Helado,1,5.5,5.5
+2246,Tacos Mixtos,3,12.0,36.0
+2246,Limonada,1,2.5,2.5
+2246,Pizza Pepperoni Familiar,2,18.5,37.0
+2246,Brownie con Helado,3,5.5,16.5
+2247,Limonada,2,2.5,5.0
+2247,Brownie con Helado,2,5.5,11.0
+2247,Tacos Mixtos,2,12.0,24.0
+2247,Ceviche Mixto,1,16.25,16.25
+2248,Lomo Saltado,3,13.25,39.75
+2248,Hamburguesa BBQ,3,9.5,28.5
+2248,Cola 1L,2,3.0,6.0
+2248,Nachos Supremos,2,10.5,21.0
+2249,Tacos Mixtos,2,12.0,24.0
+2249,Nachos Supremos,2,10.5,21.0
+2249,Brownie con Helado,1,5.5,5.5
+2250,Encebollado,3,7.5,22.5
+2251,Papas Supreme,2,6.0,12.0
+2251,Cola 1L,2,3.0,6.0
+2251,Encebollado,2,7.5,15.0
+2252,Pizza Hawaiana Mediana,2,15.0,30.0
+2253,Cola 1L,1,3.0,3.0
+2253,Hamburguesa BBQ,1,9.5,9.5
+2253,Brownie con Helado,1,5.5,5.5
+2253,Nachos Supremos,3,10.5,31.5
+2254,Encebollado,2,7.5,15.0
+2254,Nachos Supremos,2,10.5,21.0
+2254,Cola 1L,2,3.0,6.0
+2254,Limonada,3,2.5,7.5
+2254,Brownie con Helado,1,5.5,5.5
+2255,Brownie con Helado,2,5.5,11.0
+2255,Lomo Saltado,2,13.25,26.5
+2255,Alitas BBQ,3,14.75,44.25
+2255,Pizza Pepperoni Familiar,1,18.5,18.5
+2256,Nachos Supremos,3,10.5,31.5
+2256,Brownie con Helado,3,5.5,16.5
+2257,Lomo Saltado,1,13.25,13.25
+2257,Hamburguesa Doble,3,11.0,33.0
+2257,Tacos Mixtos,1,12.0,12.0
+2257,Pizza Pepperoni Familiar,1,18.5,18.5
+2257,Hamburguesa BBQ,1,9.5,9.5
+2258,Lomo Saltado,2,13.25,26.5
+2258,Limonada,1,2.5,2.5
+2258,Pizza Pepperoni Familiar,1,18.5,18.5
+2259,Hamburguesa Doble,2,11.0,22.0
+2260,Hamburguesa Doble,3,11.0,33.0
+2260,Tacos Mixtos,1,12.0,12.0
+2260,Pizza Pepperoni Familiar,1,18.5,18.5
+2261,Hamburguesa BBQ,2,9.5,19.0
+2261,Tacos Mixtos,1,12.0,12.0
+2261,Pizza Hawaiana Mediana,3,15.0,45.0
+2261,Hamburguesa Doble,3,11.0,33.0
+2261,Ceviche Mixto,2,16.25,32.5
+2262,Pizza Pepperoni Familiar,2,18.5,37.0
+2262,Limonada,2,2.5,5.0
+2263,Ceviche Mixto,1,16.25,16.25
+2263,Papas Supreme,1,6.0,6.0
+2263,Nachos Supremos,3,10.5,31.5
+2264,Cola 1L,3,3.0,9.0
+2265,Ceviche Mixto,1,16.25,16.25
+2266,Pizza Pepperoni Familiar,3,18.5,55.5
+2266,Tacos Mixtos,3,12.0,36.0
+2266,Hamburguesa Doble,1,11.0,11.0
+2267,Pizza Hawaiana Mediana,1,15.0,15.0
+2267,Hamburguesa Doble,1,11.0,11.0
+2267,Nachos Supremos,3,10.5,31.5
+2268,Limonada,1,2.5,2.5
+2268,Cola 1L,1,3.0,3.0
+2268,Encebollado,3,7.5,22.5
+2268,Pizza Hawaiana Mediana,2,15.0,30.0
+2269,Papas Supreme,1,6.0,6.0
+2269,Nachos Supremos,2,10.5,21.0
+2270,Hamburguesa Doble,1,11.0,11.0
+2270,Ceviche Mixto,3,16.25,48.75
+2270,Tacos Mixtos,2,12.0,24.0
+2271,Hamburguesa Doble,2,11.0,22.0
+2271,Alitas BBQ,1,14.75,14.75
+2272,Brownie con Helado,1,5.5,5.5
+2273,Papas Supreme,1,6.0,6.0
+2273,Hamburguesa BBQ,1,9.5,9.5
+2273,Tacos Mixtos,3,12.0,36.0
+2273,Nachos Supremos,3,10.5,31.5
+2273,Hamburguesa Doble,2,11.0,22.0
+2274,Nachos Supremos,2,10.5,21.0
+2275,Hamburguesa Doble,2,11.0,22.0
+2275,Ceviche Mixto,3,16.25,48.75
+2275,Pizza Hawaiana Mediana,3,15.0,45.0
+2275,Alitas BBQ,1,14.75,14.75
+2275,Encebollado,1,7.5,7.5
+2276,Papas Supreme,1,6.0,6.0
+2276,Hamburguesa BBQ,1,9.5,9.5
+2276,Lomo Saltado,3,13.25,39.75
+2276,Pizza Pepperoni Familiar,2,18.5,37.0
+2277,Limonada,1,2.5,2.5
+2277,Nachos Supremos,1,10.5,10.5
+2278,Alitas BBQ,1,14.75,14.75
+2278,Pizza Pepperoni Familiar,2,18.5,37.0
+2278,Lomo Saltado,3,13.25,39.75
+2278,Cola 1L,2,3.0,6.0
+2278,Brownie con Helado,3,5.5,16.5
+2279,Hamburguesa BBQ,1,9.5,9.5
+2280,Cola 1L,3,3.0,9.0
+2280,Alitas BBQ,2,14.75,29.5
+2280,Hamburguesa Doble,1,11.0,11.0
+2281,Ceviche Mixto,1,16.25,16.25
+2281,Cola 1L,3,3.0,9.0
+2281,Brownie con Helado,1,5.5,5.5
+2281,Hamburguesa Doble,2,11.0,22.0
+2281,Encebollado,2,7.5,15.0
+2282,Hamburguesa BBQ,1,9.5,9.5
+2282,Encebollado,2,7.5,15.0
+2282,Ceviche Mixto,1,16.25,16.25
+2282,Cola 1L,3,3.0,9.0
+2282,Papas Supreme,3,6.0,18.0
+2283,Pizza Pepperoni Familiar,3,18.5,55.5
+2283,Brownie con Helado,3,5.5,16.5
+2284,Hamburguesa BBQ,2,9.5,19.0
+2284,Encebollado,1,7.5,7.5
+2284,Lomo Saltado,1,13.25,13.25
+2285,Ceviche Mixto,2,16.25,32.5
+2285,Lomo Saltado,2,13.25,26.5
+2285,Hamburguesa Doble,1,11.0,11.0
+2286,Hamburguesa Doble,3,11.0,33.0
+2287,Pizza Pepperoni Familiar,3,18.5,55.5
+2287,Limonada,2,2.5,5.0
+2287,Nachos Supremos,1,10.5,10.5
+2287,Hamburguesa BBQ,3,9.5,28.5
+2287,Lomo Saltado,3,13.25,39.75
+2288,Limonada,1,2.5,2.5
+2288,Ceviche Mixto,1,16.25,16.25
+2289,Ceviche Mixto,1,16.25,16.25
+2289,Cola 1L,3,3.0,9.0
+2289,Hamburguesa BBQ,1,9.5,9.5
+2289,Limonada,2,2.5,5.0
+2289,Brownie con Helado,2,5.5,11.0
+2290,Papas Supreme,2,6.0,12.0
+2291,Pizza Pepperoni Familiar,1,18.5,18.5
+2291,Hamburguesa BBQ,1,9.5,9.5
+2292,Cola 1L,3,3.0,9.0
+2292,Limonada,1,2.5,2.5
+2292,Brownie con Helado,2,5.5,11.0
+2292,Papas Supreme,3,6.0,18.0
+2292,Ceviche Mixto,3,16.25,48.75
+2293,Tacos Mixtos,3,12.0,36.0
+2293,Nachos Supremos,1,10.5,10.5
+2293,Encebollado,3,7.5,22.5
+2294,Hamburguesa BBQ,2,9.5,19.0
+2294,Papas Supreme,3,6.0,18.0
+2294,Brownie con Helado,3,5.5,16.5
+2295,Encebollado,3,7.5,22.5
+2295,Ceviche Mixto,3,16.25,48.75
+2295,Pizza Pepperoni Familiar,1,18.5,18.5
+2295,Tacos Mixtos,1,12.0,12.0
+2295,Cola 1L,3,3.0,9.0
+2296,Pizza Pepperoni Familiar,3,18.5,55.5
+2296,Hamburguesa BBQ,2,9.5,19.0
+2296,Hamburguesa Doble,2,11.0,22.0
+2296,Tacos Mixtos,1,12.0,12.0
+2296,Cola 1L,3,3.0,9.0
+2297,Brownie con Helado,1,5.5,5.5
+2297,Ceviche Mixto,1,16.25,16.25
+2297,Tacos Mixtos,2,12.0,24.0
+2298,Alitas BBQ,2,14.75,29.5
+2299,Nachos Supremos,1,10.5,10.5
+2299,Pizza Pepperoni Familiar,1,18.5,18.5
+2299,Lomo Saltado,2,13.25,26.5
+2299,Ceviche Mixto,2,16.25,32.5
+2300,Pizza Pepperoni Familiar,2,18.5,37.0
+2301,Nachos Supremos,3,10.5,31.5
+2301,Tacos Mixtos,1,12.0,12.0
+2301,Lomo Saltado,2,13.25,26.5
+2302,Papas Supreme,1,6.0,6.0
+2302,Hamburguesa Doble,2,11.0,22.0
+2302,Hamburguesa BBQ,3,9.5,28.5
+2303,Papas Supreme,2,6.0,12.0
+2303,Cola 1L,2,3.0,6.0
+2303,Limonada,2,2.5,5.0
+2303,Lomo Saltado,1,13.25,13.25
+2303,Ceviche Mixto,3,16.25,48.75
+2304,Ceviche Mixto,2,16.25,32.5
+2304,Papas Supreme,2,6.0,12.0
+2305,Papas Supreme,3,6.0,18.0
+2305,Ceviche Mixto,1,16.25,16.25
+2305,Hamburguesa BBQ,2,9.5,19.0
+2306,Encebollado,3,7.5,22.5
+2306,Pizza Hawaiana Mediana,3,15.0,45.0
+2306,Tacos Mixtos,2,12.0,24.0
+2306,Hamburguesa Doble,2,11.0,22.0
+2307,Alitas BBQ,1,14.75,14.75
+2307,Encebollado,3,7.5,22.5
+2308,Encebollado,2,7.5,15.0
+2308,Papas Supreme,1,6.0,6.0
+2308,Brownie con Helado,1,5.5,5.5
+2309,Pizza Pepperoni Familiar,1,18.5,18.5
+2309,Ceviche Mixto,2,16.25,32.5
+2309,Limonada,1,2.5,2.5
+2309,Nachos Supremos,1,10.5,10.5
+2309,Tacos Mixtos,2,12.0,24.0
+2310,Ceviche Mixto,2,16.25,32.5
+2310,Encebollado,3,7.5,22.5
+2310,Hamburguesa BBQ,1,9.5,9.5
+2311,Papas Supreme,2,6.0,12.0
+2311,Hamburguesa BBQ,3,9.5,28.5
+2311,Lomo Saltado,2,13.25,26.5
+2311,Nachos Supremos,2,10.5,21.0
+2312,Papas Supreme,2,6.0,12.0
+2313,Cola 1L,3,3.0,9.0
+2314,Alitas BBQ,3,14.75,44.25
+2314,Hamburguesa BBQ,3,9.5,28.5
+2314,Pizza Pepperoni Familiar,3,18.5,55.5
+2315,Pizza Hawaiana Mediana,3,15.0,45.0
+2315,Brownie con Helado,2,5.5,11.0
+2315,Alitas BBQ,2,14.75,29.5
+2315,Limonada,2,2.5,5.0
+2315,Hamburguesa BBQ,1,9.5,9.5
+2316,Tacos Mixtos,1,12.0,12.0
+2317,Pizza Pepperoni Familiar,1,18.5,18.5
+2318,Cola 1L,1,3.0,3.0
+2318,Tacos Mixtos,1,12.0,12.0
+2318,Nachos Supremos,3,10.5,31.5
+2318,Ceviche Mixto,3,16.25,48.75
+2319,Brownie con Helado,2,5.5,11.0
+2319,Hamburguesa Doble,3,11.0,33.0
+2319,Nachos Supremos,1,10.5,10.5
+2319,Tacos Mixtos,3,12.0,36.0
+2319,Hamburguesa BBQ,1,9.5,9.5
+2320,Papas Supreme,3,6.0,18.0
+2321,Cola 1L,2,3.0,6.0
+2321,Pizza Hawaiana Mediana,2,15.0,30.0
+2321,Ceviche Mixto,3,16.25,48.75
+2321,Lomo Saltado,3,13.25,39.75
+2322,Lomo Saltado,1,13.25,13.25
+2323,Pizza Hawaiana Mediana,3,15.0,45.0
+2324,Lomo Saltado,3,13.25,39.75
+2324,Encebollado,1,7.5,7.5
+2324,Brownie con Helado,1,5.5,5.5
+2324,Pizza Hawaiana Mediana,2,15.0,30.0
+2325,Ceviche Mixto,2,16.25,32.5
+2326,Cola 1L,2,3.0,6.0
+2327,Pizza Pepperoni Familiar,2,18.5,37.0
+2328,Lomo Saltado,3,13.25,39.75
+2329,Hamburguesa Doble,3,11.0,33.0
+2329,Pizza Hawaiana Mediana,3,15.0,45.0
+2329,Ceviche Mixto,2,16.25,32.5
+2329,Encebollado,2,7.5,15.0
+2329,Tacos Mixtos,1,12.0,12.0
+2330,Limonada,3,2.5,7.5
+2330,Tacos Mixtos,1,12.0,12.0
+2331,Alitas BBQ,1,14.75,14.75
+2331,Encebollado,1,7.5,7.5
+2331,Limonada,3,2.5,7.5
+2331,Lomo Saltado,2,13.25,26.5
+2331,Hamburguesa BBQ,3,9.5,28.5
+2332,Pizza Hawaiana Mediana,1,15.0,15.0
+2332,Nachos Supremos,3,10.5,31.5
+2333,Pizza Pepperoni Familiar,3,18.5,55.5
+2334,Nachos Supremos,3,10.5,31.5
+2334,Pizza Hawaiana Mediana,2,15.0,30.0
+2334,Brownie con Helado,3,5.5,16.5
+2334,Hamburguesa Doble,3,11.0,33.0
+2335,Pizza Pepperoni Familiar,3,18.5,55.5
+2335,Encebollado,2,7.5,15.0
+2335,Hamburguesa BBQ,1,9.5,9.5
+2335,Hamburguesa Doble,2,11.0,22.0
+2336,Encebollado,2,7.5,15.0
+2336,Hamburguesa BBQ,3,9.5,28.5
+2336,Tacos Mixtos,1,12.0,12.0
+2336,Hamburguesa Doble,3,11.0,33.0
+2337,Hamburguesa Doble,2,11.0,22.0
+2337,Tacos Mixtos,3,12.0,36.0
+2338,Lomo Saltado,2,13.25,26.5
+2339,Ceviche Mixto,1,16.25,16.25
+2339,Papas Supreme,2,6.0,12.0
+2339,Limonada,2,2.5,5.0
+2339,Brownie con Helado,1,5.5,5.5
+2340,Nachos Supremos,3,10.5,31.5
+2340,Papas Supreme,2,6.0,12.0
+2340,Hamburguesa Doble,3,11.0,33.0
+2340,Cola 1L,1,3.0,3.0
+2340,Pizza Hawaiana Mediana,3,15.0,45.0
+2341,Limonada,1,2.5,2.5
+2341,Brownie con Helado,3,5.5,16.5
+2341,Hamburguesa Doble,1,11.0,11.0
+2341,Hamburguesa BBQ,3,9.5,28.5
+2341,Tacos Mixtos,2,12.0,24.0
+2342,Ceviche Mixto,2,16.25,32.5
+2342,Pizza Hawaiana Mediana,2,15.0,30.0
+2342,Lomo Saltado,3,13.25,39.75
+2342,Nachos Supremos,2,10.5,21.0
+2342,Cola 1L,3,3.0,9.0
+2343,Hamburguesa BBQ,1,9.5,9.5
+2343,Hamburguesa Doble,2,11.0,22.0
+2343,Nachos Supremos,2,10.5,21.0
+2343,Cola 1L,3,3.0,9.0
+2344,Papas Supreme,2,6.0,12.0
+2344,Tacos Mixtos,2,12.0,24.0
+2344,Cola 1L,3,3.0,9.0
+2344,Limonada,3,2.5,7.5
+2345,Hamburguesa BBQ,2,9.5,19.0
+2346,Tacos Mixtos,3,12.0,36.0
+2346,Hamburguesa BBQ,3,9.5,28.5
+2346,Hamburguesa Doble,1,11.0,11.0
+2347,Tacos Mixtos,3,12.0,36.0
+2347,Hamburguesa BBQ,2,9.5,19.0
+2347,Pizza Pepperoni Familiar,3,18.5,55.5
+2347,Nachos Supremos,3,10.5,31.5
+2348,Lomo Saltado,1,13.25,13.25
+2348,Tacos Mixtos,2,12.0,24.0
+2349,Papas Supreme,1,6.0,6.0
+2349,Ceviche Mixto,3,16.25,48.75
+2349,Nachos Supremos,2,10.5,21.0
+2350,Brownie con Helado,3,5.5,16.5
+2350,Lomo Saltado,2,13.25,26.5
+2350,Alitas BBQ,3,14.75,44.25
+2350,Hamburguesa BBQ,2,9.5,19.0
+2351,Encebollado,2,7.5,15.0
+2351,Hamburguesa BBQ,3,9.5,28.5
+2351,Nachos Supremos,3,10.5,31.5
+2352,Brownie con Helado,1,5.5,5.5
+2353,Papas Supreme,2,6.0,12.0
+2353,Lomo Saltado,2,13.25,26.5
+2353,Ceviche Mixto,3,16.25,48.75
+2354,Hamburguesa BBQ,2,9.5,19.0
+2354,Pizza Pepperoni Familiar,2,18.5,37.0
+2354,Alitas BBQ,3,14.75,44.25
+2355,Ceviche Mixto,2,16.25,32.5
+2355,Tacos Mixtos,2,12.0,24.0
+2355,Cola 1L,3,3.0,9.0
+2356,Pizza Hawaiana Mediana,1,15.0,15.0
+2356,Hamburguesa Doble,3,11.0,33.0
+2357,Tacos Mixtos,1,12.0,12.0
+2357,Alitas BBQ,2,14.75,29.5
+2357,Limonada,3,2.5,7.5
+2357,Ceviche Mixto,3,16.25,48.75
+2358,Encebollado,3,7.5,22.5
+2359,Alitas BBQ,3,14.75,44.25
+2360,Tacos Mixtos,1,12.0,12.0
+2360,Ceviche Mixto,3,16.25,48.75
+2360,Hamburguesa BBQ,3,9.5,28.5
+2360,Nachos Supremos,1,10.5,10.5
+2360,Papas Supreme,1,6.0,6.0
+2361,Limonada,2,2.5,5.0
+2361,Papas Supreme,3,6.0,18.0
+2361,Hamburguesa BBQ,1,9.5,9.5
+2362,Limonada,3,2.5,7.5
+2362,Alitas BBQ,1,14.75,14.75
+2362,Nachos Supremos,1,10.5,10.5
+2363,Ceviche Mixto,2,16.25,32.5
+2364,Pizza Hawaiana Mediana,1,15.0,15.0
+2364,Limonada,2,2.5,5.0
+2364,Hamburguesa BBQ,1,9.5,9.5
+2364,Ceviche Mixto,3,16.25,48.75
+2364,Tacos Mixtos,2,12.0,24.0
+2365,Pizza Hawaiana Mediana,2,15.0,30.0
+2365,Ceviche Mixto,1,16.25,16.25
+2365,Alitas BBQ,3,14.75,44.25
+2365,Lomo Saltado,1,13.25,13.25
+2366,Brownie con Helado,3,5.5,16.5
+2366,Lomo Saltado,2,13.25,26.5
+2366,Ceviche Mixto,2,16.25,32.5
+2366,Hamburguesa Doble,3,11.0,33.0
+2366,Alitas BBQ,2,14.75,29.5
+2367,Cola 1L,2,3.0,6.0
+2367,Brownie con Helado,1,5.5,5.5
+2367,Alitas BBQ,2,14.75,29.5
+2367,Hamburguesa BBQ,3,9.5,28.5
+2367,Lomo Saltado,2,13.25,26.5
+2368,Encebollado,2,7.5,15.0
+2368,Papas Supreme,1,6.0,6.0
+2368,Cola 1L,1,3.0,3.0
+2368,Tacos Mixtos,3,12.0,36.0
+2368,Alitas BBQ,1,14.75,14.75
+2369,Hamburguesa Doble,2,11.0,22.0
+2369,Cola 1L,3,3.0,9.0
+2370,Pizza Pepperoni Familiar,3,18.5,55.5
+2370,Limonada,1,2.5,2.5
+2370,Lomo Saltado,2,13.25,26.5
+2371,Hamburguesa Doble,3,11.0,33.0
+2371,Lomo Saltado,1,13.25,13.25
+2371,Cola 1L,2,3.0,6.0
+2371,Pizza Hawaiana Mediana,2,15.0,30.0
+2372,Hamburguesa Doble,2,11.0,22.0
+2372,Tacos Mixtos,3,12.0,36.0
+2372,Pizza Hawaiana Mediana,2,15.0,30.0
+2372,Cola 1L,2,3.0,6.0
+2373,Papas Supreme,1,6.0,6.0
+2373,Lomo Saltado,3,13.25,39.75
+2374,Ceviche Mixto,2,16.25,32.5
+2374,Encebollado,1,7.5,7.5
+2374,Brownie con Helado,3,5.5,16.5
+2375,Lomo Saltado,2,13.25,26.5
+2375,Ceviche Mixto,2,16.25,32.5
+2375,Nachos Supremos,3,10.5,31.5
+2376,Tacos Mixtos,3,12.0,36.0
+2377,Alitas BBQ,1,14.75,14.75
+2377,Lomo Saltado,2,13.25,26.5
+2377,Pizza Hawaiana Mediana,2,15.0,30.0
+2377,Hamburguesa Doble,3,11.0,33.0
+2377,Papas Supreme,3,6.0,18.0
+2378,Tacos Mixtos,2,12.0,24.0
+2378,Limonada,2,2.5,5.0
+2378,Pizza Hawaiana Mediana,3,15.0,45.0
+2378,Ceviche Mixto,1,16.25,16.25
+2378,Nachos Supremos,2,10.5,21.0
+2379,Brownie con Helado,3,5.5,16.5
+2379,Cola 1L,1,3.0,3.0
+2379,Pizza Hawaiana Mediana,2,15.0,30.0
+2380,Ceviche Mixto,2,16.25,32.5
+2381,Brownie con Helado,1,5.5,5.5
+2382,Ceviche Mixto,3,16.25,48.75
+2382,Papas Supreme,2,6.0,12.0
+2383,Ceviche Mixto,1,16.25,16.25
+2383,Papas Supreme,3,6.0,18.0
+2383,Hamburguesa Doble,3,11.0,33.0
+2383,Pizza Pepperoni Familiar,3,18.5,55.5
+2384,Pizza Hawaiana Mediana,2,15.0,30.0
+2384,Pizza Pepperoni Familiar,3,18.5,55.5
+2384,Limonada,2,2.5,5.0
+2384,Nachos Supremos,1,10.5,10.5
+2384,Encebollado,1,7.5,7.5
+2385,Encebollado,1,7.5,7.5
+2385,Brownie con Helado,1,5.5,5.5
+2386,Cola 1L,3,3.0,9.0
+2386,Hamburguesa Doble,2,11.0,22.0
+2386,Limonada,3,2.5,7.5
+2386,Encebollado,3,7.5,22.5
+2387,Encebollado,1,7.5,7.5
+2387,Cola 1L,3,3.0,9.0
+2387,Tacos Mixtos,1,12.0,12.0
+2388,Lomo Saltado,3,13.25,39.75
+2388,Alitas BBQ,2,14.75,29.5
+2389,Pizza Pepperoni Familiar,1,18.5,18.5
+2389,Hamburguesa Doble,1,11.0,11.0
+2389,Hamburguesa BBQ,1,9.5,9.5
+2389,Ceviche Mixto,2,16.25,32.5
+2390,Pizza Hawaiana Mediana,1,15.0,15.0
+2390,Tacos Mixtos,1,12.0,12.0
+2391,Tacos Mixtos,1,12.0,12.0
+2392,Tacos Mixtos,1,12.0,12.0
+2393,Hamburguesa BBQ,1,9.5,9.5
+2393,Hamburguesa Doble,1,11.0,11.0
+2393,Encebollado,1,7.5,7.5
+2394,Hamburguesa Doble,2,11.0,22.0
+2394,Lomo Saltado,3,13.25,39.75
+2394,Brownie con Helado,3,5.5,16.5
+2394,Encebollado,2,7.5,15.0
+2394,Limonada,1,2.5,2.5
+2395,Nachos Supremos,1,10.5,10.5
+2395,Cola 1L,2,3.0,6.0
+2395,Brownie con Helado,2,5.5,11.0
+2395,Ceviche Mixto,2,16.25,32.5
+2396,Encebollado,3,7.5,22.5
+2396,Pizza Hawaiana Mediana,3,15.0,45.0
+2396,Lomo Saltado,2,13.25,26.5
+2396,Cola 1L,2,3.0,6.0
+2397,Brownie con Helado,2,5.5,11.0
+2397,Cola 1L,2,3.0,6.0
+2397,Lomo Saltado,1,13.25,13.25
+2397,Papas Supreme,1,6.0,6.0
+2398,Ceviche Mixto,3,16.25,48.75
+2398,Cola 1L,2,3.0,6.0
+2398,Limonada,2,2.5,5.0
+2398,Papas Supreme,3,6.0,18.0
+2399,Lomo Saltado,1,13.25,13.25
+2399,Cola 1L,3,3.0,9.0
+2400,Lomo Saltado,1,13.25,13.25
+2400,Pizza Pepperoni Familiar,1,18.5,18.5
+2400,Ceviche Mixto,2,16.25,32.5
+2400,Papas Supreme,3,6.0,18.0
+2401,Limonada,3,2.5,7.5
+2401,Papas Supreme,1,6.0,6.0
+2401,Cola 1L,3,3.0,9.0
+2401,Lomo Saltado,1,13.25,13.25
+2401,Hamburguesa Doble,2,11.0,22.0
+2402,Limonada,2,2.5,5.0
+2402,Hamburguesa Doble,2,11.0,22.0
+2402,Lomo Saltado,1,13.25,13.25
+2403,Alitas BBQ,3,14.75,44.25
+2403,Limonada,1,2.5,2.5
+2404,Tacos Mixtos,2,12.0,24.0
+2405,Brownie con Helado,3,5.5,16.5
+2405,Tacos Mixtos,2,12.0,24.0
+2405,Pizza Pepperoni Familiar,1,18.5,18.5
+2406,Ceviche Mixto,1,16.25,16.25
+2407,Brownie con Helado,2,5.5,11.0
+2407,Ceviche Mixto,2,16.25,32.5
+2407,Pizza Pepperoni Familiar,2,18.5,37.0
+2407,Hamburguesa Doble,3,11.0,33.0
+2408,Ceviche Mixto,1,16.25,16.25
+2408,Nachos Supremos,2,10.5,21.0
+2408,Cola 1L,1,3.0,3.0
+2408,Tacos Mixtos,1,12.0,12.0
+2409,Pizza Pepperoni Familiar,2,18.5,37.0
+2409,Cola 1L,2,3.0,6.0
+2409,Limonada,2,2.5,5.0
+2409,Brownie con Helado,3,5.5,16.5
+2409,Nachos Supremos,3,10.5,31.5
+2410,Brownie con Helado,3,5.5,16.5
+2410,Papas Supreme,2,6.0,12.0
+2410,Cola 1L,1,3.0,3.0
+2410,Lomo Saltado,2,13.25,26.5
+2410,Tacos Mixtos,1,12.0,12.0
+2411,Pizza Pepperoni Familiar,3,18.5,55.5
+2412,Lomo Saltado,2,13.25,26.5
+2413,Cola 1L,3,3.0,9.0
+2413,Hamburguesa BBQ,1,9.5,9.5
+2413,Limonada,1,2.5,2.5
+2413,Encebollado,2,7.5,15.0
+2413,Nachos Supremos,3,10.5,31.5
+2414,Encebollado,2,7.5,15.0
+2414,Papas Supreme,3,6.0,18.0
+2414,Nachos Supremos,2,10.5,21.0
+2414,Limonada,3,2.5,7.5
+2414,Ceviche Mixto,2,16.25,32.5
+2415,Nachos Supremos,1,10.5,10.5
+2415,Tacos Mixtos,3,12.0,36.0
+2416,Brownie con Helado,1,5.5,5.5
+2417,Lomo Saltado,2,13.25,26.5
+2417,Papas Supreme,2,6.0,12.0
+2417,Alitas BBQ,2,14.75,29.5
+2417,Brownie con Helado,2,5.5,11.0
+2418,Encebollado,3,7.5,22.5
+2418,Hamburguesa Doble,1,11.0,11.0
+2418,Ceviche Mixto,3,16.25,48.75
+2418,Tacos Mixtos,2,12.0,24.0
+2419,Nachos Supremos,1,10.5,10.5
+2419,Hamburguesa Doble,3,11.0,33.0
+2419,Lomo Saltado,3,13.25,39.75
+2419,Ceviche Mixto,1,16.25,16.25
+2419,Pizza Pepperoni Familiar,1,18.5,18.5
+2420,Hamburguesa BBQ,2,9.5,19.0
+2420,Encebollado,2,7.5,15.0
+2420,Pizza Pepperoni Familiar,2,18.5,37.0
+2420,Nachos Supremos,1,10.5,10.5
+2421,Hamburguesa BBQ,1,9.5,9.5
+2421,Pizza Pepperoni Familiar,2,18.5,37.0
+2421,Limonada,2,2.5,5.0
+2422,Alitas BBQ,1,14.75,14.75
+2423,Alitas BBQ,2,14.75,29.5
+2423,Papas Supreme,2,6.0,12.0
+2424,Alitas BBQ,2,14.75,29.5
+2424,Cola 1L,2,3.0,6.0
+2424,Hamburguesa BBQ,3,9.5,28.5
+2424,Pizza Pepperoni Familiar,2,18.5,37.0
+2424,Brownie con Helado,3,5.5,16.5
+2425,Limonada,2,2.5,5.0
+2425,Nachos Supremos,2,10.5,21.0
+2426,Cola 1L,3,3.0,9.0
+2426,Pizza Pepperoni Familiar,2,18.5,37.0
+2427,Cola 1L,3,3.0,9.0
+2427,Pizza Hawaiana Mediana,2,15.0,30.0
+2427,Tacos Mixtos,2,12.0,24.0
+2427,Encebollado,1,7.5,7.5
+2428,Pizza Hawaiana Mediana,3,15.0,45.0
+2428,Papas Supreme,2,6.0,12.0
+2429,Lomo Saltado,3,13.25,39.75
+2429,Hamburguesa BBQ,3,9.5,28.5
+2429,Nachos Supremos,3,10.5,31.5
+2429,Hamburguesa Doble,3,11.0,33.0
+2429,Papas Supreme,1,6.0,6.0
+2430,Pizza Pepperoni Familiar,3,18.5,55.5
+2430,Encebollado,1,7.5,7.5
+2430,Cola 1L,2,3.0,6.0
+2430,Limonada,2,2.5,5.0
+2431,Tacos Mixtos,2,12.0,24.0
+2431,Pizza Pepperoni Familiar,1,18.5,18.5
+2431,Encebollado,3,7.5,22.5
+2431,Hamburguesa Doble,1,11.0,11.0
+2432,Brownie con Helado,1,5.5,5.5
+2432,Cola 1L,2,3.0,6.0
+2432,Tacos Mixtos,1,12.0,12.0
+2432,Alitas BBQ,2,14.75,29.5
+2432,Hamburguesa Doble,1,11.0,11.0
+2433,Brownie con Helado,1,5.5,5.5
+2434,Brownie con Helado,1,5.5,5.5
+2434,Encebollado,2,7.5,15.0
+2434,Hamburguesa Doble,2,11.0,22.0
+2434,Papas Supreme,2,6.0,12.0
+2434,Cola 1L,2,3.0,6.0
+2435,Brownie con Helado,2,5.5,11.0
+2435,Hamburguesa Doble,2,11.0,22.0
+2435,Papas Supreme,2,6.0,12.0
+2435,Hamburguesa BBQ,2,9.5,19.0
+2435,Nachos Supremos,3,10.5,31.5
+2436,Hamburguesa BBQ,2,9.5,19.0
+2436,Lomo Saltado,3,13.25,39.75
+2437,Brownie con Helado,2,5.5,11.0
+2437,Pizza Hawaiana Mediana,1,15.0,15.0
+2438,Lomo Saltado,1,13.25,13.25
+2439,Tacos Mixtos,1,12.0,12.0
+2440,Alitas BBQ,1,14.75,14.75
+2440,Limonada,2,2.5,5.0
+2441,Hamburguesa Doble,1,11.0,11.0
+2441,Alitas BBQ,2,14.75,29.5
+2441,Lomo Saltado,2,13.25,26.5
+2442,Pizza Pepperoni Familiar,3,18.5,55.5
+2442,Brownie con Helado,3,5.5,16.5
+2443,Pizza Hawaiana Mediana,2,15.0,30.0
+2443,Hamburguesa BBQ,2,9.5,19.0
+2443,Nachos Supremos,3,10.5,31.5
+2443,Encebollado,2,7.5,15.0
+2443,Limonada,1,2.5,2.5
+2444,Encebollado,2,7.5,15.0
+2444,Hamburguesa Doble,2,11.0,22.0
+2445,Nachos Supremos,2,10.5,21.0
+2445,Papas Supreme,2,6.0,12.0
+2445,Tacos Mixtos,2,12.0,24.0
+2445,Encebollado,2,7.5,15.0
+2446,Nachos Supremos,1,10.5,10.5
+2446,Cola 1L,1,3.0,3.0
+2446,Pizza Hawaiana Mediana,1,15.0,15.0
+2446,Alitas BBQ,2,14.75,29.5
+2446,Hamburguesa Doble,1,11.0,11.0
+2447,Brownie con Helado,3,5.5,16.5
+2447,Encebollado,3,7.5,22.5
+2447,Ceviche Mixto,1,16.25,16.25
+2448,Encebollado,3,7.5,22.5
+2448,Brownie con Helado,2,5.5,11.0
+2449,Hamburguesa Doble,3,11.0,33.0
+2449,Encebollado,2,7.5,15.0
+2449,Brownie con Helado,3,5.5,16.5
+2450,Hamburguesa Doble,3,11.0,33.0
+2450,Lomo Saltado,2,13.25,26.5
+2450,Pizza Hawaiana Mediana,3,15.0,45.0
+2450,Tacos Mixtos,2,12.0,24.0
+2451,Pizza Hawaiana Mediana,1,15.0,15.0
+2451,Lomo Saltado,1,13.25,13.25
+2451,Pizza Pepperoni Familiar,2,18.5,37.0
+2451,Tacos Mixtos,2,12.0,24.0
+2451,Nachos Supremos,2,10.5,21.0
+2452,Hamburguesa BBQ,3,9.5,28.5
+2452,Papas Supreme,1,6.0,6.0
+2452,Brownie con Helado,3,5.5,16.5
+2452,Alitas BBQ,3,14.75,44.25
+2453,Alitas BBQ,3,14.75,44.25
+2454,Pizza Hawaiana Mediana,1,15.0,15.0
+2454,Encebollado,2,7.5,15.0
+2454,Limonada,3,2.5,7.5
+2454,Pizza Pepperoni Familiar,3,18.5,55.5
+2454,Hamburguesa Doble,2,11.0,22.0
+2455,Pizza Pepperoni Familiar,2,18.5,37.0
+2455,Lomo Saltado,2,13.25,26.5
+2455,Ceviche Mixto,3,16.25,48.75
+2455,Pizza Hawaiana Mediana,2,15.0,30.0
+2455,Brownie con Helado,1,5.5,5.5
+2456,Hamburguesa BBQ,1,9.5,9.5
+2456,Lomo Saltado,1,13.25,13.25
+2456,Alitas BBQ,3,14.75,44.25
+2456,Ceviche Mixto,1,16.25,16.25
+2457,Hamburguesa Doble,3,11.0,33.0
+2457,Lomo Saltado,3,13.25,39.75
+2457,Limonada,3,2.5,7.5
+2457,Pizza Pepperoni Familiar,3,18.5,55.5
+2457,Nachos Supremos,1,10.5,10.5
+2458,Pizza Pepperoni Familiar,2,18.5,37.0
+2459,Nachos Supremos,2,10.5,21.0
+2459,Encebollado,1,7.5,7.5
+2460,Cola 1L,1,3.0,3.0
+2460,Papas Supreme,1,6.0,6.0
+2460,Tacos Mixtos,1,12.0,12.0
+2461,Tacos Mixtos,3,12.0,36.0
+2461,Hamburguesa BBQ,3,9.5,28.5
+2462,Pizza Pepperoni Familiar,1,18.5,18.5
+2462,Papas Supreme,2,6.0,12.0
+2463,Limonada,2,2.5,5.0
+2463,Papas Supreme,3,6.0,18.0
+2464,Brownie con Helado,3,5.5,16.5
+2464,Cola 1L,3,3.0,9.0
+2465,Pizza Hawaiana Mediana,3,15.0,45.0
+2465,Hamburguesa BBQ,3,9.5,28.5
+2466,Alitas BBQ,3,14.75,44.25
+2466,Papas Supreme,1,6.0,6.0
+2466,Lomo Saltado,2,13.25,26.5
+2467,Encebollado,3,7.5,22.5
+2467,Pizza Hawaiana Mediana,1,15.0,15.0
+2467,Alitas BBQ,3,14.75,44.25
+2467,Papas Supreme,3,6.0,18.0
+2468,Hamburguesa Doble,1,11.0,11.0
+2468,Pizza Pepperoni Familiar,3,18.5,55.5
+2469,Hamburguesa BBQ,3,9.5,28.5
+2469,Hamburguesa Doble,3,11.0,33.0
+2469,Encebollado,2,7.5,15.0
+2469,Alitas BBQ,3,14.75,44.25
+2469,Tacos Mixtos,3,12.0,36.0
+2470,Alitas BBQ,3,14.75,44.25
+2470,Hamburguesa Doble,3,11.0,33.0
+2471,Nachos Supremos,2,10.5,21.0
+2471,Ceviche Mixto,3,16.25,48.75
+2471,Cola 1L,2,3.0,6.0
+2472,Pizza Hawaiana Mediana,3,15.0,45.0
+2473,Hamburguesa BBQ,1,9.5,9.5
+2473,Hamburguesa Doble,3,11.0,33.0
+2474,Papas Supreme,1,6.0,6.0
+2475,Lomo Saltado,3,13.25,39.75
+2475,Ceviche Mixto,2,16.25,32.5
+2475,Tacos Mixtos,2,12.0,24.0
+2476,Limonada,1,2.5,2.5
+2476,Hamburguesa BBQ,3,9.5,28.5
+2476,Pizza Pepperoni Familiar,2,18.5,37.0
+2476,Papas Supreme,3,6.0,18.0
+2477,Cola 1L,3,3.0,9.0
+2477,Lomo Saltado,2,13.25,26.5
+2477,Hamburguesa Doble,2,11.0,22.0
+2478,Pizza Pepperoni Familiar,3,18.5,55.5
+2478,Hamburguesa BBQ,3,9.5,28.5
+2478,Lomo Saltado,2,13.25,26.5
+2478,Pizza Hawaiana Mediana,1,15.0,15.0
+2478,Alitas BBQ,2,14.75,29.5
+2479,Hamburguesa Doble,3,11.0,33.0
+2479,Limonada,2,2.5,5.0
+2479,Alitas BBQ,3,14.75,44.25
+2480,Cola 1L,1,3.0,3.0
+2480,Ceviche Mixto,1,16.25,16.25
+2480,Nachos Supremos,2,10.5,21.0
+2480,Encebollado,1,7.5,7.5
+2481,Ceviche Mixto,2,16.25,32.5
+2481,Encebollado,2,7.5,15.0
+2482,Lomo Saltado,2,13.25,26.5
+2482,Cola 1L,1,3.0,3.0
+2483,Pizza Pepperoni Familiar,3,18.5,55.5
+2483,Brownie con Helado,1,5.5,5.5
+2483,Tacos Mixtos,3,12.0,36.0
+2483,Hamburguesa BBQ,1,9.5,9.5
+2484,Nachos Supremos,3,10.5,31.5
+2485,Limonada,1,2.5,2.5
+2485,Lomo Saltado,1,13.25,13.25
+2485,Alitas BBQ,3,14.75,44.25
+2485,Hamburguesa BBQ,1,9.5,9.5
+2486,Nachos Supremos,3,10.5,31.5
+2487,Brownie con Helado,2,5.5,11.0
+2488,Lomo Saltado,1,13.25,13.25
+2488,Alitas BBQ,2,14.75,29.5
+2488,Limonada,2,2.5,5.0
+2488,Pizza Hawaiana Mediana,3,15.0,45.0
+2488,Papas Supreme,3,6.0,18.0
+2489,Lomo Saltado,3,13.25,39.75
+2489,Pizza Hawaiana Mediana,3,15.0,45.0
+2489,Nachos Supremos,1,10.5,10.5
+2489,Papas Supreme,1,6.0,6.0
+2489,Limonada,3,2.5,7.5
+2490,Ceviche Mixto,1,16.25,16.25
+2490,Brownie con Helado,1,5.5,5.5
+2490,Pizza Pepperoni Familiar,3,18.5,55.5
+2491,Tacos Mixtos,3,12.0,36.0
+2491,Papas Supreme,1,6.0,6.0
+2491,Nachos Supremos,3,10.5,31.5
+2491,Limonada,1,2.5,2.5
+2491,Hamburguesa Doble,1,11.0,11.0
+2492,Alitas BBQ,2,14.75,29.5
+2492,Ceviche Mixto,2,16.25,32.5
+2492,Encebollado,1,7.5,7.5
+2492,Cola 1L,2,3.0,6.0
+2492,Hamburguesa BBQ,3,9.5,28.5
+2493,Encebollado,1,7.5,7.5
+2493,Pizza Pepperoni Familiar,2,18.5,37.0
+2493,Papas Supreme,1,6.0,6.0
+2493,Hamburguesa Doble,3,11.0,33.0
+2494,Encebollado,1,7.5,7.5
+2494,Pizza Hawaiana Mediana,1,15.0,15.0
+2495,Hamburguesa BBQ,3,9.5,28.5
+2495,Tacos Mixtos,3,12.0,36.0
+2495,Limonada,3,2.5,7.5
+2495,Cola 1L,2,3.0,6.0
+2496,Cola 1L,2,3.0,6.0
+2496,Papas Supreme,3,6.0,18.0
+2497,Encebollado,1,7.5,7.5
+2497,Brownie con Helado,3,5.5,16.5
+2497,Tacos Mixtos,1,12.0,12.0
+2498,Lomo Saltado,3,13.25,39.75
+2498,Ceviche Mixto,3,16.25,48.75
+2499,Cola 1L,1,3.0,3.0
+2499,Papas Supreme,3,6.0,18.0
+2499,Pizza Pepperoni Familiar,3,18.5,55.5
+2499,Brownie con Helado,1,5.5,5.5
+2499,Lomo Saltado,1,13.25,13.25
+2500,Alitas BBQ,2,14.75,29.5
+2501,Tacos Mixtos,1,12.0,12.0
+2501,Alitas BBQ,2,14.75,29.5
+2501,Ceviche Mixto,3,16.25,48.75
+2501,Pizza Hawaiana Mediana,1,15.0,15.0
+2502,Hamburguesa Doble,2,11.0,22.0
+2502,Lomo Saltado,2,13.25,26.5
+2502,Encebollado,2,7.5,15.0
+2503,Pizza Hawaiana Mediana,2,15.0,30.0
+2503,Hamburguesa Doble,1,11.0,11.0
+2504,Tacos Mixtos,2,12.0,24.0
+2504,Brownie con Helado,3,5.5,16.5
+2505,Papas Supreme,2,6.0,12.0
+2505,Limonada,2,2.5,5.0
+2505,Pizza Pepperoni Familiar,2,18.5,37.0
+2505,Encebollado,2,7.5,15.0
+2506,Limonada,3,2.5,7.5
+2506,Brownie con Helado,1,5.5,5.5
+2506,Pizza Hawaiana Mediana,1,15.0,15.0
+2506,Nachos Supremos,3,10.5,31.5
+2507,Encebollado,2,7.5,15.0
+2508,Limonada,2,2.5,5.0
+2508,Encebollado,1,7.5,7.5
+2508,Hamburguesa Doble,1,11.0,11.0
+2509,Pizza Hawaiana Mediana,3,15.0,45.0
+2510,Hamburguesa BBQ,3,9.5,28.5
+2511,Nachos Supremos,1,10.5,10.5
+2511,Limonada,1,2.5,2.5
+2512,Brownie con Helado,3,5.5,16.5
+2512,Pizza Pepperoni Familiar,1,18.5,18.5
+2512,Hamburguesa BBQ,2,9.5,19.0
+2512,Papas Supreme,1,6.0,6.0
+2512,Alitas BBQ,3,14.75,44.25
+2513,Pizza Pepperoni Familiar,3,18.5,55.5
+2513,Hamburguesa BBQ,1,9.5,9.5
+2514,Alitas BBQ,3,14.75,44.25
+2514,Pizza Pepperoni Familiar,1,18.5,18.5
+2515,Alitas BBQ,2,14.75,29.5
+2515,Limonada,2,2.5,5.0
+2515,Hamburguesa BBQ,1,9.5,9.5
+2515,Encebollado,3,7.5,22.5
+2515,Papas Supreme,1,6.0,6.0
+2516,Hamburguesa Doble,1,11.0,11.0
+2516,Lomo Saltado,3,13.25,39.75
+2516,Ceviche Mixto,3,16.25,48.75
+2516,Tacos Mixtos,2,12.0,24.0
+2516,Alitas BBQ,1,14.75,14.75
+2517,Cola 1L,1,3.0,3.0
+2517,Alitas BBQ,2,14.75,29.5
+2518,Papas Supreme,1,6.0,6.0
+2519,Ceviche Mixto,1,16.25,16.25
+2519,Limonada,1,2.5,2.5
+2519,Pizza Hawaiana Mediana,2,15.0,30.0
+2520,Nachos Supremos,2,10.5,21.0
+2521,Cola 1L,1,3.0,3.0
+2521,Limonada,1,2.5,2.5
+2521,Pizza Hawaiana Mediana,1,15.0,15.0
+2521,Lomo Saltado,1,13.25,13.25
+2522,Cola 1L,1,3.0,3.0
+2522,Encebollado,3,7.5,22.5
+2523,Tacos Mixtos,2,12.0,24.0
+2523,Hamburguesa BBQ,2,9.5,19.0
+2524,Encebollado,3,7.5,22.5
+2524,Lomo Saltado,3,13.25,39.75
+2524,Limonada,2,2.5,5.0
+2524,Ceviche Mixto,1,16.25,16.25
+2525,Papas Supreme,1,6.0,6.0
+2525,Brownie con Helado,2,5.5,11.0
+2525,Limonada,1,2.5,2.5
+2525,Hamburguesa Doble,1,11.0,11.0
+2525,Pizza Hawaiana Mediana,1,15.0,15.0
+2526,Pizza Hawaiana Mediana,3,15.0,45.0
+2526,Limonada,1,2.5,2.5
+2527,Pizza Hawaiana Mediana,3,15.0,45.0
+2527,Pizza Pepperoni Familiar,2,18.5,37.0
+2528,Papas Supreme,1,6.0,6.0
+2529,Encebollado,3,7.5,22.5
+2529,Hamburguesa BBQ,1,9.5,9.5
+2529,Limonada,1,2.5,2.5
+2529,Hamburguesa Doble,2,11.0,22.0
+2529,Ceviche Mixto,1,16.25,16.25
+2530,Pizza Hawaiana Mediana,1,15.0,15.0
+2531,Hamburguesa Doble,2,11.0,22.0
+2532,Nachos Supremos,3,10.5,31.5
+2532,Hamburguesa Doble,2,11.0,22.0
+2532,Tacos Mixtos,1,12.0,12.0
+2532,Encebollado,3,7.5,22.5
+2533,Pizza Hawaiana Mediana,1,15.0,15.0
+2533,Cola 1L,3,3.0,9.0
+2533,Ceviche Mixto,3,16.25,48.75
+2533,Hamburguesa Doble,1,11.0,11.0
+2534,Limonada,3,2.5,7.5
+2535,Lomo Saltado,1,13.25,13.25
+2536,Alitas BBQ,1,14.75,14.75
+2536,Brownie con Helado,1,5.5,5.5
+2536,Lomo Saltado,3,13.25,39.75
+2536,Cola 1L,2,3.0,6.0
+2537,Alitas BBQ,3,14.75,44.25
+2537,Cola 1L,1,3.0,3.0
+2537,Pizza Pepperoni Familiar,3,18.5,55.5
+2537,Papas Supreme,1,6.0,6.0
+2538,Tacos Mixtos,2,12.0,24.0
+2539,Lomo Saltado,2,13.25,26.5
+2539,Hamburguesa Doble,2,11.0,22.0
+2539,Limonada,1,2.5,2.5
+2539,Ceviche Mixto,3,16.25,48.75
+2539,Pizza Hawaiana Mediana,1,15.0,15.0
+2540,Brownie con Helado,3,5.5,16.5
+2541,Hamburguesa BBQ,2,9.5,19.0
+2541,Pizza Pepperoni Familiar,2,18.5,37.0
+2541,Pizza Hawaiana Mediana,2,15.0,30.0
+2542,Pizza Hawaiana Mediana,3,15.0,45.0
+2542,Limonada,3,2.5,7.5
+2543,Ceviche Mixto,3,16.25,48.75
+2543,Hamburguesa BBQ,3,9.5,28.5
+2543,Cola 1L,1,3.0,3.0
+2543,Lomo Saltado,1,13.25,13.25
+2544,Alitas BBQ,3,14.75,44.25
+2544,Nachos Supremos,2,10.5,21.0
+2544,Pizza Hawaiana Mediana,3,15.0,45.0
+2545,Hamburguesa BBQ,3,9.5,28.5
+2545,Nachos Supremos,3,10.5,31.5
+2545,Encebollado,3,7.5,22.5
+2545,Limonada,2,2.5,5.0
+2545,Alitas BBQ,3,14.75,44.25
+2546,Brownie con Helado,1,5.5,5.5
+2546,Pizza Pepperoni Familiar,1,18.5,18.5
+2546,Cola 1L,2,3.0,6.0
+2546,Alitas BBQ,3,14.75,44.25
+2546,Encebollado,2,7.5,15.0
+2547,Cola 1L,1,3.0,3.0
+2547,Hamburguesa Doble,1,11.0,11.0
+2547,Pizza Pepperoni Familiar,1,18.5,18.5
+2547,Encebollado,1,7.5,7.5
+2548,Brownie con Helado,3,5.5,16.5
+2549,Ceviche Mixto,3,16.25,48.75
+2549,Brownie con Helado,1,5.5,5.5
+2549,Cola 1L,2,3.0,6.0
+2549,Alitas BBQ,1,14.75,14.75
+2550,Cola 1L,1,3.0,3.0
+2550,Ceviche Mixto,3,16.25,48.75
+2550,Tacos Mixtos,1,12.0,12.0
+2550,Hamburguesa BBQ,2,9.5,19.0
+2551,Hamburguesa BBQ,2,9.5,19.0
+2552,Hamburguesa Doble,3,11.0,33.0
+2553,Papas Supreme,3,6.0,18.0
+2553,Nachos Supremos,2,10.5,21.0
+2553,Pizza Pepperoni Familiar,1,18.5,18.5
+2553,Hamburguesa BBQ,1,9.5,9.5
+2553,Brownie con Helado,3,5.5,16.5
+2554,Alitas BBQ,2,14.75,29.5
+2554,Ceviche Mixto,1,16.25,16.25
+2555,Encebollado,3,7.5,22.5
+2555,Pizza Hawaiana Mediana,2,15.0,30.0
+2555,Papas Supreme,1,6.0,6.0
+2556,Lomo Saltado,1,13.25,13.25
+2557,Tacos Mixtos,1,12.0,12.0
+2557,Hamburguesa Doble,1,11.0,11.0
+2558,Papas Supreme,1,6.0,6.0
+2558,Hamburguesa Doble,1,11.0,11.0
+2558,Nachos Supremos,3,10.5,31.5
+2559,Pizza Hawaiana Mediana,3,15.0,45.0
+2559,Ceviche Mixto,2,16.25,32.5
+2559,Lomo Saltado,3,13.25,39.75
+2559,Hamburguesa BBQ,2,9.5,19.0
+2560,Pizza Hawaiana Mediana,2,15.0,30.0
+2561,Lomo Saltado,3,13.25,39.75
+2561,Cola 1L,1,3.0,3.0
+2561,Pizza Hawaiana Mediana,1,15.0,15.0
+2561,Tacos Mixtos,1,12.0,12.0
+2562,Alitas BBQ,1,14.75,14.75
+2563,Ceviche Mixto,3,16.25,48.75
+2563,Encebollado,3,7.5,22.5
+2563,Cola 1L,1,3.0,3.0
+2563,Lomo Saltado,3,13.25,39.75
+2563,Pizza Hawaiana Mediana,2,15.0,30.0
+2564,Pizza Pepperoni Familiar,1,18.5,18.5
+2564,Hamburguesa Doble,2,11.0,22.0
+2564,Ceviche Mixto,2,16.25,32.5
+2564,Cola 1L,1,3.0,3.0
+2565,Encebollado,3,7.5,22.5
+2565,Lomo Saltado,1,13.25,13.25
+2565,Papas Supreme,2,6.0,12.0
+2566,Pizza Pepperoni Familiar,3,18.5,55.5
+2566,Lomo Saltado,2,13.25,26.5
+2566,Cola 1L,2,3.0,6.0
+2567,Cola 1L,2,3.0,6.0
+2568,Pizza Hawaiana Mediana,1,15.0,15.0
+2568,Hamburguesa Doble,1,11.0,11.0
+2569,Lomo Saltado,1,13.25,13.25
+2569,Hamburguesa Doble,2,11.0,22.0
+2569,Hamburguesa BBQ,3,9.5,28.5
+2570,Hamburguesa BBQ,2,9.5,19.0
+2570,Tacos Mixtos,1,12.0,12.0
+2571,Lomo Saltado,1,13.25,13.25
+2571,Pizza Hawaiana Mediana,1,15.0,15.0
+2572,Alitas BBQ,2,14.75,29.5
+2572,Cola 1L,1,3.0,3.0
+2572,Lomo Saltado,2,13.25,26.5
+2572,Ceviche Mixto,2,16.25,32.5
+2572,Tacos Mixtos,3,12.0,36.0
+2573,Limonada,3,2.5,7.5
+2573,Ceviche Mixto,1,16.25,16.25
+2573,Encebollado,1,7.5,7.5
+2573,Tacos Mixtos,2,12.0,24.0
+2573,Hamburguesa Doble,3,11.0,33.0
+2574,Limonada,2,2.5,5.0
+2574,Tacos Mixtos,3,12.0,36.0
+2574,Papas Supreme,2,6.0,12.0
+2574,Pizza Hawaiana Mediana,2,15.0,30.0
+2574,Encebollado,1,7.5,7.5
+2575,Pizza Pepperoni Familiar,1,18.5,18.5
+2575,Lomo Saltado,2,13.25,26.5
+2575,Ceviche Mixto,3,16.25,48.75
+2576,Hamburguesa BBQ,3,9.5,28.5
+2576,Pizza Hawaiana Mediana,1,15.0,15.0
+2576,Limonada,2,2.5,5.0
+2576,Alitas BBQ,3,14.75,44.25
+2576,Ceviche Mixto,1,16.25,16.25
+2577,Brownie con Helado,3,5.5,16.5
+2577,Papas Supreme,1,6.0,6.0
+2577,Hamburguesa BBQ,2,9.5,19.0
+2578,Hamburguesa BBQ,3,9.5,28.5
+2579,Pizza Hawaiana Mediana,2,15.0,30.0
+2579,Brownie con Helado,1,5.5,5.5
+2579,Hamburguesa BBQ,3,9.5,28.5
+2579,Papas Supreme,3,6.0,18.0
+2580,Ceviche Mixto,2,16.25,32.5
+2580,Pizza Pepperoni Familiar,3,18.5,55.5
+2580,Pizza Hawaiana Mediana,1,15.0,15.0
+2580,Brownie con Helado,2,5.5,11.0
+2581,Hamburguesa BBQ,1,9.5,9.5
+2581,Hamburguesa Doble,2,11.0,22.0
+2581,Cola 1L,3,3.0,9.0
+2581,Limonada,2,2.5,5.0
+2582,Pizza Pepperoni Familiar,1,18.5,18.5
+2582,Nachos Supremos,1,10.5,10.5
+2582,Lomo Saltado,2,13.25,26.5
+2582,Encebollado,2,7.5,15.0
+2583,Hamburguesa BBQ,3,9.5,28.5
+2583,Nachos Supremos,3,10.5,31.5
+2584,Ceviche Mixto,2,16.25,32.5
+2584,Encebollado,2,7.5,15.0
+2584,Hamburguesa BBQ,1,9.5,9.5
+2584,Pizza Pepperoni Familiar,3,18.5,55.5
+2585,Hamburguesa Doble,3,11.0,33.0
+2585,Tacos Mixtos,1,12.0,12.0
+2585,Limonada,1,2.5,2.5
+2585,Nachos Supremos,3,10.5,31.5
+2585,Encebollado,1,7.5,7.5
+2586,Limonada,1,2.5,2.5
+2586,Nachos Supremos,3,10.5,31.5
+2586,Cola 1L,2,3.0,6.0
+2586,Brownie con Helado,3,5.5,16.5
+2586,Alitas BBQ,3,14.75,44.25
+2587,Brownie con Helado,3,5.5,16.5
+2587,Ceviche Mixto,1,16.25,16.25
+2588,Hamburguesa BBQ,2,9.5,19.0
+2589,Ceviche Mixto,3,16.25,48.75
+2589,Nachos Supremos,1,10.5,10.5
+2589,Hamburguesa Doble,3,11.0,33.0
+2589,Pizza Hawaiana Mediana,3,15.0,45.0
+2590,Nachos Supremos,3,10.5,31.5
+2590,Tacos Mixtos,1,12.0,12.0
+2590,Brownie con Helado,1,5.5,5.5
+2590,Papas Supreme,2,6.0,12.0
+2591,Hamburguesa Doble,2,11.0,22.0
+2592,Pizza Pepperoni Familiar,2,18.5,37.0
+2592,Nachos Supremos,2,10.5,21.0
+2592,Limonada,3,2.5,7.5
+2592,Pizza Hawaiana Mediana,1,15.0,15.0
+2592,Papas Supreme,1,6.0,6.0
+2593,Papas Supreme,2,6.0,12.0
+2593,Limonada,3,2.5,7.5
+2593,Pizza Pepperoni Familiar,3,18.5,55.5
+2593,Tacos Mixtos,3,12.0,36.0
+2593,Pizza Hawaiana Mediana,1,15.0,15.0
+2594,Pizza Pepperoni Familiar,1,18.5,18.5
+2594,Ceviche Mixto,1,16.25,16.25
+2595,Tacos Mixtos,1,12.0,12.0
+2595,Ceviche Mixto,1,16.25,16.25
+2595,Hamburguesa Doble,1,11.0,11.0
+2595,Brownie con Helado,1,5.5,5.5
+2595,Encebollado,3,7.5,22.5
+2596,Papas Supreme,2,6.0,12.0
+2596,Cola 1L,1,3.0,3.0
+2596,Hamburguesa Doble,3,11.0,33.0
+2597,Nachos Supremos,2,10.5,21.0
+2597,Alitas BBQ,3,14.75,44.25
+2598,Pizza Hawaiana Mediana,3,15.0,45.0
+2598,Tacos Mixtos,1,12.0,12.0
+2599,Encebollado,2,7.5,15.0
+2599,Lomo Saltado,1,13.25,13.25
+2599,Pizza Pepperoni Familiar,1,18.5,18.5
+2599,Ceviche Mixto,1,16.25,16.25
+2599,Cola 1L,2,3.0,6.0
+2600,Tacos Mixtos,3,12.0,36.0
+2601,Limonada,2,2.5,5.0
+2601,Hamburguesa Doble,3,11.0,33.0
+2601,Hamburguesa BBQ,2,9.5,19.0
+2601,Pizza Pepperoni Familiar,1,18.5,18.5
+2602,Pizza Pepperoni Familiar,2,18.5,37.0
+2602,Pizza Hawaiana Mediana,1,15.0,15.0
+2602,Alitas BBQ,2,14.75,29.5
+2602,Papas Supreme,2,6.0,12.0
+2602,Tacos Mixtos,1,12.0,12.0
+2603,Alitas BBQ,1,14.75,14.75
+2603,Lomo Saltado,3,13.25,39.75
+2603,Hamburguesa BBQ,1,9.5,9.5
+2604,Alitas BBQ,2,14.75,29.5
+2604,Pizza Pepperoni Familiar,3,18.5,55.5
+2604,Cola 1L,3,3.0,9.0
+2605,Pizza Hawaiana Mediana,1,15.0,15.0
+2605,Cola 1L,1,3.0,3.0
+2605,Encebollado,2,7.5,15.0
+2605,Alitas BBQ,3,14.75,44.25
+2606,Papas Supreme,1,6.0,6.0
+2607,Hamburguesa Doble,3,11.0,33.0
+2608,Hamburguesa Doble,2,11.0,22.0
+2608,Tacos Mixtos,1,12.0,12.0
+2608,Ceviche Mixto,2,16.25,32.5
+2609,Brownie con Helado,1,5.5,5.5
+2609,Encebollado,3,7.5,22.5
+2609,Hamburguesa Doble,1,11.0,11.0
+2609,Papas Supreme,2,6.0,12.0
+2610,Hamburguesa BBQ,1,9.5,9.5
+2610,Lomo Saltado,1,13.25,13.25
+2611,Encebollado,3,7.5,22.5
+2611,Tacos Mixtos,3,12.0,36.0
+2611,Hamburguesa BBQ,1,9.5,9.5
+2611,Ceviche Mixto,3,16.25,48.75
+2612,Alitas BBQ,3,14.75,44.25
+2612,Brownie con Helado,1,5.5,5.5
+2612,Lomo Saltado,3,13.25,39.75
+2612,Hamburguesa BBQ,3,9.5,28.5
+2613,Brownie con Helado,2,5.5,11.0
+2613,Pizza Hawaiana Mediana,2,15.0,30.0
+2613,Hamburguesa Doble,2,11.0,22.0
+2614,Encebollado,2,7.5,15.0
+2614,Nachos Supremos,3,10.5,31.5
+2615,Papas Supreme,1,6.0,6.0
+2615,Brownie con Helado,3,5.5,16.5
+2615,Pizza Hawaiana Mediana,2,15.0,30.0
+2616,Hamburguesa Doble,2,11.0,22.0
+2616,Alitas BBQ,3,14.75,44.25
+2616,Papas Supreme,2,6.0,12.0
+2617,Brownie con Helado,1,5.5,5.5
+2617,Pizza Hawaiana Mediana,3,15.0,45.0
+2617,Limonada,1,2.5,2.5
+2618,Cola 1L,3,3.0,9.0
+2619,Nachos Supremos,3,10.5,31.5
+2620,Cola 1L,2,3.0,6.0
+2620,Tacos Mixtos,3,12.0,36.0
+2621,Encebollado,1,7.5,7.5
+2621,Lomo Saltado,3,13.25,39.75
+2621,Tacos Mixtos,2,12.0,24.0
+2622,Ceviche Mixto,2,16.25,32.5
+2622,Brownie con Helado,1,5.5,5.5
+2623,Alitas BBQ,2,14.75,29.5
+2624,Tacos Mixtos,1,12.0,12.0
+2624,Brownie con Helado,3,5.5,16.5
+2624,Nachos Supremos,1,10.5,10.5
+2625,Pizza Pepperoni Familiar,1,18.5,18.5
+2625,Ceviche Mixto,3,16.25,48.75
+2626,Cola 1L,1,3.0,3.0
+2626,Encebollado,1,7.5,7.5
+2626,Hamburguesa BBQ,1,9.5,9.5
+2626,Alitas BBQ,3,14.75,44.25
+2627,Alitas BBQ,2,14.75,29.5
+2628,Nachos Supremos,3,10.5,31.5
+2628,Hamburguesa Doble,2,11.0,22.0
+2628,Encebollado,2,7.5,15.0
+2628,Pizza Pepperoni Familiar,3,18.5,55.5
+2628,Lomo Saltado,3,13.25,39.75
+2629,Pizza Hawaiana Mediana,3,15.0,45.0
+2630,Limonada,1,2.5,2.5
+2630,Tacos Mixtos,2,12.0,24.0
+2630,Hamburguesa BBQ,3,9.5,28.5
+2631,Ceviche Mixto,2,16.25,32.5
+2631,Limonada,3,2.5,7.5
+2631,Brownie con Helado,1,5.5,5.5
+2631,Pizza Hawaiana Mediana,2,15.0,30.0
+2631,Cola 1L,1,3.0,3.0
+2632,Limonada,2,2.5,5.0
+2632,Nachos Supremos,2,10.5,21.0
+2633,Limonada,2,2.5,5.0
+2633,Tacos Mixtos,2,12.0,24.0
+2633,Nachos Supremos,1,10.5,10.5
+2633,Papas Supreme,2,6.0,12.0
+2633,Alitas BBQ,3,14.75,44.25
+2634,Limonada,3,2.5,7.5
+2634,Pizza Hawaiana Mediana,2,15.0,30.0
+2635,Papas Supreme,3,6.0,18.0
+2635,Limonada,2,2.5,5.0
+2635,Alitas BBQ,2,14.75,29.5
+2635,Tacos Mixtos,3,12.0,36.0
+2636,Tacos Mixtos,2,12.0,24.0
+2636,Papas Supreme,3,6.0,18.0
+2636,Brownie con Helado,3,5.5,16.5
+2636,Limonada,3,2.5,7.5
+2637,Hamburguesa BBQ,3,9.5,28.5
+2638,Tacos Mixtos,1,12.0,12.0
+2638,Nachos Supremos,3,10.5,31.5
+2638,Pizza Hawaiana Mediana,2,15.0,30.0
+2638,Papas Supreme,3,6.0,18.0
+2638,Hamburguesa Doble,1,11.0,11.0
+2639,Limonada,3,2.5,7.5
+2639,Encebollado,3,7.5,22.5
+2639,Hamburguesa Doble,1,11.0,11.0
+2640,Papas Supreme,2,6.0,12.0
+2641,Brownie con Helado,3,5.5,16.5
+2641,Pizza Hawaiana Mediana,3,15.0,45.0
+2641,Pizza Pepperoni Familiar,1,18.5,18.5
+2641,Tacos Mixtos,3,12.0,36.0
+2641,Limonada,3,2.5,7.5
+2642,Ceviche Mixto,3,16.25,48.75
+2642,Cola 1L,1,3.0,3.0
+2642,Tacos Mixtos,3,12.0,36.0
+2643,Hamburguesa Doble,3,11.0,33.0
+2643,Limonada,3,2.5,7.5
+2643,Nachos Supremos,1,10.5,10.5
+2643,Encebollado,2,7.5,15.0
+2643,Hamburguesa BBQ,2,9.5,19.0
+2644,Cola 1L,3,3.0,9.0
+2644,Pizza Pepperoni Familiar,2,18.5,37.0
+2644,Hamburguesa BBQ,2,9.5,19.0
+2644,Brownie con Helado,1,5.5,5.5
+2644,Hamburguesa Doble,3,11.0,33.0
+2645,Hamburguesa Doble,2,11.0,22.0
+2645,Hamburguesa BBQ,3,9.5,28.5
+2645,Alitas BBQ,2,14.75,29.5
+2646,Tacos Mixtos,1,12.0,12.0
+2646,Cola 1L,2,3.0,6.0
+2646,Brownie con Helado,3,5.5,16.5
+2646,Alitas BBQ,3,14.75,44.25
+2647,Lomo Saltado,2,13.25,26.5
+2647,Papas Supreme,2,6.0,12.0
+2648,Alitas BBQ,3,14.75,44.25
+2648,Hamburguesa BBQ,1,9.5,9.5
+2648,Lomo Saltado,1,13.25,13.25
+2649,Hamburguesa Doble,3,11.0,33.0
+2650,Cola 1L,1,3.0,3.0
+2650,Tacos Mixtos,1,12.0,12.0
+2651,Encebollado,3,7.5,22.5
+2651,Pizza Hawaiana Mediana,1,15.0,15.0
+2652,Limonada,1,2.5,2.5
+2652,Hamburguesa Doble,2,11.0,22.0
+2652,Pizza Hawaiana Mediana,1,15.0,15.0
+2652,Encebollado,2,7.5,15.0
+2653,Tacos Mixtos,1,12.0,12.0
+2653,Ceviche Mixto,3,16.25,48.75
+2653,Nachos Supremos,3,10.5,31.5
+2654,Alitas BBQ,2,14.75,29.5
+2654,Encebollado,1,7.5,7.5
+2654,Cola 1L,2,3.0,6.0
+2655,Hamburguesa BBQ,2,9.5,19.0
+2655,Papas Supreme,3,6.0,18.0
+2655,Nachos Supremos,2,10.5,21.0
+2656,Pizza Hawaiana Mediana,2,15.0,30.0
+2656,Brownie con Helado,3,5.5,16.5
+2656,Hamburguesa BBQ,2,9.5,19.0
+2657,Ceviche Mixto,2,16.25,32.5
+2658,Tacos Mixtos,3,12.0,36.0
+2658,Alitas BBQ,1,14.75,14.75
+2658,Cola 1L,2,3.0,6.0
+2658,Pizza Pepperoni Familiar,3,18.5,55.5
+2659,Hamburguesa Doble,1,11.0,11.0
+2659,Limonada,1,2.5,2.5
+2659,Nachos Supremos,2,10.5,21.0
+2659,Papas Supreme,2,6.0,12.0
+2659,Lomo Saltado,1,13.25,13.25
+2660,Ceviche Mixto,2,16.25,32.5
+2661,Limonada,2,2.5,5.0
+2661,Ceviche Mixto,3,16.25,48.75
+2661,Hamburguesa BBQ,3,9.5,28.5
+2662,Pizza Hawaiana Mediana,1,15.0,15.0
+2662,Hamburguesa Doble,3,11.0,33.0
+2662,Brownie con Helado,2,5.5,11.0
+2663,Tacos Mixtos,2,12.0,24.0
+2663,Lomo Saltado,3,13.25,39.75
+2663,Hamburguesa BBQ,2,9.5,19.0
+2664,Alitas BBQ,2,14.75,29.5
+2664,Ceviche Mixto,3,16.25,48.75
+2664,Tacos Mixtos,2,12.0,24.0
+2665,Encebollado,1,7.5,7.5
+2665,Papas Supreme,1,6.0,6.0
+2666,Brownie con Helado,1,5.5,5.5
+2666,Tacos Mixtos,3,12.0,36.0
+2666,Cola 1L,3,3.0,9.0
+2667,Alitas BBQ,2,14.75,29.5
+2667,Pizza Pepperoni Familiar,3,18.5,55.5
+2667,Nachos Supremos,1,10.5,10.5
+2667,Tacos Mixtos,3,12.0,36.0
+2668,Pizza Pepperoni Familiar,1,18.5,18.5
+2668,Tacos Mixtos,3,12.0,36.0
+2668,Papas Supreme,3,6.0,18.0
+2668,Hamburguesa Doble,2,11.0,22.0
+2669,Tacos Mixtos,2,12.0,24.0
+2669,Hamburguesa BBQ,1,9.5,9.5
+2670,Ceviche Mixto,2,16.25,32.5
+2670,Hamburguesa BBQ,3,9.5,28.5
+2670,Hamburguesa Doble,1,11.0,11.0
+2671,Alitas BBQ,2,14.75,29.5
+2672,Hamburguesa BBQ,1,9.5,9.5
+2672,Hamburguesa Doble,2,11.0,22.0
+2672,Lomo Saltado,1,13.25,13.25
+2673,Hamburguesa BBQ,2,9.5,19.0
+2673,Nachos Supremos,1,10.5,10.5
+2674,Hamburguesa BBQ,2,9.5,19.0
+2674,Papas Supreme,2,6.0,12.0
+2675,Cola 1L,3,3.0,9.0
+2675,Hamburguesa BBQ,2,9.5,19.0
+2675,Papas Supreme,3,6.0,18.0
+2676,Alitas BBQ,3,14.75,44.25
+2676,Papas Supreme,1,6.0,6.0
+2677,Pizza Hawaiana Mediana,1,15.0,15.0
+2677,Alitas BBQ,1,14.75,14.75
+2677,Nachos Supremos,2,10.5,21.0
+2677,Limonada,3,2.5,7.5
+2677,Cola 1L,3,3.0,9.0
+2678,Hamburguesa BBQ,3,9.5,28.5
+2679,Lomo Saltado,1,13.25,13.25
+2680,Brownie con Helado,3,5.5,16.5
+2680,Lomo Saltado,2,13.25,26.5
+2680,Pizza Pepperoni Familiar,2,18.5,37.0
+2680,Alitas BBQ,3,14.75,44.25
+2680,Encebollado,1,7.5,7.5
+2681,Pizza Pepperoni Familiar,2,18.5,37.0
+2681,Tacos Mixtos,1,12.0,12.0
+2681,Nachos Supremos,1,10.5,10.5
+2681,Lomo Saltado,1,13.25,13.25
+2682,Lomo Saltado,1,13.25,13.25
+2682,Pizza Hawaiana Mediana,3,15.0,45.0
+2682,Cola 1L,3,3.0,9.0
+2682,Alitas BBQ,1,14.75,14.75
+2682,Papas Supreme,2,6.0,12.0
+2683,Tacos Mixtos,2,12.0,24.0
+2683,Hamburguesa BBQ,3,9.5,28.5
+2683,Alitas BBQ,2,14.75,29.5
+2684,Brownie con Helado,1,5.5,5.5
+2684,Alitas BBQ,3,14.75,44.25
+2684,Pizza Pepperoni Familiar,3,18.5,55.5
+2684,Hamburguesa Doble,2,11.0,22.0
+2685,Hamburguesa Doble,1,11.0,11.0
+2686,Nachos Supremos,2,10.5,21.0
+2686,Tacos Mixtos,1,12.0,12.0
+2686,Lomo Saltado,2,13.25,26.5
+2687,Nachos Supremos,3,10.5,31.5
+2687,Ceviche Mixto,1,16.25,16.25
+2687,Alitas BBQ,1,14.75,14.75
+2688,Alitas BBQ,1,14.75,14.75
+2688,Papas Supreme,1,6.0,6.0
+2688,Limonada,1,2.5,2.5
+2689,Lomo Saltado,3,13.25,39.75
+2689,Alitas BBQ,1,14.75,14.75
+2689,Papas Supreme,3,6.0,18.0
+2689,Tacos Mixtos,1,12.0,12.0
+2689,Pizza Hawaiana Mediana,3,15.0,45.0
+2690,Cola 1L,1,3.0,3.0
+2690,Tacos Mixtos,1,12.0,12.0
+2691,Alitas BBQ,3,14.75,44.25
+2691,Hamburguesa Doble,3,11.0,33.0
+2692,Ceviche Mixto,1,16.25,16.25
+2692,Pizza Pepperoni Familiar,2,18.5,37.0
+2692,Hamburguesa BBQ,2,9.5,19.0
+2692,Nachos Supremos,1,10.5,10.5
+2692,Tacos Mixtos,3,12.0,36.0
+2693,Encebollado,2,7.5,15.0
+2693,Pizza Pepperoni Familiar,2,18.5,37.0
+2694,Limonada,2,2.5,5.0
+2694,Papas Supreme,1,6.0,6.0
+2694,Tacos Mixtos,1,12.0,12.0
+2694,Ceviche Mixto,1,16.25,16.25
+2695,Ceviche Mixto,3,16.25,48.75
+2695,Pizza Hawaiana Mediana,2,15.0,30.0
+2695,Encebollado,1,7.5,7.5
+2696,Brownie con Helado,1,5.5,5.5
+2696,Pizza Pepperoni Familiar,3,18.5,55.5
+2696,Ceviche Mixto,3,16.25,48.75
+2696,Papas Supreme,2,6.0,12.0
+2697,Cola 1L,2,3.0,6.0
+2697,Tacos Mixtos,1,12.0,12.0
+2697,Alitas BBQ,1,14.75,14.75
+2697,Papas Supreme,2,6.0,12.0
+2698,Pizza Hawaiana Mediana,1,15.0,15.0
+2698,Encebollado,1,7.5,7.5
+2699,Papas Supreme,1,6.0,6.0
+2699,Cola 1L,2,3.0,6.0
+2699,Limonada,2,2.5,5.0
+2700,Pizza Hawaiana Mediana,3,15.0,45.0
+2700,Hamburguesa Doble,3,11.0,33.0
+2700,Brownie con Helado,2,5.5,11.0
+2700,Alitas BBQ,2,14.75,29.5
+2700,Hamburguesa BBQ,3,9.5,28.5
+2701,Brownie con Helado,1,5.5,5.5
+2702,Encebollado,2,7.5,15.0
+2702,Lomo Saltado,3,13.25,39.75
+2702,Hamburguesa Doble,2,11.0,22.0
+2702,Brownie con Helado,1,5.5,5.5
+2702,Papas Supreme,3,6.0,18.0
+2703,Encebollado,3,7.5,22.5
+2703,Cola 1L,1,3.0,3.0
+2703,Pizza Pepperoni Familiar,1,18.5,18.5
+2704,Hamburguesa Doble,1,11.0,11.0
+2704,Hamburguesa BBQ,3,9.5,28.5
+2704,Cola 1L,3,3.0,9.0
+2704,Ceviche Mixto,2,16.25,32.5
+2704,Pizza Pepperoni Familiar,3,18.5,55.5
+2705,Hamburguesa Doble,3,11.0,33.0
+2705,Brownie con Helado,2,5.5,11.0
+2705,Limonada,1,2.5,2.5
+2705,Hamburguesa BBQ,2,9.5,19.0
+2705,Nachos Supremos,1,10.5,10.5
+2706,Hamburguesa Doble,3,11.0,33.0
+2706,Limonada,1,2.5,2.5
+2706,Papas Supreme,1,6.0,6.0
+2707,Hamburguesa BBQ,3,9.5,28.5
+2707,Encebollado,3,7.5,22.5
+2707,Pizza Hawaiana Mediana,3,15.0,45.0
+2708,Hamburguesa Doble,1,11.0,11.0
+2708,Cola 1L,3,3.0,9.0
+2708,Lomo Saltado,3,13.25,39.75
+2708,Alitas BBQ,3,14.75,44.25
+2709,Pizza Hawaiana Mediana,3,15.0,45.0
+2710,Tacos Mixtos,1,12.0,12.0
+2710,Pizza Hawaiana Mediana,3,15.0,45.0
+2710,Pizza Pepperoni Familiar,2,18.5,37.0
+2711,Papas Supreme,1,6.0,6.0
+2712,Papas Supreme,3,6.0,18.0
+2712,Nachos Supremos,3,10.5,31.5
+2712,Pizza Pepperoni Familiar,2,18.5,37.0
+2712,Encebollado,3,7.5,22.5
+2713,Alitas BBQ,1,14.75,14.75
+2713,Lomo Saltado,2,13.25,26.5
+2714,Tacos Mixtos,1,12.0,12.0
+2714,Alitas BBQ,3,14.75,44.25
+2715,Brownie con Helado,2,5.5,11.0
+2715,Hamburguesa BBQ,1,9.5,9.5
+2715,Ceviche Mixto,1,16.25,16.25
+2716,Ceviche Mixto,3,16.25,48.75
+2716,Alitas BBQ,2,14.75,29.5
+2716,Hamburguesa BBQ,2,9.5,19.0
+2716,Tacos Mixtos,1,12.0,12.0
+2717,Hamburguesa Doble,2,11.0,22.0
+2717,Ceviche Mixto,3,16.25,48.75
+2718,Cola 1L,3,3.0,9.0
+2718,Papas Supreme,2,6.0,12.0
+2718,Encebollado,2,7.5,15.0
+2718,Alitas BBQ,2,14.75,29.5
+2719,Tacos Mixtos,3,12.0,36.0
+2719,Pizza Hawaiana Mediana,3,15.0,45.0
+2719,Papas Supreme,3,6.0,18.0
+2719,Hamburguesa Doble,3,11.0,33.0
+2719,Ceviche Mixto,1,16.25,16.25
+2720,Lomo Saltado,1,13.25,13.25
+2720,Limonada,3,2.5,7.5
+2720,Hamburguesa BBQ,2,9.5,19.0
+2721,Tacos Mixtos,3,12.0,36.0
+2721,Hamburguesa Doble,2,11.0,22.0
+2721,Papas Supreme,1,6.0,6.0
+2722,Hamburguesa Doble,1,11.0,11.0
+2722,Papas Supreme,1,6.0,6.0
+2723,Alitas BBQ,2,14.75,29.5
+2724,Alitas BBQ,1,14.75,14.75
+2724,Pizza Pepperoni Familiar,3,18.5,55.5
+2724,Papas Supreme,2,6.0,12.0
+2724,Brownie con Helado,1,5.5,5.5
+2724,Nachos Supremos,1,10.5,10.5
+2725,Nachos Supremos,2,10.5,21.0
+2725,Hamburguesa Doble,1,11.0,11.0
+2726,Brownie con Helado,2,5.5,11.0
+2727,Brownie con Helado,3,5.5,16.5
+2727,Lomo Saltado,1,13.25,13.25
+2727,Pizza Hawaiana Mediana,2,15.0,30.0
+2727,Cola 1L,1,3.0,3.0
+2728,Papas Supreme,2,6.0,12.0
+2728,Ceviche Mixto,3,16.25,48.75
+2728,Limonada,3,2.5,7.5
+2728,Nachos Supremos,1,10.5,10.5
+2728,Cola 1L,2,3.0,6.0
+2729,Encebollado,3,7.5,22.5
+2729,Alitas BBQ,1,14.75,14.75
+2729,Lomo Saltado,1,13.25,13.25
+2729,Brownie con Helado,1,5.5,5.5
+2729,Pizza Pepperoni Familiar,2,18.5,37.0
+2730,Limonada,3,2.5,7.5
+2730,Nachos Supremos,2,10.5,21.0
+2730,Brownie con Helado,3,5.5,16.5
+2730,Hamburguesa BBQ,3,9.5,28.5
+2731,Alitas BBQ,1,14.75,14.75
+2732,Hamburguesa Doble,2,11.0,22.0
+2732,Cola 1L,2,3.0,6.0
+2732,Limonada,3,2.5,7.5
+2733,Pizza Hawaiana Mediana,1,15.0,15.0
+2733,Cola 1L,1,3.0,3.0
+2734,Encebollado,1,7.5,7.5
+2735,Brownie con Helado,3,5.5,16.5
+2736,Hamburguesa BBQ,2,9.5,19.0
+2737,Tacos Mixtos,3,12.0,36.0
+2737,Cola 1L,2,3.0,6.0
+2738,Nachos Supremos,2,10.5,21.0
+2738,Pizza Pepperoni Familiar,1,18.5,18.5
+2738,Papas Supreme,1,6.0,6.0
+2738,Hamburguesa BBQ,1,9.5,9.5
+2738,Tacos Mixtos,3,12.0,36.0
+2739,Papas Supreme,3,6.0,18.0
+2739,Cola 1L,3,3.0,9.0
+2739,Encebollado,2,7.5,15.0
+2739,Alitas BBQ,2,14.75,29.5
+2740,Encebollado,1,7.5,7.5
+2740,Alitas BBQ,2,14.75,29.5
+2741,Lomo Saltado,2,13.25,26.5
+2741,Limonada,2,2.5,5.0
+2741,Ceviche Mixto,2,16.25,32.5
+2741,Brownie con Helado,2,5.5,11.0
+2742,Tacos Mixtos,2,12.0,24.0
+2742,Cola 1L,1,3.0,3.0
+2742,Alitas BBQ,2,14.75,29.5
+2742,Hamburguesa Doble,1,11.0,11.0
+2743,Limonada,1,2.5,2.5
+2744,Tacos Mixtos,3,12.0,36.0
+2744,Papas Supreme,3,6.0,18.0
+2744,Brownie con Helado,1,5.5,5.5
+2744,Nachos Supremos,3,10.5,31.5
+2745,Tacos Mixtos,3,12.0,36.0
+2745,Papas Supreme,1,6.0,6.0
+2745,Lomo Saltado,2,13.25,26.5
+2745,Limonada,2,2.5,5.0
+2745,Ceviche Mixto,1,16.25,16.25
+2746,Cola 1L,1,3.0,3.0
+2747,Lomo Saltado,3,13.25,39.75
+2748,Cola 1L,2,3.0,6.0
+2748,Tacos Mixtos,3,12.0,36.0
+2749,Lomo Saltado,2,13.25,26.5
+2750,Pizza Pepperoni Familiar,2,18.5,37.0
+2750,Limonada,1,2.5,2.5
+2750,Papas Supreme,2,6.0,12.0
+2750,Ceviche Mixto,2,16.25,32.5
+2750,Alitas BBQ,2,14.75,29.5
+2751,Pizza Hawaiana Mediana,1,15.0,15.0
+2751,Lomo Saltado,3,13.25,39.75
+2751,Cola 1L,2,3.0,6.0
+2752,Limonada,1,2.5,2.5
+2753,Hamburguesa BBQ,1,9.5,9.5
+2754,Papas Supreme,2,6.0,12.0
+2754,Limonada,3,2.5,7.5
+2754,Hamburguesa BBQ,3,9.5,28.5
+2754,Lomo Saltado,3,13.25,39.75
+2755,Ceviche Mixto,1,16.25,16.25
+2755,Tacos Mixtos,1,12.0,12.0
+2756,Alitas BBQ,1,14.75,14.75
+2756,Brownie con Helado,1,5.5,5.5
+2756,Hamburguesa BBQ,1,9.5,9.5
+2757,Lomo Saltado,2,13.25,26.5
+2757,Tacos Mixtos,2,12.0,24.0
+2757,Limonada,2,2.5,5.0
+2758,Lomo Saltado,1,13.25,13.25
+2758,Ceviche Mixto,3,16.25,48.75
+2758,Brownie con Helado,2,5.5,11.0
+2758,Hamburguesa BBQ,2,9.5,19.0
+2759,Encebollado,2,7.5,15.0
+2760,Encebollado,1,7.5,7.5
+2760,Hamburguesa BBQ,2,9.5,19.0
+2760,Lomo Saltado,1,13.25,13.25
+2760,Cola 1L,1,3.0,3.0
+2761,Cola 1L,3,3.0,9.0
+2761,Papas Supreme,1,6.0,6.0
+2761,Encebollado,3,7.5,22.5
+2762,Limonada,3,2.5,7.5
+2762,Hamburguesa Doble,2,11.0,22.0
+2762,Tacos Mixtos,2,12.0,24.0
+2763,Tacos Mixtos,3,12.0,36.0
+2764,Limonada,1,2.5,2.5
+2764,Hamburguesa BBQ,2,9.5,19.0
+2764,Tacos Mixtos,1,12.0,12.0
+2765,Papas Supreme,1,6.0,6.0
+2765,Ceviche Mixto,2,16.25,32.5
+2766,Pizza Hawaiana Mediana,2,15.0,30.0
+2766,Tacos Mixtos,3,12.0,36.0
+2766,Lomo Saltado,2,13.25,26.5
+2766,Hamburguesa BBQ,3,9.5,28.5
+2767,Pizza Hawaiana Mediana,1,15.0,15.0
+2768,Cola 1L,2,3.0,6.0
+2769,Pizza Hawaiana Mediana,2,15.0,30.0
+2769,Brownie con Helado,2,5.5,11.0
+2770,Lomo Saltado,1,13.25,13.25
+2770,Hamburguesa BBQ,2,9.5,19.0
+2771,Encebollado,3,7.5,22.5
+2771,Brownie con Helado,2,5.5,11.0
+2771,Cola 1L,1,3.0,3.0
+2772,Limonada,2,2.5,5.0
+2772,Pizza Hawaiana Mediana,3,15.0,45.0
+2772,Papas Supreme,1,6.0,6.0
+2773,Tacos Mixtos,2,12.0,24.0
+2773,Hamburguesa Doble,2,11.0,22.0
+2773,Ceviche Mixto,1,16.25,16.25
+2774,Brownie con Helado,3,5.5,16.5
+2774,Papas Supreme,3,6.0,18.0
+2775,Ceviche Mixto,1,16.25,16.25
+2775,Tacos Mixtos,2,12.0,24.0
+2776,Ceviche Mixto,1,16.25,16.25
+2777,Limonada,2,2.5,5.0
+2777,Tacos Mixtos,3,12.0,36.0
+2777,Pizza Hawaiana Mediana,1,15.0,15.0
+2777,Alitas BBQ,2,14.75,29.5
+2778,Ceviche Mixto,2,16.25,32.5
+2778,Papas Supreme,2,6.0,12.0
+2778,Limonada,1,2.5,2.5
+2778,Nachos Supremos,3,10.5,31.5
+2779,Cola 1L,1,3.0,3.0
+2780,Nachos Supremos,3,10.5,31.5
+2780,Limonada,3,2.5,7.5
+2780,Lomo Saltado,1,13.25,13.25
+2780,Hamburguesa Doble,2,11.0,22.0
+2781,Papas Supreme,2,6.0,12.0
+2781,Encebollado,2,7.5,15.0
+2782,Lomo Saltado,1,13.25,13.25
+2782,Brownie con Helado,1,5.5,5.5
+2782,Nachos Supremos,2,10.5,21.0
+2782,Cola 1L,3,3.0,9.0
+2783,Nachos Supremos,1,10.5,10.5
+2783,Pizza Pepperoni Familiar,2,18.5,37.0
+2783,Ceviche Mixto,3,16.25,48.75
+2783,Pizza Hawaiana Mediana,3,15.0,45.0
+2783,Papas Supreme,1,6.0,6.0
+2784,Hamburguesa Doble,3,11.0,33.0
+2785,Ceviche Mixto,1,16.25,16.25
+2786,Alitas BBQ,2,14.75,29.5
+2786,Tacos Mixtos,2,12.0,24.0
+2786,Encebollado,3,7.5,22.5
+2786,Brownie con Helado,3,5.5,16.5
+2786,Hamburguesa Doble,2,11.0,22.0
+2787,Limonada,3,2.5,7.5
+2787,Papas Supreme,2,6.0,12.0
+2787,Brownie con Helado,1,5.5,5.5
+2787,Tacos Mixtos,2,12.0,24.0
+2788,Pizza Pepperoni Familiar,3,18.5,55.5
+2788,Tacos Mixtos,2,12.0,24.0
+2788,Alitas BBQ,1,14.75,14.75
+2788,Nachos Supremos,3,10.5,31.5
+2789,Cola 1L,1,3.0,3.0
+2789,Limonada,3,2.5,7.5
+2789,Pizza Pepperoni Familiar,3,18.5,55.5
+2789,Alitas BBQ,2,14.75,29.5
+2789,Papas Supreme,1,6.0,6.0
+2790,Encebollado,3,7.5,22.5
+2791,Pizza Hawaiana Mediana,1,15.0,15.0
+2792,Encebollado,2,7.5,15.0
+2792,Nachos Supremos,1,10.5,10.5
+2792,Limonada,1,2.5,2.5
+2793,Tacos Mixtos,3,12.0,36.0
+2793,Nachos Supremos,1,10.5,10.5
+2793,Alitas BBQ,3,14.75,44.25
+2793,Lomo Saltado,2,13.25,26.5
+2793,Pizza Hawaiana Mediana,1,15.0,15.0
+2794,Pizza Pepperoni Familiar,2,18.5,37.0
+2794,Alitas BBQ,1,14.75,14.75
+2794,Hamburguesa BBQ,1,9.5,9.5
+2794,Tacos Mixtos,3,12.0,36.0
+2794,Hamburguesa Doble,2,11.0,22.0
+2795,Nachos Supremos,1,10.5,10.5
+2795,Pizza Hawaiana Mediana,3,15.0,45.0
+2795,Papas Supreme,2,6.0,12.0
+2795,Hamburguesa BBQ,3,9.5,28.5
+2796,Limonada,2,2.5,5.0
+2796,Hamburguesa BBQ,3,9.5,28.5
+2797,Brownie con Helado,1,5.5,5.5
+2797,Cola 1L,2,3.0,6.0
+2798,Limonada,3,2.5,7.5
+2798,Nachos Supremos,3,10.5,31.5
+2798,Cola 1L,1,3.0,3.0
+2798,Papas Supreme,2,6.0,12.0
+2798,Ceviche Mixto,2,16.25,32.5
+2799,Hamburguesa Doble,2,11.0,22.0
+2799,Papas Supreme,2,6.0,12.0
+2799,Ceviche Mixto,1,16.25,16.25
+2800,Nachos Supremos,3,10.5,31.5
+2800,Tacos Mixtos,1,12.0,12.0
+2800,Hamburguesa Doble,1,11.0,11.0
+2800,Lomo Saltado,3,13.25,39.75
+2800,Papas Supreme,3,6.0,18.0
+2801,Alitas BBQ,1,14.75,14.75
+2801,Papas Supreme,2,6.0,12.0
+2802,Encebollado,3,7.5,22.5
+2803,Ceviche Mixto,1,16.25,16.25
+2804,Alitas BBQ,1,14.75,14.75
+2804,Encebollado,1,7.5,7.5
+2804,Hamburguesa Doble,3,11.0,33.0
+2805,Papas Supreme,3,6.0,18.0
+2805,Pizza Pepperoni Familiar,3,18.5,55.5
+2805,Hamburguesa BBQ,2,9.5,19.0
+2805,Pizza Hawaiana Mediana,2,15.0,30.0
+2805,Ceviche Mixto,1,16.25,16.25
+2806,Ceviche Mixto,1,16.25,16.25
+2806,Papas Supreme,1,6.0,6.0
+2806,Encebollado,1,7.5,7.5
+2806,Lomo Saltado,2,13.25,26.5
+2806,Hamburguesa Doble,3,11.0,33.0
+2807,Pizza Pepperoni Familiar,3,18.5,55.5
+2807,Lomo Saltado,2,13.25,26.5
+2807,Nachos Supremos,2,10.5,21.0
+2808,Hamburguesa Doble,2,11.0,22.0
+2808,Encebollado,1,7.5,7.5
+2808,Papas Supreme,3,6.0,18.0
+2809,Pizza Hawaiana Mediana,1,15.0,15.0
+2809,Encebollado,2,7.5,15.0
+2809,Alitas BBQ,2,14.75,29.5
+2809,Tacos Mixtos,2,12.0,24.0
+2810,Pizza Hawaiana Mediana,3,15.0,45.0
+2810,Papas Supreme,3,6.0,18.0
+2811,Hamburguesa Doble,1,11.0,11.0
+2812,Nachos Supremos,2,10.5,21.0
+2812,Pizza Hawaiana Mediana,3,15.0,45.0
+2813,Hamburguesa BBQ,2,9.5,19.0
+2813,Pizza Pepperoni Familiar,1,18.5,18.5
+2814,Pizza Hawaiana Mediana,2,15.0,30.0
+2815,Brownie con Helado,1,5.5,5.5
+2815,Alitas BBQ,3,14.75,44.25
+2815,Nachos Supremos,2,10.5,21.0
+2815,Encebollado,1,7.5,7.5
+2816,Brownie con Helado,1,5.5,5.5
+2816,Pizza Pepperoni Familiar,2,18.5,37.0
+2817,Tacos Mixtos,2,12.0,24.0
+2817,Hamburguesa Doble,1,11.0,11.0
+2817,Lomo Saltado,1,13.25,13.25
+2817,Hamburguesa BBQ,1,9.5,9.5
+2818,Ceviche Mixto,2,16.25,32.5
+2819,Tacos Mixtos,3,12.0,36.0
+2819,Pizza Pepperoni Familiar,2,18.5,37.0
+2819,Lomo Saltado,2,13.25,26.5
+2819,Encebollado,3,7.5,22.5
+2819,Ceviche Mixto,2,16.25,32.5
+2820,Limonada,1,2.5,2.5
+2820,Ceviche Mixto,1,16.25,16.25
+2820,Cola 1L,1,3.0,3.0
+2820,Alitas BBQ,1,14.75,14.75
+2821,Encebollado,3,7.5,22.5
+2821,Nachos Supremos,2,10.5,21.0
+2822,Brownie con Helado,2,5.5,11.0
+2822,Tacos Mixtos,2,12.0,24.0
+2822,Papas Supreme,3,6.0,18.0
+2822,Ceviche Mixto,3,16.25,48.75
+2823,Alitas BBQ,3,14.75,44.25
+2823,Lomo Saltado,2,13.25,26.5
+2823,Limonada,2,2.5,5.0
+2823,Encebollado,1,7.5,7.5
+2823,Pizza Pepperoni Familiar,1,18.5,18.5
+2824,Hamburguesa BBQ,2,9.5,19.0
+2824,Papas Supreme,3,6.0,18.0
+2825,Encebollado,2,7.5,15.0
+2825,Papas Supreme,1,6.0,6.0
+2825,Hamburguesa Doble,2,11.0,22.0
+2825,Ceviche Mixto,1,16.25,16.25
+2826,Encebollado,1,7.5,7.5
+2826,Lomo Saltado,1,13.25,13.25
+2826,Pizza Hawaiana Mediana,2,15.0,30.0
+2826,Cola 1L,1,3.0,3.0
+2826,Hamburguesa BBQ,1,9.5,9.5
+2827,Brownie con Helado,2,5.5,11.0
+2827,Hamburguesa BBQ,2,9.5,19.0
+2828,Pizza Hawaiana Mediana,1,15.0,15.0
+2828,Lomo Saltado,2,13.25,26.5
+2828,Papas Supreme,2,6.0,12.0
+2828,Hamburguesa Doble,3,11.0,33.0
+2828,Alitas BBQ,1,14.75,14.75
+2829,Pizza Hawaiana Mediana,1,15.0,15.0
+2830,Limonada,3,2.5,7.5
+2830,Papas Supreme,1,6.0,6.0
+2830,Alitas BBQ,2,14.75,29.5
+2830,Hamburguesa Doble,1,11.0,11.0
+2830,Lomo Saltado,2,13.25,26.5
+2831,Cola 1L,1,3.0,3.0
+2831,Tacos Mixtos,1,12.0,12.0
+2831,Papas Supreme,2,6.0,12.0
+2831,Hamburguesa BBQ,2,9.5,19.0
+2832,Limonada,2,2.5,5.0
+2832,Tacos Mixtos,2,12.0,24.0
+2832,Papas Supreme,1,6.0,6.0
+2833,Limonada,3,2.5,7.5
+2833,Papas Supreme,2,6.0,12.0
+2833,Nachos Supremos,1,10.5,10.5
+2833,Alitas BBQ,2,14.75,29.5
+2834,Ceviche Mixto,1,16.25,16.25
+2835,Brownie con Helado,2,5.5,11.0
+2836,Ceviche Mixto,1,16.25,16.25
+2837,Hamburguesa BBQ,3,9.5,28.5
+2837,Cola 1L,2,3.0,6.0
+2837,Alitas BBQ,2,14.75,29.5
+2838,Hamburguesa Doble,1,11.0,11.0
+2839,Tacos Mixtos,1,12.0,12.0
+2840,Hamburguesa Doble,2,11.0,22.0
+2840,Lomo Saltado,2,13.25,26.5
+2840,Cola 1L,2,3.0,6.0
+2840,Tacos Mixtos,1,12.0,12.0
+2840,Pizza Pepperoni Familiar,3,18.5,55.5
+2841,Pizza Pepperoni Familiar,2,18.5,37.0
+2841,Ceviche Mixto,1,16.25,16.25
+2842,Papas Supreme,1,6.0,6.0
+2843,Cola 1L,2,3.0,6.0
+2843,Hamburguesa BBQ,2,9.5,19.0
+2843,Limonada,1,2.5,2.5
+2844,Ceviche Mixto,1,16.25,16.25
+2845,Hamburguesa Doble,1,11.0,11.0
+2846,Encebollado,2,7.5,15.0
+2846,Pizza Hawaiana Mediana,2,15.0,30.0
+2846,Cola 1L,3,3.0,9.0
+2847,Brownie con Helado,1,5.5,5.5
+2847,Hamburguesa Doble,3,11.0,33.0
+2847,Pizza Hawaiana Mediana,3,15.0,45.0
+2847,Tacos Mixtos,3,12.0,36.0
+2847,Hamburguesa BBQ,1,9.5,9.5
+2848,Hamburguesa Doble,1,11.0,11.0
+2848,Papas Supreme,3,6.0,18.0
+2848,Cola 1L,2,3.0,6.0
+2848,Encebollado,2,7.5,15.0
+2849,Encebollado,3,7.5,22.5
+2850,Cola 1L,2,3.0,6.0
+2851,Ceviche Mixto,2,16.25,32.5
+2852,Lomo Saltado,2,13.25,26.5
+2852,Ceviche Mixto,2,16.25,32.5
+2853,Alitas BBQ,1,14.75,14.75
+2853,Hamburguesa BBQ,2,9.5,19.0
+2853,Encebollado,3,7.5,22.5
+2854,Pizza Pepperoni Familiar,1,18.5,18.5
+2854,Brownie con Helado,3,5.5,16.5
+2855,Limonada,1,2.5,2.5
+2855,Encebollado,3,7.5,22.5
+2855,Pizza Pepperoni Familiar,1,18.5,18.5
+2856,Brownie con Helado,2,5.5,11.0
+2856,Limonada,3,2.5,7.5
+2856,Nachos Supremos,2,10.5,21.0
+2857,Hamburguesa Doble,1,11.0,11.0
+2857,Tacos Mixtos,2,12.0,24.0
+2858,Ceviche Mixto,2,16.25,32.5
+2858,Pizza Pepperoni Familiar,3,18.5,55.5
+2858,Hamburguesa Doble,3,11.0,33.0
+2858,Lomo Saltado,1,13.25,13.25
+2859,Cola 1L,1,3.0,3.0
+2859,Papas Supreme,1,6.0,6.0
+2859,Lomo Saltado,2,13.25,26.5
+2860,Ceviche Mixto,2,16.25,32.5
+2861,Nachos Supremos,3,10.5,31.5
+2861,Limonada,1,2.5,2.5
+2861,Hamburguesa BBQ,3,9.5,28.5
+2861,Pizza Pepperoni Familiar,3,18.5,55.5
+2862,Hamburguesa Doble,1,11.0,11.0
+2862,Papas Supreme,3,6.0,18.0
+2862,Hamburguesa BBQ,3,9.5,28.5
+2862,Pizza Pepperoni Familiar,1,18.5,18.5
+2863,Pizza Hawaiana Mediana,1,15.0,15.0
+2863,Ceviche Mixto,1,16.25,16.25
+2863,Hamburguesa BBQ,2,9.5,19.0
+2863,Hamburguesa Doble,1,11.0,11.0
+2864,Encebollado,2,7.5,15.0
+2864,Hamburguesa BBQ,2,9.5,19.0
+2864,Papas Supreme,2,6.0,12.0
+2864,Lomo Saltado,3,13.25,39.75
+2865,Ceviche Mixto,3,16.25,48.75
+2865,Pizza Hawaiana Mediana,3,15.0,45.0
+2865,Nachos Supremos,3,10.5,31.5
+2865,Lomo Saltado,3,13.25,39.75
+2865,Encebollado,1,7.5,7.5
+2866,Pizza Hawaiana Mediana,1,15.0,15.0
+2866,Alitas BBQ,1,14.75,14.75
+2866,Brownie con Helado,1,5.5,5.5
+2866,Tacos Mixtos,2,12.0,24.0
+2866,Nachos Supremos,2,10.5,21.0
+2867,Hamburguesa BBQ,1,9.5,9.5
+2867,Cola 1L,1,3.0,3.0
+2867,Alitas BBQ,1,14.75,14.75
+2867,Tacos Mixtos,1,12.0,12.0
+2868,Pizza Pepperoni Familiar,3,18.5,55.5
+2868,Brownie con Helado,3,5.5,16.5
+2868,Cola 1L,1,3.0,3.0
+2869,Nachos Supremos,1,10.5,10.5
+2869,Lomo Saltado,1,13.25,13.25
+2869,Alitas BBQ,1,14.75,14.75
+2869,Brownie con Helado,2,5.5,11.0
+2869,Ceviche Mixto,3,16.25,48.75
+2870,Encebollado,3,7.5,22.5
+2870,Tacos Mixtos,2,12.0,24.0
+2871,Tacos Mixtos,2,12.0,24.0
+2871,Cola 1L,2,3.0,6.0
+2871,Pizza Pepperoni Familiar,1,18.5,18.5
+2872,Brownie con Helado,3,5.5,16.5
+2873,Ceviche Mixto,3,16.25,48.75
+2873,Cola 1L,2,3.0,6.0
+2873,Hamburguesa BBQ,2,9.5,19.0
+2874,Papas Supreme,3,6.0,18.0
+2874,Cola 1L,3,3.0,9.0
+2874,Alitas BBQ,3,14.75,44.25
+2874,Hamburguesa BBQ,3,9.5,28.5
+2875,Pizza Hawaiana Mediana,2,15.0,30.0
+2875,Lomo Saltado,2,13.25,26.5
+2875,Pizza Pepperoni Familiar,3,18.5,55.5
+2876,Cola 1L,1,3.0,3.0
+2877,Nachos Supremos,2,10.5,21.0
+2877,Hamburguesa BBQ,3,9.5,28.5
+2877,Alitas BBQ,3,14.75,44.25
+2877,Tacos Mixtos,1,12.0,12.0
+2877,Brownie con Helado,3,5.5,16.5
+2878,Encebollado,3,7.5,22.5
+2879,Papas Supreme,3,6.0,18.0
+2879,Pizza Hawaiana Mediana,3,15.0,45.0
+2880,Brownie con Helado,2,5.5,11.0
+2880,Tacos Mixtos,3,12.0,36.0
+2880,Encebollado,2,7.5,15.0
+2880,Pizza Hawaiana Mediana,3,15.0,45.0
+2881,Pizza Pepperoni Familiar,2,18.5,37.0
+2881,Hamburguesa Doble,3,11.0,33.0
+2881,Limonada,3,2.5,7.5
+2881,Encebollado,2,7.5,15.0
+2881,Tacos Mixtos,2,12.0,24.0
+2882,Brownie con Helado,1,5.5,5.5
+2883,Hamburguesa Doble,1,11.0,11.0
+2883,Hamburguesa BBQ,3,9.5,28.5
+2883,Limonada,3,2.5,7.5
+2883,Brownie con Helado,3,5.5,16.5
+2884,Ceviche Mixto,2,16.25,32.5
+2885,Pizza Pepperoni Familiar,1,18.5,18.5
+2886,Pizza Hawaiana Mediana,1,15.0,15.0
+2886,Hamburguesa BBQ,2,9.5,19.0
+2887,Papas Supreme,3,6.0,18.0
+2887,Hamburguesa Doble,2,11.0,22.0
+2888,Limonada,1,2.5,2.5
+2888,Nachos Supremos,1,10.5,10.5
+2888,Hamburguesa BBQ,3,9.5,28.5
+2888,Encebollado,2,7.5,15.0
+2888,Pizza Pepperoni Familiar,3,18.5,55.5
+2889,Limonada,2,2.5,5.0
+2890,Limonada,1,2.5,2.5
+2890,Ceviche Mixto,3,16.25,48.75
+2890,Cola 1L,2,3.0,6.0
+2890,Brownie con Helado,1,5.5,5.5
+2890,Lomo Saltado,3,13.25,39.75
+2891,Hamburguesa BBQ,1,9.5,9.5
+2891,Hamburguesa Doble,1,11.0,11.0
+2892,Brownie con Helado,2,5.5,11.0
+2892,Encebollado,1,7.5,7.5
+2892,Pizza Pepperoni Familiar,3,18.5,55.5
+2892,Cola 1L,1,3.0,3.0
+2893,Tacos Mixtos,2,12.0,24.0
+2894,Pizza Hawaiana Mediana,2,15.0,30.0
+2894,Brownie con Helado,3,5.5,16.5
+2894,Nachos Supremos,2,10.5,21.0
+2895,Brownie con Helado,2,5.5,11.0
+2895,Alitas BBQ,3,14.75,44.25
+2896,Encebollado,2,7.5,15.0
+2896,Ceviche Mixto,3,16.25,48.75
+2896,Pizza Hawaiana Mediana,1,15.0,15.0
+2896,Pizza Pepperoni Familiar,1,18.5,18.5
+2896,Limonada,1,2.5,2.5
+2897,Pizza Pepperoni Familiar,1,18.5,18.5
+2897,Lomo Saltado,3,13.25,39.75
+2897,Encebollado,3,7.5,22.5
+2898,Hamburguesa BBQ,1,9.5,9.5
+2898,Pizza Pepperoni Familiar,3,18.5,55.5
+2898,Limonada,2,2.5,5.0
+2898,Lomo Saltado,2,13.25,26.5
+2899,Brownie con Helado,2,5.5,11.0
+2900,Hamburguesa Doble,2,11.0,22.0
+2900,Tacos Mixtos,1,12.0,12.0
+2901,Cola 1L,3,3.0,9.0
+2901,Tacos Mixtos,3,12.0,36.0
+2901,Hamburguesa BBQ,2,9.5,19.0
+2901,Lomo Saltado,2,13.25,26.5
+2901,Ceviche Mixto,1,16.25,16.25
+2902,Nachos Supremos,2,10.5,21.0
+2902,Pizza Pepperoni Familiar,2,18.5,37.0
+2902,Pizza Hawaiana Mediana,2,15.0,30.0
+2903,Hamburguesa BBQ,3,9.5,28.5
+2903,Ceviche Mixto,1,16.25,16.25
+2903,Pizza Hawaiana Mediana,2,15.0,30.0
+2903,Pizza Pepperoni Familiar,3,18.5,55.5
+2903,Brownie con Helado,3,5.5,16.5
+2904,Ceviche Mixto,1,16.25,16.25
+2904,Nachos Supremos,1,10.5,10.5
+2905,Encebollado,2,7.5,15.0
+2905,Cola 1L,3,3.0,9.0
+2905,Pizza Hawaiana Mediana,1,15.0,15.0
+2905,Lomo Saltado,2,13.25,26.5
+2906,Cola 1L,2,3.0,6.0
+2906,Tacos Mixtos,3,12.0,36.0
+2907,Pizza Hawaiana Mediana,1,15.0,15.0
+2907,Papas Supreme,2,6.0,12.0
+2908,Pizza Pepperoni Familiar,1,18.5,18.5
+2908,Tacos Mixtos,3,12.0,36.0
+2909,Alitas BBQ,2,14.75,29.5
+2910,Pizza Pepperoni Familiar,2,18.5,37.0
+2910,Papas Supreme,2,6.0,12.0
+2911,Ceviche Mixto,2,16.25,32.5
+2911,Hamburguesa BBQ,3,9.5,28.5
+2912,Brownie con Helado,3,5.5,16.5
+2912,Encebollado,3,7.5,22.5
+2912,Ceviche Mixto,2,16.25,32.5
+2913,Encebollado,1,7.5,7.5
+2913,Lomo Saltado,2,13.25,26.5
+2913,Papas Supreme,3,6.0,18.0
+2913,Ceviche Mixto,2,16.25,32.5
+2913,Hamburguesa Doble,1,11.0,11.0
+2914,Hamburguesa BBQ,3,9.5,28.5
+2914,Nachos Supremos,2,10.5,21.0
+2914,Tacos Mixtos,1,12.0,12.0
+2915,Pizza Hawaiana Mediana,1,15.0,15.0
+2915,Hamburguesa Doble,3,11.0,33.0
+2915,Nachos Supremos,3,10.5,31.5
+2916,Hamburguesa Doble,2,11.0,22.0
+2916,Pizza Pepperoni Familiar,3,18.5,55.5
+2916,Ceviche Mixto,3,16.25,48.75
+2917,Alitas BBQ,1,14.75,14.75
+2917,Brownie con Helado,1,5.5,5.5
+2918,Papas Supreme,2,6.0,12.0
+2918,Hamburguesa Doble,3,11.0,33.0
+2918,Encebollado,3,7.5,22.5
+2919,Encebollado,3,7.5,22.5
+2919,Papas Supreme,3,6.0,18.0
+2919,Nachos Supremos,3,10.5,31.5
+2919,Pizza Hawaiana Mediana,2,15.0,30.0
+2920,Nachos Supremos,2,10.5,21.0
+2920,Brownie con Helado,1,5.5,5.5
+2920,Encebollado,2,7.5,15.0
+2921,Nachos Supremos,3,10.5,31.5
+2921,Cola 1L,3,3.0,9.0
+2921,Tacos Mixtos,2,12.0,24.0
+2922,Pizza Pepperoni Familiar,1,18.5,18.5
+2923,Tacos Mixtos,2,12.0,24.0
+2924,Hamburguesa BBQ,2,9.5,19.0
+2924,Lomo Saltado,2,13.25,26.5
+2924,Limonada,3,2.5,7.5
+2924,Hamburguesa Doble,2,11.0,22.0
+2925,Limonada,1,2.5,2.5
+2925,Nachos Supremos,3,10.5,31.5
+2926,Hamburguesa Doble,1,11.0,11.0
+2926,Encebollado,3,7.5,22.5
+2926,Alitas BBQ,3,14.75,44.25
+2926,Lomo Saltado,2,13.25,26.5
+2926,Hamburguesa BBQ,2,9.5,19.0
+2927,Nachos Supremos,2,10.5,21.0
+2927,Cola 1L,1,3.0,3.0
+2927,Alitas BBQ,2,14.75,29.5
+2928,Limonada,1,2.5,2.5
+2928,Lomo Saltado,3,13.25,39.75
+2929,Papas Supreme,1,6.0,6.0
+2929,Hamburguesa Doble,3,11.0,33.0
+2929,Limonada,2,2.5,5.0
+2929,Encebollado,2,7.5,15.0
+2929,Hamburguesa BBQ,3,9.5,28.5
+2930,Hamburguesa Doble,2,11.0,22.0
+2930,Tacos Mixtos,1,12.0,12.0
+2930,Nachos Supremos,2,10.5,21.0
+2930,Alitas BBQ,3,14.75,44.25
+2930,Cola 1L,3,3.0,9.0
+2931,Papas Supreme,1,6.0,6.0
+2931,Limonada,2,2.5,5.0
+2931,Brownie con Helado,3,5.5,16.5
+2931,Pizza Hawaiana Mediana,3,15.0,45.0
+2932,Limonada,3,2.5,7.5
+2932,Tacos Mixtos,3,12.0,36.0
+2932,Hamburguesa BBQ,1,9.5,9.5
+2932,Papas Supreme,1,6.0,6.0
+2933,Nachos Supremos,2,10.5,21.0
+2933,Ceviche Mixto,2,16.25,32.5
+2933,Brownie con Helado,3,5.5,16.5
+2933,Papas Supreme,1,6.0,6.0
+2934,Cola 1L,2,3.0,6.0
+2934,Pizza Hawaiana Mediana,1,15.0,15.0
+2934,Papas Supreme,2,6.0,12.0
+2934,Limonada,1,2.5,2.5
+2935,Cola 1L,1,3.0,3.0
+2935,Limonada,1,2.5,2.5
+2935,Nachos Supremos,3,10.5,31.5
+2936,Pizza Hawaiana Mediana,1,15.0,15.0
+2936,Hamburguesa Doble,1,11.0,11.0
+2937,Pizza Pepperoni Familiar,3,18.5,55.5
+2937,Pizza Hawaiana Mediana,3,15.0,45.0
+2938,Pizza Pepperoni Familiar,3,18.5,55.5
+2938,Cola 1L,1,3.0,3.0
+2938,Hamburguesa BBQ,1,9.5,9.5
+2938,Lomo Saltado,2,13.25,26.5
+2938,Alitas BBQ,1,14.75,14.75
+2939,Pizza Pepperoni Familiar,1,18.5,18.5
+2939,Papas Supreme,3,6.0,18.0
+2940,Pizza Hawaiana Mediana,2,15.0,30.0
+2940,Hamburguesa BBQ,2,9.5,19.0
+2940,Alitas BBQ,3,14.75,44.25
+2940,Hamburguesa Doble,2,11.0,22.0
+2941,Hamburguesa BBQ,2,9.5,19.0
+2941,Lomo Saltado,1,13.25,13.25
+2941,Hamburguesa Doble,1,11.0,11.0
+2941,Nachos Supremos,3,10.5,31.5
+2941,Brownie con Helado,3,5.5,16.5
+2942,Alitas BBQ,3,14.75,44.25
+2942,Hamburguesa BBQ,3,9.5,28.5
+2942,Cola 1L,1,3.0,3.0
+2943,Papas Supreme,2,6.0,12.0
+2943,Pizza Hawaiana Mediana,3,15.0,45.0
+2943,Tacos Mixtos,3,12.0,36.0
+2944,Nachos Supremos,1,10.5,10.5
+2945,Hamburguesa BBQ,3,9.5,28.5
+2945,Encebollado,1,7.5,7.5
+2945,Nachos Supremos,3,10.5,31.5
+2945,Pizza Pepperoni Familiar,1,18.5,18.5
+2946,Lomo Saltado,2,13.25,26.5
+2946,Pizza Hawaiana Mediana,3,15.0,45.0
+2946,Hamburguesa Doble,1,11.0,11.0
+2946,Pizza Pepperoni Familiar,2,18.5,37.0
+2947,Encebollado,3,7.5,22.5
+2947,Hamburguesa BBQ,2,9.5,19.0
+2947,Tacos Mixtos,2,12.0,24.0
+2947,Nachos Supremos,2,10.5,21.0
+2947,Cola 1L,3,3.0,9.0
+2948,Alitas BBQ,1,14.75,14.75
+2948,Encebollado,1,7.5,7.5
+2948,Brownie con Helado,2,5.5,11.0
+2948,Limonada,3,2.5,7.5
+2949,Brownie con Helado,1,5.5,5.5
+2950,Brownie con Helado,3,5.5,16.5
+2950,Limonada,1,2.5,2.5
+2950,Ceviche Mixto,2,16.25,32.5
+2950,Cola 1L,1,3.0,3.0
+2950,Alitas BBQ,3,14.75,44.25
+2951,Cola 1L,1,3.0,3.0
+2951,Hamburguesa Doble,2,11.0,22.0
+2951,Ceviche Mixto,3,16.25,48.75
+2951,Pizza Hawaiana Mediana,2,15.0,30.0
+2952,Lomo Saltado,1,13.25,13.25
+2952,Papas Supreme,1,6.0,6.0
+2952,Alitas BBQ,2,14.75,29.5
+2952,Hamburguesa Doble,2,11.0,22.0
+2953,Encebollado,1,7.5,7.5
+2953,Cola 1L,1,3.0,3.0
+2954,Pizza Hawaiana Mediana,1,15.0,15.0
+2954,Nachos Supremos,2,10.5,21.0
+2954,Ceviche Mixto,3,16.25,48.75
+2955,Cola 1L,1,3.0,3.0
+2955,Papas Supreme,1,6.0,6.0
+2955,Alitas BBQ,3,14.75,44.25
+2955,Ceviche Mixto,2,16.25,32.5
+2955,Nachos Supremos,2,10.5,21.0
+2956,Hamburguesa BBQ,1,9.5,9.5
+2956,Pizza Pepperoni Familiar,2,18.5,37.0
+2956,Brownie con Helado,2,5.5,11.0
+2956,Alitas BBQ,2,14.75,29.5
+2956,Nachos Supremos,2,10.5,21.0
+2957,Alitas BBQ,3,14.75,44.25
+2957,Brownie con Helado,3,5.5,16.5
+2957,Hamburguesa BBQ,1,9.5,9.5
+2957,Papas Supreme,2,6.0,12.0
+2957,Encebollado,3,7.5,22.5
+2958,Pizza Hawaiana Mediana,2,15.0,30.0
+2958,Tacos Mixtos,3,12.0,36.0
+2958,Encebollado,3,7.5,22.5
+2958,Pizza Pepperoni Familiar,1,18.5,18.5
+2959,Encebollado,2,7.5,15.0
+2959,Limonada,2,2.5,5.0
+2959,Cola 1L,3,3.0,9.0
+2959,Alitas BBQ,1,14.75,14.75
+2959,Papas Supreme,3,6.0,18.0
+2960,Hamburguesa BBQ,1,9.5,9.5
+2960,Ceviche Mixto,3,16.25,48.75
+2960,Tacos Mixtos,2,12.0,24.0
+2960,Papas Supreme,2,6.0,12.0
+2961,Lomo Saltado,3,13.25,39.75
+2961,Hamburguesa BBQ,3,9.5,28.5
+2961,Nachos Supremos,1,10.5,10.5
+2961,Ceviche Mixto,2,16.25,32.5
+2962,Lomo Saltado,2,13.25,26.5
+2962,Limonada,1,2.5,2.5
+2963,Lomo Saltado,1,13.25,13.25
+2963,Hamburguesa BBQ,3,9.5,28.5
+2963,Alitas BBQ,1,14.75,14.75
+2964,Limonada,3,2.5,7.5
+2964,Alitas BBQ,3,14.75,44.25
+2965,Brownie con Helado,1,5.5,5.5
+2966,Nachos Supremos,2,10.5,21.0
+2966,Encebollado,3,7.5,22.5
+2966,Papas Supreme,1,6.0,6.0
+2967,Hamburguesa Doble,3,11.0,33.0
+2967,Limonada,1,2.5,2.5
+2967,Encebollado,2,7.5,15.0
+2968,Pizza Hawaiana Mediana,3,15.0,45.0
+2968,Nachos Supremos,2,10.5,21.0
+2969,Hamburguesa BBQ,2,9.5,19.0
+2969,Pizza Pepperoni Familiar,2,18.5,37.0
+2969,Alitas BBQ,3,14.75,44.25
+2970,Tacos Mixtos,2,12.0,24.0
+2970,Encebollado,2,7.5,15.0
+2970,Ceviche Mixto,2,16.25,32.5
+2971,Brownie con Helado,1,5.5,5.5
+2971,Encebollado,3,7.5,22.5
+2971,Ceviche Mixto,1,16.25,16.25
+2972,Ceviche Mixto,1,16.25,16.25
+2972,Hamburguesa BBQ,1,9.5,9.5
+2973,Limonada,2,2.5,5.0
+2973,Pizza Hawaiana Mediana,3,15.0,45.0
+2973,Brownie con Helado,2,5.5,11.0
+2974,Hamburguesa Doble,1,11.0,11.0
+2974,Pizza Hawaiana Mediana,3,15.0,45.0
+2975,Pizza Pepperoni Familiar,3,18.5,55.5
+2975,Hamburguesa Doble,2,11.0,22.0
+2976,Nachos Supremos,1,10.5,10.5
+2976,Hamburguesa BBQ,1,9.5,9.5
+2976,Alitas BBQ,3,14.75,44.25
+2977,Tacos Mixtos,1,12.0,12.0
+2977,Limonada,1,2.5,2.5
+2977,Hamburguesa BBQ,1,9.5,9.5
+2977,Hamburguesa Doble,1,11.0,11.0
+2978,Lomo Saltado,1,13.25,13.25
+2978,Hamburguesa BBQ,1,9.5,9.5
+2979,Ceviche Mixto,2,16.25,32.5
+2979,Pizza Pepperoni Familiar,2,18.5,37.0
+2980,Pizza Pepperoni Familiar,3,18.5,55.5
+2980,Ceviche Mixto,3,16.25,48.75
+2980,Limonada,1,2.5,2.5
+2981,Alitas BBQ,1,14.75,14.75
+2981,Ceviche Mixto,3,16.25,48.75
+2981,Encebollado,1,7.5,7.5
+2982,Nachos Supremos,3,10.5,31.5
+2982,Lomo Saltado,3,13.25,39.75
+2983,Ceviche Mixto,1,16.25,16.25
+2983,Lomo Saltado,2,13.25,26.5
+2984,Ceviche Mixto,3,16.25,48.75
+2984,Nachos Supremos,1,10.5,10.5
+2985,Hamburguesa Doble,3,11.0,33.0
+2985,Hamburguesa BBQ,3,9.5,28.5
+2985,Nachos Supremos,3,10.5,31.5
+2985,Limonada,1,2.5,2.5
+2985,Pizza Pepperoni Familiar,1,18.5,18.5
+2986,Nachos Supremos,3,10.5,31.5
+2987,Nachos Supremos,2,10.5,21.0
+2987,Alitas BBQ,3,14.75,44.25
+2988,Tacos Mixtos,1,12.0,12.0
+2988,Cola 1L,3,3.0,9.0
+2988,Pizza Hawaiana Mediana,1,15.0,15.0
+2988,Pizza Pepperoni Familiar,2,18.5,37.0
+2988,Brownie con Helado,2,5.5,11.0
+2989,Encebollado,1,7.5,7.5
+2989,Alitas BBQ,3,14.75,44.25
+2989,Pizza Hawaiana Mediana,2,15.0,30.0
+2989,Limonada,2,2.5,5.0
+2990,Papas Supreme,2,6.0,12.0
+2990,Pizza Pepperoni Familiar,2,18.5,37.0
+2990,Tacos Mixtos,3,12.0,36.0
+2990,Nachos Supremos,1,10.5,10.5
+2990,Hamburguesa Doble,2,11.0,22.0
+2991,Nachos Supremos,2,10.5,21.0
+2991,Ceviche Mixto,3,16.25,48.75
+2991,Cola 1L,3,3.0,9.0
+2991,Papas Supreme,3,6.0,18.0
+2991,Pizza Hawaiana Mediana,3,15.0,45.0
+2992,Limonada,3,2.5,7.5
+2993,Ceviche Mixto,1,16.25,16.25
+2993,Pizza Pepperoni Familiar,2,18.5,37.0
+2993,Papas Supreme,2,6.0,12.0
+2993,Tacos Mixtos,2,12.0,24.0
+2993,Hamburguesa BBQ,3,9.5,28.5
+2994,Hamburguesa BBQ,2,9.5,19.0
+2994,Alitas BBQ,1,14.75,14.75
+2994,Pizza Hawaiana Mediana,2,15.0,30.0
+2994,Papas Supreme,2,6.0,12.0
+2994,Cola 1L,1,3.0,3.0
+2995,Tacos Mixtos,1,12.0,12.0
+2995,Cola 1L,2,3.0,6.0
+2995,Alitas BBQ,2,14.75,29.5
+2995,Ceviche Mixto,3,16.25,48.75
+2995,Lomo Saltado,1,13.25,13.25
+2996,Encebollado,2,7.5,15.0
+2996,Alitas BBQ,1,14.75,14.75
+2996,Pizza Pepperoni Familiar,1,18.5,18.5
+2997,Hamburguesa BBQ,1,9.5,9.5
+2997,Ceviche Mixto,1,16.25,16.25
+2997,Limonada,1,2.5,2.5
+2997,Alitas BBQ,2,14.75,29.5
+2997,Lomo Saltado,1,13.25,13.25
+2998,Papas Supreme,1,6.0,6.0
+2999,Pizza Pepperoni Familiar,2,18.5,37.0

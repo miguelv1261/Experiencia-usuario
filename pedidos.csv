@@ -1,0 +1,1001 @@
+id,fecha,hora,cliente,telefono,direccion,repartidor,estado,motivo_cancelacion,metodo_pago,subtotal,delivery,total
+2000,2026-01-29,10:47,Evita Santamaría Alarcón,0981960013,Callejón Hernán Mendizábal 337,Pedro Gomez,entregado,,efectivo,17.0,3.35,20.35
+2001,2026-02-20,21:41,Adolfo Solsona Casas,0923511615,Ronda Irma Oliveras 4 Piso 5 ,Sofia Lara,cancelado,Tiempo de espera excesivo,transferencia,71.75,2.35,74.1
+2002,2026-01-12,21:29,Consuelo Peñas Santiago,0903413164,Cuesta de Gerardo Crespi 37,Kevin Torres,entregado,,transferencia,113.25,3.26,116.51
+2003,2026-02-11,15:22,Pascuala Neira,0932764835,Ronda Lisandro Cisneros 74,Juan Perez,entregado,,tarjeta,28.0,1.93,29.93
+2004,2026-01-09,22:20,Maristela Macarena Batlle Tormo,0953767242,Pasaje de Julián Llopis 18 Puerta 7 ,Pedro Gomez,entregado,,transferencia,33.0,3.69,36.69
+2005,2026-04-20,19:25,Ciríaco Guerra Pinto,0922691669,Paseo Rocío Bautista 7,Kevin Torres,entregado,,transferencia,23.75,3.65,27.4
+2006,2026-01-03,20:46,Concepción Pintor-Cárdenas,0948281489,Calle Marciano Gelabert 24,Pedro Gomez,entregado,,tarjeta,82.5,3.88,86.38
+2007,2026-04-06,22:10,Joaquina Ayuso,0991171822,Vial Anabel Carreño 89,Carlos Vera,entregado,,qr,84.0,2.1,86.1
+2008,2026-05-21,12:16,Ainara Yuste Neira,0971331509,Camino de Jesusa Tirado 5,Luis Mendoza,entregado,,tarjeta,120.0,3.75,123.75
+2009,2026-02-26,10:04,Gastón Egea Olmo,0951834738,Calle Horacio Bolaños 809,Pedro Gomez,cancelado,Tiempo de espera excesivo,qr,11.0,3.76,14.76
+2010,2026-03-04,22:30,Yolanda Ariño Nieto,0967010651,Avenida de Dionisio Calzada 327,Pedro Gomez,cancelado,Cliente no respondió,tarjeta,77.5,2.39,79.89
+2011,2026-05-18,17:08,Matías Castells Novoa,0980132677,Pasadizo de Iris Bayón 824 Piso 2 ,Pedro Gomez,entregado,,qr,74.5,1.63,76.13
+2012,2026-01-16,12:24,Alfredo Naranjo Pineda,0972343098,Glorieta de Nazaret Valenzuela 17 Puerta 8 ,Juan Perez,entregado,,transferencia,134.5,3.15,137.65
+2013,2026-01-15,10:37,Lidia Luna Martin Baró,0993990916,Plaza Saturnina Alcaraz 95 Puerta 9 ,Carlos Vera,entregado,,transferencia,136.75,2.51,139.26
+2014,2026-03-08,13:42,Marcos Plinio Acero Cantón,0975107991,Alameda de Noemí Villalobos 9 Puerta 0 ,Juan Perez,cancelado,Tiempo de espera excesivo,tarjeta,37.25,3.11,40.36
+2015,2026-05-10,14:08,Palmira del Márquez,0978498084,Rambla de Nacho Paredes 996 Piso 2 ,Carlos Vera,en_camino,,efectivo,22.0,2.21,24.21
+2016,2026-02-04,14:07,Dan Juárez Calvet,0987401640,Via Ruth Estévez 912,Juan Perez,preparando,,transferencia,114.5,3.63,118.13
+2017,2026-02-03,20:16,Máximo Acero Huguet,0980598262,Calle de Itziar Mármol 329 Puerta 0 ,Juan Perez,entregado,,transferencia,69.25,3.76,73.01
+2018,2026-04-04,22:55,Carmela Vara Salinas,0969232260,Via de Cecilio Antúnez 17 Apt. 29 ,Pedro Gomez,entregado,,transferencia,68.5,3.45,71.95
+2019,2026-04-16,22:42,Adelia Mur Martínez,0907337543,Ronda de Agapito Sainz 46,Pedro Gomez,preparando,,efectivo,53.75,2.46,56.21
+2020,2026-02-19,16:21,Oriana Canals Quesada,0986850142,Pasaje de Julio Ojeda 73 Piso 7 ,Luis Mendoza,entregado,,transferencia,11.0,2.38,13.38
+2021,2026-01-10,11:38,Heriberto Teodoro Naranjo Real,0906088356,Ronda de Juan Carlos Priego 55 Piso 0 ,Juan Perez,entregado,,transferencia,51.0,1.98,52.98
+2022,2026-03-22,20:54,Lina Solera,0982366299,Plaza de Cristina Jove 4 Apt. 81 ,Sofia Lara,entregado,,qr,56.5,3.24,59.74
+2023,2026-05-21,23:00,Valentín Arcos-Saura,0977738721,Callejón Sandra Valderrama 6 Piso 1 ,Sofia Lara,entregado,,transferencia,39.0,3.14,42.14
+2024,2026-01-24,23:48,Serafina Rojas-Canet,0979176936,Glorieta de Abel Ocaña 15,Kevin Torres,entregado,,qr,32.75,2.11,34.86
+2025,2026-03-04,12:41,Nacho Andrés Arce Riera,0987083172,Vial Ciríaco Martinez 5,Kevin Torres,entregado,,transferencia,11.0,2.05,13.05
+2026,2026-04-24,19:52,Valentín de Estevez,0987347143,Rambla de Lorenzo Narváez 36,Sofia Lara,cancelado,Dirección incorrecta,transferencia,82.75,3.41,86.16
+2027,2026-05-19,11:08,Visitación Ale Agudo Moraleda,0960366909,Ronda de Remigio Nebot 64,Kevin Torres,entregado,,qr,76.0,2.86,78.86
+2028,2026-01-02,15:19,Jose Luis Saura Ordóñez,0970656272,Pasadizo de Adelina Torre 1 Apt. 70 ,Luis Mendoza,cancelado,Tiempo de espera excesivo,efectivo,61.25,2.18,63.43
+2029,2026-04-11,19:36,Olegario del Bello,0972046537,Ronda de Leonel Mur 3,Sofia Lara,entregado,,transferencia,6.0,1.84,7.84
+2030,2026-04-08,14:48,Manola del Ruiz,0910033092,Via de Javier Marti 50 Apt. 54 ,Pedro Gomez,en_camino,,tarjeta,139.5,2.06,141.56
+2031,2026-05-02,20:07,Yésica Valero,0991241904,Urbanización de Roxana Blanca 80 Apt. 35 ,Luis Mendoza,entregado,,qr,31.5,1.92,33.42
+2032,2026-04-12,21:12,María José Díez Águila,0919058651,Camino Gonzalo Mendez 3,Luis Mendoza,entregado,,transferencia,37.5,3.0,40.5
+2033,2026-01-04,23:26,Jose Angel Morillo Torrens,0972628498,Callejón Fabiola Gisbert 5,Kevin Torres,preparando,,qr,15.0,3.09,18.09
+2034,2026-04-22,23:46,Hugo Carrillo Huguet,0999650752,Pasadizo de Pepito Guzman 48,Kevin Torres,entregado,,tarjeta,69.5,3.38,72.88
+2035,2026-04-01,22:16,Aurelio España Jódar,0937770143,Ronda Rico Pavón 99,Kevin Torres,entregado,,tarjeta,115.75,2.72,118.47
+2036,2026-03-20,20:37,Amando de Ferrer,0913518233,Urbanización de Juliana Alvarado 70 Apt. 42 ,Carlos Vera,entregado,,qr,115.5,2.13,117.63
+2037,2026-03-12,21:37,Sofía de Uría,0924008427,Alameda de Ascensión Gracia 322 Apt. 19 ,Juan Perez,en_camino,,efectivo,78.0,3.27,81.27
+2038,2026-03-14,17:30,Faustino Milla Valentín,0967190229,Paseo María Ribas 47 Apt. 56 ,Sofia Lara,entregado,,efectivo,51.75,3.56,55.31
+2039,2026-03-05,11:35,Carlota Lorenzo,0949909133,Calle Quique Cantero 6,Sofia Lara,cancelado,,tarjeta,109.0,3.98,112.98
+2040,2026-03-03,12:35,Azahara Serrano Fábregas,0974034471,Pasadizo Maximiliano Solsona 848 Apt. 46 ,Carlos Vera,entregado,,tarjeta,15.0,3.22,18.22
+2041,2026-03-09,22:50,Poncio Zorrilla Sainz,0942102499,Camino de Marita Ponce 596,Sofia Lara,entregado,,qr,37.5,3.12,40.62
+2042,2026-02-01,17:44,Fabián Mur Toledo,0959401399,Ronda de Fabiana Enríquez 6 Apt. 66 ,Juan Perez,entregado,,transferencia,69.75,3.72,73.47
+2043,2026-01-11,22:48,Leonardo Anglada Sevilla,0955125674,Calle Pacífica Monreal 30,Carlos Vera,entregado,,qr,96.75,2.37,99.12
+2044,2026-05-21,10:29,Ascensión Arellano Carranza,0976038597,Calle de Ángel Martinez 53,Carlos Vera,entregado,,qr,73.5,3.67,77.17
+2045,2026-01-14,13:17,Ani Montaña Bautista,0932480861,Pasaje Mohamed Riera 76 Apt. 11 ,Pedro Gomez,entregado,,efectivo,64.5,3.02,67.52
+2046,2026-04-29,11:41,Jenaro Palacios Pla,0926398214,Plaza de Roque Cámara 819,Kevin Torres,preparando,,transferencia,61.0,2.64,63.64
+2047,2026-05-10,14:52,Natalio Iborra Crespo,0975588675,Paseo de Maxi Amorós 50 Puerta 9 ,Pedro Gomez,entregado,,tarjeta,66.25,2.62,68.87
+2048,2026-04-09,13:54,Ramón Río,0966270289,Cañada de Francisco Jose Vega 6 Apt. 76 ,Sofia Lara,cancelado,,qr,36.0,2.68,38.68
+2049,2026-01-26,18:58,Ricardo Gargallo Jover,0945961586,Callejón Manola Rosales 93 Piso 2 ,Sofia Lara,entregado,,qr,10.5,2.67,13.17
+2050,2026-05-19,10:39,Jessica Navas Gallardo,0917240050,Acceso Adriana Rios 613,Sofia Lara,entregado,,transferencia,69.5,3.26,72.76
+2051,2026-04-06,16:09,María Alberto Fajardo,0937923747,Acceso de Fernando Ariza 92 Puerta 0 ,Sofia Lara,entregado,,efectivo,42.5,3.05,45.55
+2052,2026-04-30,14:43,Danilo Alvarez Garmendia,0946474367,Pasadizo Berto Bonilla 18 Puerta 3 ,Juan Perez,entregado,,tarjeta,26.5,3.97,30.47
+2053,2026-04-08,19:22,Jaime José Benavent Camps,0909743953,Plaza de Gerardo Naranjo 5 Puerta 6 ,Carlos Vera,entregado,,tarjeta,62.5,3.66,66.16
+2054,2026-03-06,20:48,Josep Arévalo Tejero,0970952145,Calle de Vera Huertas 44 Piso 2 ,Carlos Vera,cancelado,Pago rechazado,tarjeta,54.0,1.6,55.6
+2055,2026-02-21,12:50,África Carvajal-Tello,0945171236,Cuesta de Evangelina Leal 7 Puerta 9 ,Luis Mendoza,entregado,,transferencia,72.5,3.92,76.42
+2056,2026-01-24,22:25,María Egea Benavides,0970985931,Pasadizo de María Agudo 23 Puerta 1 ,Carlos Vera,entregado,,qr,128.25,3.19,131.44
+2057,2026-03-19,20:26,Delfina del Aramburu,0911382675,Acceso Isaura Mateos 4,Carlos Vera,entregado,,qr,37.0,3.99,40.99
+2058,2026-02-09,16:41,Miguel Ángel Murcia Arnau,0935158506,Calle Luís Lobo 59,Sofia Lara,entregado,,tarjeta,84.75,2.61,87.36
+2059,2026-02-01,23:52,Lina Maxi Bolaños Crespi,0953293183,Plaza de Eugenia Giralt 355,Luis Mendoza,entregado,,tarjeta,25.25,1.63,26.88
+2060,2026-03-01,15:49,Carmelita Isabel Villa Maza,0953950240,Avenida Gabriela Tomás 4 Apt. 01 ,Pedro Gomez,entregado,,qr,79.25,1.83,81.08
+2061,2026-05-15,11:47,Agustina Prudencia Iglesia Cuéllar,0908470076,Rambla de Efraín Flor 790 Puerta 5 ,Kevin Torres,entregado,,efectivo,67.0,3.86,70.86
+2062,2026-05-06,21:58,Reyna Prat Moles,0924998569,Urbanización de Amor Ferrándiz 72 Piso 6 ,Luis Mendoza,entregado,,transferencia,36.0,1.87,37.87
+2063,2026-04-27,18:38,Elvira Ribera Seco,0983673657,Via de Encarnación Angulo 48 Puerta 6 ,Kevin Torres,entregado,,qr,48.75,3.13,51.88
+2064,2026-01-25,15:27,Ruperto Verdugo Estevez,0916152809,Via Máximo Riera 14,Luis Mendoza,entregado,,transferencia,36.5,3.58,40.08
+2065,2026-02-01,16:22,Gustavo Torrecilla-Royo,0932731585,Ronda de Valentina Pagès 92,Juan Perez,preparando,,transferencia,105.5,2.94,108.44
+2066,2026-02-27,22:27,Aarón Marcelino Abad Planas,0945502296,Cuesta Bonifacio Gimenez 81,Juan Perez,preparando,,tarjeta,83.0,1.95,84.95
+2067,2026-01-08,11:47,José Manuel Valera Alvarez,0999102290,Callejón de Ana Sofía Acedo 8 Piso 1 ,Carlos Vera,entregado,,efectivo,96.5,3.44,99.94
+2068,2026-03-11,17:42,Gerardo Portero Camacho,0997840369,Plaza de Albino Huertas 41 Puerta 1 ,Juan Perez,entregado,,efectivo,89.75,3.2,92.95
+2069,2026-02-22,14:13,Odalis Noa Pedraza Ramírez,0926838851,C. de Yolanda Sevilla 97,Kevin Torres,cancelado,,qr,83.75,2.58,86.33
+2070,2026-01-05,17:58,Mauricio Enríquez Chico,0916052975,Via de Arturo Marcos 63 Puerta 8 ,Juan Perez,entregado,,qr,83.25,2.54,85.79
+2071,2026-01-28,13:27,Maricruz Navas,0983552312,Rambla de Eugenia Bayo 43,Sofia Lara,entregado,,tarjeta,121.25,1.79,123.04
+2072,2026-02-14,19:09,Eva María Pujol Cal,0999799552,Rambla Rosa María Baeza 12,Kevin Torres,cancelado,,qr,28.5,2.74,31.24
+2073,2026-04-24,20:19,Eligio Aramburu Castilla,0911998679,Avenida Otilia Uría 37 Puerta 4 ,Luis Mendoza,cancelado,,qr,116.0,3.58,119.58
+2074,2026-02-18,15:38,José María Niño,0918203778,Via de Dimas Gargallo 8 Piso 3 ,Luis Mendoza,entregado,,tarjeta,45.0,3.96,48.96
+2075,2026-04-04,15:58,Wilfredo Huguet Sánchez,0918644925,Cañada de Filomena Seguí 366 Piso 4 ,Juan Perez,entregado,,tarjeta,62.5,1.66,64.16
+2076,2026-03-31,14:41,Adolfo Bustos Bolaños,0928168505,Camino de Ani Tormo 47 Apt. 95 ,Sofia Lara,entregado,,tarjeta,87.0,3.48,90.48
+2077,2026-02-24,15:49,Nico Gomis,0918880592,Urbanización Carlos Córdoba 7 Apt. 45 ,Luis Mendoza,entregado,,qr,42.0,3.61,45.61
+2078,2026-02-09,12:11,Agustín José Manuel Zabaleta Blázquez,0994738347,Pasaje Aureliano Zapata 86,Pedro Gomez,preparando,,transferencia,95.75,3.92,99.67
+2079,2026-04-23,17:49,Venceslás Olivera Arcos,0975818141,Ronda de Dulce Nicolás 76 Puerta 1 ,Pedro Gomez,entregado,,transferencia,85.75,1.63,87.38
+2080,2026-04-26,18:09,Emigdio Clímaco Feijoo Quintero,0906068536,Calle Luciana Benavides 6 Piso 2 ,Juan Perez,preparando,,transferencia,22.0,3.71,25.71
+2081,2026-02-27,10:20,Anabel Delia Esparza Robledo,0927790104,Acceso de Sebastián Diego 30,Pedro Gomez,en_camino,,tarjeta,57.0,3.24,60.24
+2082,2026-05-21,21:38,Íngrid Mariana Bautista Valencia,0910369711,Callejón de Fernanda Buendía 77,Kevin Torres,entregado,,efectivo,11.0,2.09,13.09
+2083,2026-05-12,19:15,Antonio Marí Llanos,0918518888,Pasadizo de Eligio Palma 143,Luis Mendoza,cancelado,,qr,51.5,2.54,54.04
+2084,2026-05-01,10:40,Macario Tristán Naranjo Baena,0919520585,Plaza Hernán Vizcaíno 49,Carlos Vera,entregado,,tarjeta,69.0,2.1,71.1
+2085,2026-04-29,21:30,Juanito de Llabrés,0903054868,Glorieta de Evelia Tello 50,Kevin Torres,entregado,,transferencia,32.5,2.23,34.73
+2086,2026-01-10,22:41,Ani Itziar Camacho Alfonso,0956676527,Cuesta Marc Medina 427,Carlos Vera,entregado,,qr,96.75,1.81,98.56
+2087,2026-04-05,22:33,Amaro Carpio Tomas,0992845115,Ronda de Augusto Salgado 92 Piso 3 ,Carlos Vera,entregado,,transferencia,5.0,1.7,6.7
+2088,2026-03-20,17:38,Marisela Padilla Gallardo,0959640165,C. Leandra España 238,Luis Mendoza,cancelado,Cliente no respondió,efectivo,31.5,1.61,33.11
+2089,2026-02-06,23:38,Camila de Palomino,0909275571,C. Herminia Rivera 4 Puerta 0 ,Luis Mendoza,entregado,,tarjeta,126.5,3.87,130.37
+2090,2026-05-16,15:25,Eufemia Jimena Muro Bolaños,0981447394,Urbanización Valeria Leiva 1 Apt. 16 ,Carlos Vera,entregado,,qr,85.0,2.79,87.79
+2091,2026-02-21,11:08,Hortensia Carmona,0988442258,Cañada de Rosa María Andrés 95,Pedro Gomez,preparando,,efectivo,103.25,3.27,106.52
+2092,2026-02-21,22:08,Haroldo Hidalgo Duarte,0911467866,Alameda de María Luisa Riba 23 Piso 8 ,Luis Mendoza,entregado,,efectivo,98.5,3.03,101.53
+2093,2026-02-02,15:41,Fidel Ramón Arroyo,0926801824,Vial de Martirio Pont 706 Apt. 32 ,Pedro Gomez,entregado,,tarjeta,86.0,3.42,89.42
+2094,2026-03-24,21:14,Nereida Garcia Mayo,0982992299,Pasadizo de Almudena Iglesias 91 Puerta 4 ,Sofia Lara,entregado,,efectivo,146.75,2.83,149.58
+2095,2026-01-08,11:02,Antonio Gisbert,0947364710,Calle Cesar Nadal 332,Pedro Gomez,en_camino,,qr,98.75,2.86,101.61
+2096,2026-04-17,17:29,Jordán Sebastián-Páez,0937147321,Calle Imelda Pont 441 Puerta 8 ,Juan Perez,entregado,,transferencia,61.5,1.77,63.27
+2097,2026-04-09,23:39,Cayetana Benítez Anguita,0927877470,Plaza Josep Cruz 71 Piso 2 ,Juan Perez,entregado,,qr,84.75,2.28,87.03
+2098,2026-05-10,17:15,Pablo Salinas Dominguez,0948016245,Rambla de Saturnino Múñiz 57,Kevin Torres,entregado,,transferencia,130.0,3.18,133.18
+2099,2026-01-12,16:03,Rolando Bejarano Catalán,0978499121,Glorieta de Roberto Amores 16 Apt. 74 ,Kevin Torres,entregado,,transferencia,34.5,2.47,36.97
+2100,2026-03-28,18:23,Alicia Tenorio Madrigal,0902578729,Vial Germán Marin 2,Luis Mendoza,cancelado,Cliente no respondió,transferencia,43.5,1.6,45.1
+2101,2026-03-23,12:25,Florencia Álvaro,0947055169,Vial de Ulises Santiago 8 Piso 0 ,Sofia Lara,en_camino,,efectivo,75.0,3.27,78.27
+2102,2026-05-02,14:41,Amancio Guzman Benavides,0962309130,Ronda de Sandra Guerra 56,Kevin Torres,cancelado,Dirección incorrecta,qr,134.75,3.05,137.8
+2103,2026-02-08,16:44,Tamara Lara Perelló Amor,0965278585,Callejón Violeta Prieto 77,Carlos Vera,entregado,,transferencia,127.75,2.7,130.45
+2104,2026-05-04,13:15,Rosalva Barbero Bartolomé,0957584419,Alameda Modesta Bermudez 82 Puerta 2 ,Carlos Vera,entregado,,qr,64.25,3.26,67.51
+2105,2026-04-12,23:22,José María Benitez-Amores,0974733848,Rambla de Miriam Lladó 220,Carlos Vera,en_camino,,transferencia,85.0,1.7,86.7
+2106,2026-02-05,11:39,Alonso Perelló Valencia,0930165712,Camino de Adelia Sarmiento 45,Juan Perez,cancelado,Tiempo de espera excesivo,tarjeta,88.5,2.06,90.56
+2107,2026-04-15,20:59,Isa Figuerola,0919380262,Pasadizo Víctor Lamas 5,Juan Perez,preparando,,qr,80.25,3.77,84.02
+2108,2026-05-07,12:59,Martin Aguilar Luís,0954788728,Callejón de Salvador Gascón 836,Kevin Torres,cancelado,Dirección incorrecta,tarjeta,119.0,3.82,122.82
+2109,2026-01-29,15:10,Juan José Carlito Mármol Caro,0932966851,Cuesta Mariana Vilalta 64 Piso 2 ,Kevin Torres,cancelado,,tarjeta,63.5,2.92,66.42
+2110,2026-02-05,17:20,Yolanda Rey-Alba,0945499045,Cuesta Kike Mayoral 5,Carlos Vera,en_camino,,tarjeta,29.5,2.09,31.59
+2111,2026-01-16,20:07,Tito Ochoa-Camps,0914593327,Alameda de Silvia Campillo 52,Pedro Gomez,entregado,,qr,31.5,3.42,34.92
+2112,2026-04-06,16:44,Blanca Mancebo Sevillano,0985191088,Cuesta Adelia Cordero 89,Pedro Gomez,entregado,,tarjeta,57.0,2.81,59.81
+2113,2026-02-12,15:54,Adoración Donaire Fajardo,0971870728,Callejón de Nuria Alfaro 18 Apt. 39 ,Kevin Torres,entregado,,qr,3.0,3.29,6.29
+2114,2026-01-15,18:29,Casandra de Jurado,0910651801,Pasaje Lupe Capdevila 206,Kevin Torres,entregado,,efectivo,46.0,2.04,48.04
+2115,2026-03-15,16:11,Elena de Blazquez,0925128682,Avenida Horacio Cabañas 50 Puerta 4 ,Carlos Vera,cancelado,Cliente no respondió,efectivo,87.75,3.69,91.44
+2116,2026-01-06,14:29,Victoria Palomar Ramos,0910690331,Alameda de Marcio Méndez 1 Apt. 32 ,Juan Perez,entregado,,efectivo,77.25,3.84,81.09
+2117,2026-04-25,19:43,Zoraida Quintero Vázquez,0973830284,Avenida de Fernanda Carretero 47 Apt. 72 ,Pedro Gomez,cancelado,Tiempo de espera excesivo,transferencia,33.0,1.61,34.61
+2118,2026-03-24,13:19,Marcos José Ángel Villalba Díez,0987056856,Paseo Graciana Pedrero 64 Piso 3 ,Kevin Torres,preparando,,tarjeta,157.75,3.2,160.95
+2119,2026-03-18,16:11,Javiera Pinilla-Zorrilla,0988263435,Callejón Jordana Beltran 4 Puerta 1 ,Carlos Vera,cancelado,,qr,101.5,3.92,105.42
+2120,2026-04-05,11:34,Enrique Agustí Espada,0901398373,Cuesta de América Izquierdo 92,Sofia Lara,cancelado,Dirección incorrecta,efectivo,81.25,3.01,84.26
+2121,2026-02-24,13:47,Primitiva Emiliana Aparicio Alarcón,0967854458,C. de Adalberto Calderon 83 Puerta 1 ,Kevin Torres,entregado,,qr,75.0,3.44,78.44
+2122,2026-01-26,22:46,Iris Prat-Guerra,0920489964,Vial de Luis Miguel Lloret 23 Puerta 1 ,Pedro Gomez,entregado,,tarjeta,50.5,3.66,54.16
+2123,2026-03-26,13:24,Alcides Font,0977725228,C. Joan Barragán 25 Piso 5 ,Kevin Torres,entregado,,tarjeta,71.25,2.34,73.59
+2124,2026-05-19,20:03,Wálter de Sánchez,0906231203,Via de Toribio Calvo 55 Puerta 5 ,Luis Mendoza,entregado,,qr,48.75,1.62,50.37
+2125,2026-04-06,10:39,Javi Edu Cortés Dominguez,0948408621,Pasaje Celia Lladó 10 Apt. 67 ,Juan Perez,entregado,,tarjeta,105.25,2.82,108.07
+2126,2026-03-03,13:39,Martín Carretero Cortes,0933410166,Pasadizo Rosaura Ríos 25,Kevin Torres,entregado,,qr,40.75,2.65,43.4
+2127,2026-01-15,20:00,Jovita Bellido,0959180339,C. de León Mata 51 Piso 0 ,Kevin Torres,cancelado,Dirección incorrecta,efectivo,26.5,3.11,29.61
+2128,2026-01-20,20:59,Lilia Mir Anglada,0914293968,Avenida de Araceli Barreda 65,Sofia Lara,entregado,,qr,110.0,3.55,113.55
+2129,2026-02-05,22:44,Andrea Pellicer Llobet,0965047735,Pasaje de Jonatan Baños 60 Apt. 88 ,Luis Mendoza,cancelado,Pago rechazado,qr,119.0,3.89,122.89
+2130,2026-02-17,20:37,Mauricio Jódar Guitart,0931142626,Camino de Amor Novoa 50 Apt. 14 ,Sofia Lara,entregado,,transferencia,16.5,2.24,18.74
+2131,2026-01-28,11:00,Amalia Almazán Bonet,0988610158,Via Vasco Acero 11,Juan Perez,en_camino,,transferencia,62.25,2.62,64.87
+2132,2026-04-09,10:18,Salvador Toribio Morcillo Otero,0939826224,Camino Jose Ramón Gálvez 34,Sofia Lara,entregado,,transferencia,7.5,3.76,11.26
+2133,2026-05-07,12:04,Edmundo Carrión,0979937124,Plaza de Filomena Valbuena 20,Juan Perez,entregado,,qr,63.5,3.86,67.36
+2134,2026-03-27,23:39,Melchor Infante Atienza,0993752654,Avenida de Isa Palmer 541,Carlos Vera,entregado,,qr,83.25,2.25,85.5
+2135,2026-03-04,15:24,José Ángel Salamanca Marco,0907374167,Cañada de Xiomara Garzón 9,Pedro Gomez,entregado,,transferencia,120.0,3.42,123.42
+2136,2026-03-03,14:42,Bartolomé Florencio Carreño Escalona,0968058911,Pasadizo de Dafne Gual 2,Pedro Gomez,entregado,,transferencia,103.0,2.84,105.84
+2137,2026-02-12,20:39,Jacinta Guerrero Casanova,0988993756,Acceso de Adriana Pagès 2,Kevin Torres,entregado,,tarjeta,47.5,2.78,50.28
+2138,2026-03-30,10:30,Ligia Batlle,0987571775,Alameda de Graciano Iñiguez 4,Juan Perez,entregado,,transferencia,86.5,3.46,89.96
+2139,2026-01-12,22:45,Josefina Águeda Peinado Nieto,0982586736,Via Jenaro Llano 3 Apt. 32 ,Carlos Vera,entregado,,tarjeta,64.25,2.79,67.04
+2140,2026-02-17,20:42,Bernardo Villar-Acedo,0979660334,Via de Carmen Galiano 93 Puerta 9 ,Carlos Vera,entregado,,efectivo,7.5,3.71,11.21
+2141,2026-01-27,22:55,Moreno Ramos,0985969691,Pasaje Magdalena Taboada 397 Puerta 9 ,Sofia Lara,entregado,,transferencia,73.75,3.66,77.41
+2142,2026-04-28,19:11,Patricio Roig Alcántara,0941252866,Alameda Julio César Castelló 31 Apt. 37 ,Luis Mendoza,cancelado,Cliente no respondió,qr,64.25,1.79,66.04
+2143,2026-04-19,12:31,Diego Buendía Villalba,0957905072,Urbanización de Teodora Porras 41 Puerta 2 ,Pedro Gomez,entregado,,qr,40.0,1.85,41.85
+2144,2026-05-10,20:31,Natalio Aarón Peña Cabanillas,0934043842,Alameda de Joaquina Estévez 523 Puerta 1 ,Kevin Torres,entregado,,qr,55.25,3.49,58.74
+2145,2026-05-21,18:07,Gastón Cortés Pazos,0936134074,Via Rosa Calvet 1 Piso 5 ,Sofia Lara,entregado,,efectivo,63.0,2.6,65.6
+2146,2026-04-23,23:07,Aarón Revilla Higueras,0996292330,Vial de Teresita Vega 446 Puerta 7 ,Luis Mendoza,cancelado,Dirección incorrecta,transferencia,49.5,3.22,52.72
+2147,2026-05-18,12:20,Eleuterio Pons Tovar,0960422325,C. Telmo Gisbert 19 Piso 0 ,Pedro Gomez,en_camino,,qr,78.5,1.84,80.34
+2148,2026-05-06,12:36,Gervasio del Burgos,0957759017,Paseo de Paloma Milla 95,Carlos Vera,entregado,,transferencia,88.0,2.2,90.2
+2149,2026-01-17,22:34,Juliana Cuadrado-Laguna,0997500170,Paseo Nadia Echevarría 41 Piso 0 ,Juan Perez,entregado,,tarjeta,125.25,2.94,128.19
+2150,2026-04-23,17:00,Concha del Cervera,0941520643,Vial Custodia Mata 1,Kevin Torres,en_camino,,efectivo,46.5,3.14,49.64
+2151,2026-01-25,10:13,Luis Ángel Arroyo,0905162713,Acceso Olegario Mendizábal 59,Kevin Torres,entregado,,efectivo,51.0,2.61,53.61
+2152,2026-01-27,11:20,Pía Barberá Maldonado,0990927532,Paseo Édgar Villalonga 857,Kevin Torres,entregado,,qr,67.25,1.67,68.92
+2153,2026-02-25,11:57,Cebrián de Salinas,0965234138,Plaza Celestina Pons 80,Luis Mendoza,entregado,,transferencia,18.0,2.46,20.46
+2154,2026-01-07,23:54,Agustín Dominguez Zamorano,0903761379,Via Maricela Canales 382,Juan Perez,entregado,,efectivo,61.5,2.48,63.98
+2155,2026-04-03,15:08,Juan Francisco Benet Corominas,0930068486,Cuesta de Adoración Bernad 77 Puerta 6 ,Kevin Torres,entregado,,qr,56.0,1.53,57.53
+2156,2026-01-22,20:34,Nicanor Beltrán Gimeno,0932856914,Rambla Ramona Gimeno 117 Puerta 2 ,Carlos Vera,entregado,,qr,44.5,2.78,47.28
+2157,2026-03-03,10:15,José Manuel Mínguez Company,0921020275,Rambla de Teodora Nuñez 794,Luis Mendoza,entregado,,transferencia,67.0,3.15,70.15
+2158,2026-02-12,15:08,Manuelita Florinda Sabater Esteve,0949177850,Alameda de Vanesa Baró 18 Piso 4 ,Kevin Torres,cancelado,Tiempo de espera excesivo,tarjeta,72.0,2.81,74.81
+2159,2026-04-05,12:16,Sandalio López Vilar,0962208635,Plaza Claudio Jove 63,Pedro Gomez,cancelado,Pago rechazado,transferencia,42.0,2.68,44.68
+2160,2026-03-11,23:04,Cosme Fuertes Bárcena,0923806174,Cuesta de Alexandra Herranz 110,Sofia Lara,entregado,,transferencia,31.5,3.75,35.25
+2161,2026-01-23,18:29,Belén Almazán Morales,0975973832,Urbanización de Cipriano Tejera 804 Apt. 98 ,Juan Perez,entregado,,qr,47.5,3.06,50.56
+2162,2026-01-07,13:34,Elena Nélida Clavero Luque,0964138367,Via Teodosio Olivares 732 Piso 3 ,Juan Perez,entregado,,tarjeta,12.0,3.4,15.4
+2163,2026-03-13,11:02,Julián Montalbán Estevez,0919906234,Plaza de Dalila Ballester 437 Piso 6 ,Sofia Lara,en_camino,,transferencia,119.25,3.55,122.8
+2164,2026-04-11,21:53,Pedro Cal,0991212775,Cañada Roxana Gibert 53 Piso 8 ,Kevin Torres,cancelado,,transferencia,39.0,3.45,42.45
+2165,2026-02-23,17:19,Alondra Sanz Mendizábal,0949035213,Plaza Alejandro Rosa 44 Puerta 9 ,Sofia Lara,entregado,,qr,15.0,3.52,18.52
+2166,2026-05-12,10:43,Calixta Vigil-Llamas,0931712100,Camino Rosario Rius 40 Apt. 02 ,Pedro Gomez,entregado,,tarjeta,59.5,3.37,62.87
+2167,2026-02-20,23:25,María Ángeles Rodriguez Miranda,0910137215,Via Ángel Bueno 27 Piso 1 ,Juan Perez,entregado,,efectivo,18.0,2.15,20.15
+2168,2026-04-29,10:10,Hilario Quero Portillo,0932447209,Avenida de Efraín Araujo 21,Luis Mendoza,en_camino,,tarjeta,70.25,1.93,72.18
+2169,2026-03-17,17:26,Plinio Duran Diez,0983806578,Via Lázaro Sarmiento 52,Kevin Torres,preparando,,transferencia,85.75,3.71,89.46
+2170,2026-05-09,15:24,Eloísa Pont,0940785932,Cañada Nilda Martín 99,Juan Perez,entregado,,tarjeta,36.0,2.05,38.05
+2171,2026-03-03,14:34,Fernanda Aguilar Casado,0965223955,Via Rufino Gascón 72,Luis Mendoza,cancelado,,transferencia,5.5,2.94,8.44
+2172,2026-02-06,19:12,Herberto del Almansa,0908705932,Pasadizo Jovita Lago 11,Sofia Lara,preparando,,tarjeta,48.0,3.0,51.0
+2173,2026-03-24,10:01,Maite Barroso,0956915452,Alameda de Tatiana Garzón 68 Piso 1 ,Pedro Gomez,entregado,,qr,46.5,3.9,50.4
+2174,2026-05-05,20:20,Albina Baró Peñas,0920969029,Pasadizo Rodrigo Millán 31,Sofia Lara,entregado,,tarjeta,88.0,2.24,90.24
+2175,2026-01-27,17:09,Darío Paniagua Jurado,0921570433,Via de Samu Marin 98 Piso 0 ,Carlos Vera,entregado,,efectivo,22.0,3.96,25.96
+2176,2026-03-31,14:50,Jacinta Campos Hernando,0962676586,Ronda de Amando Cobo 690 Piso 1 ,Juan Perez,entregado,,qr,37.0,2.6,39.6
+2177,2026-02-27,12:28,Mónica Flor Mayoral Jara,0911526218,Callejón de Florencio Velasco 17,Juan Perez,entregado,,transferencia,14.75,2.3,17.05
+2178,2026-05-04,21:01,Raimundo Almeida Valverde,0933688444,Plaza Delfina Escolano 60,Pedro Gomez,entregado,,efectivo,13.5,1.75,15.25
+2179,2026-01-13,16:36,Jonatan de Ricart,0973103241,Avenida de Brunilda Ríos 4 Apt. 26 ,Kevin Torres,entregado,,efectivo,78.0,3.06,81.06
+2180,2026-03-20,22:25,Lara Guiomar Andres Iglesias,0952704774,Avenida de Calixta Pol 5 Piso 7 ,Pedro Gomez,entregado,,transferencia,54.0,3.71,57.71
+2181,2026-01-16,12:48,Melania Garrido Murcia,0986938068,Cañada de María Belén Paredes 38,Kevin Torres,entregado,,qr,45.0,2.36,47.36
+2182,2026-03-02,17:19,Luis Quiroga Aguiló,0999217223,Plaza Julieta Tamarit 22 Puerta 7 ,Pedro Gomez,entregado,,tarjeta,31.5,3.75,35.25
+2183,2026-01-11,16:05,Rosario Salamanca Lamas,0986854870,Rambla Ezequiel Alarcón 85,Carlos Vera,en_camino,,qr,62.5,1.72,64.22
+2184,2026-01-29,16:09,Heliodoro Morante Avilés,0979970246,Glorieta de Juan José Puga 50 Apt. 86 ,Pedro Gomez,entregado,,qr,99.5,2.16,101.66
+2185,2026-01-10,16:56,Abril Boix Llanos,0905444713,Avenida Heliodoro Verdejo 62,Pedro Gomez,preparando,,transferencia,42.0,3.74,45.74
+2186,2026-04-24,22:52,Jordi Ballesteros Garriga,0985082148,Ronda Quirino Molins 28,Kevin Torres,entregado,,tarjeta,78.0,2.71,80.71
+2187,2026-05-15,19:01,Donato Borja-Arenas,0953457861,Ronda Jesús Olmo 7 Apt. 21 ,Carlos Vera,entregado,,efectivo,34.75,2.64,37.39
+2188,2026-03-03,15:31,Joaquina Martí Jimenez,0924140602,Glorieta Amílcar Gomis 476,Luis Mendoza,entregado,,tarjeta,88.5,2.37,90.87
+2189,2026-02-26,20:14,Josep Soria Salmerón,0922903494,C. de Lázaro Varela 383,Carlos Vera,entregado,,transferencia,36.0,2.69,38.69
+2190,2026-04-19,16:54,Albina Maribel Mercader Cuevas,0910858994,Glorieta de Águeda Álvarez 24,Sofia Lara,entregado,,efectivo,117.0,2.49,119.49
+2191,2026-05-04,11:21,Alondra Pera-Alegre,0928309652,Urbanización de Valeria Pedraza 84 Apt. 77 ,Carlos Vera,en_camino,,efectivo,109.5,2.25,111.75
+2192,2026-05-08,14:16,Isaura de Cañas,0938758428,Glorieta Virginia Torrent 735,Pedro Gomez,preparando,,transferencia,60.5,3.32,63.82
+2193,2026-01-25,17:08,África Garcia,0955494717,Urbanización de Arsenio Egea 45,Juan Perez,cancelado,Tiempo de espera excesivo,efectivo,93.5,2.55,96.05
+2194,2026-05-01,13:32,Ruperto Higueras Vives,0997252175,Glorieta de Victoriano Salamanca 9,Carlos Vera,entregado,,tarjeta,69.75,2.52,72.27
+2195,2026-03-22,20:03,Hipólito Balaguer Redondo,0912966667,Urbanización Máximo Conde 25,Kevin Torres,entregado,,efectivo,57.5,3.46,60.96
+2196,2026-01-10,18:12,Amanda Artigas Santamaria,0903354216,Pasadizo de Elodia Valero 96,Luis Mendoza,cancelado,Tiempo de espera excesivo,transferencia,36.0,1.98,37.98
+2197,2026-02-12,11:52,Eulalia Quintana Céspedes,0925753260,Paseo Macarena Nicolás 90 Piso 8 ,Pedro Gomez,entregado,,tarjeta,68.25,2.58,70.83
+2198,2026-02-03,13:46,Vicenta Conesa Cuenca,0901001676,Acceso de Estela Gárate 55,Juan Perez,entregado,,transferencia,152.5,1.62,154.12
+2199,2026-05-02,21:09,Jerónimo Pagès Beltrán,0984992618,C. de Dorotea Fabregat 75,Carlos Vera,entregado,,efectivo,29.5,3.15,32.65
+2200,2026-03-14,11:50,Leire Perez Garcia,0956420873,Rambla María Fernanda Andrés 39 Piso 8 ,Carlos Vera,entregado,,qr,45.0,3.93,48.93
+2201,2026-03-26,13:00,Geraldo Parejo Ripoll,0921811437,Acceso de Ruth Flores 919 Puerta 2 ,Sofia Lara,entregado,,transferencia,45.0,3.17,48.17
+2202,2026-04-29,10:06,Victor Cabanillas Carbó,0956110022,Glorieta Bernardo Cruz 78,Sofia Lara,cancelado,Dirección incorrecta,qr,32.5,2.4,34.9
+2203,2026-03-10,21:05,Azahara Egea-Ocaña,0976212021,Cuesta de Telmo Olivé 232,Kevin Torres,entregado,,qr,64.0,3.59,67.59
+2204,2026-04-23,12:39,Héctor Ayllón Moraleda,0916701450,Alameda Gerónimo Palomar 963 Puerta 6 ,Carlos Vera,entregado,,tarjeta,42.5,3.8,46.3
+2205,2026-03-28,18:33,Fanny Moliner Garay,0989002877,Plaza Eugenio Sans 157 Piso 6 ,Pedro Gomez,entregado,,efectivo,121.0,1.87,122.87
+2206,2026-05-06,15:15,Goyo Guillén Giner,0931779717,Urbanización de Arturo Carreño 54 Apt. 62 ,Kevin Torres,entregado,,transferencia,109.0,2.51,111.51
+2207,2026-01-31,17:47,Beatriz Vera-Cuevas,0980199488,Calle de Darío Castelló 5 Puerta 0 ,Pedro Gomez,entregado,,qr,15.0,1.59,16.59
+2208,2026-03-29,15:52,Luciana Ariza Borrás,0997571130,Glorieta de Julieta Quintero 922 Apt. 69 ,Sofia Lara,entregado,,transferencia,72.25,3.42,75.67
+2209,2026-03-16,18:33,Tiburcio Bustos Palau,0961493316,Pasaje de Carolina Pazos 94,Pedro Gomez,entregado,,qr,18.5,2.73,21.23
+2210,2026-02-18,21:21,Lola Peral Alcolea,0982708086,Pasaje Adrián Criado 46,Luis Mendoza,entregado,,qr,53.5,2.97,56.47
+2211,2026-05-11,22:58,Felisa Vera Olmedo,0969346547,C. Godofredo Ruiz 385,Pedro Gomez,preparando,,tarjeta,137.25,3.7,140.95
+2212,2026-04-16,19:44,Pablo Falcó Martin,0952288515,Paseo de Valerio Román 1,Luis Mendoza,preparando,,qr,85.75,3.29,89.04
+2213,2026-04-17,20:47,Loreto Ribes Castelló,0942442043,Alameda Román Gárate 853 Piso 7 ,Luis Mendoza,preparando,,efectivo,103.75,1.64,105.39
+2214,2026-04-02,23:28,Severo Casanova Vera,0906665800,Urbanización de Ariel Peñas 93 Apt. 38 ,Carlos Vera,entregado,,transferencia,81.0,3.23,84.23
+2215,2026-02-21,19:55,Haroldo Ribera Paredes,0934721228,Cuesta América Macias 4,Juan Perez,cancelado,Pago rechazado,efectivo,82.0,3.01,85.01
+2216,2026-04-20,14:35,Carlito de Collado,0920259094,Rambla Teresita Guillen 71,Kevin Torres,entregado,,transferencia,35.5,2.67,38.17
+2217,2026-01-19,22:45,Quirino Palomo Azorin,0988615335,Pasadizo Carmen Figueroa 30,Sofia Lara,entregado,,transferencia,41.0,1.9,42.9
+2218,2026-03-17,13:48,Dan Céspedes Valcárcel,0999305616,Alameda Aníbal Palomar 68,Sofia Lara,entregado,,transferencia,70.0,2.1,72.1
+2219,2026-01-07,18:52,Chuy Simón Torrens Marqués,0912880133,Pasadizo Ricardo Gámez 2,Carlos Vera,cancelado,Pago rechazado,efectivo,116.25,1.71,117.96
+2220,2026-02-22,18:53,Soraya Eulalia Cózar Vilanova,0911024819,Avenida de Hernán Zaragoza 732 Apt. 98 ,Pedro Gomez,cancelado,Dirección incorrecta,qr,71.75,2.33,74.08
+2221,2026-04-10,17:40,Maximiano Bertrán,0991901581,Urbanización de María Ureña 118,Sofia Lara,entregado,,transferencia,44.0,3.1,47.1
+2222,2026-01-23,14:48,Teodosio Prats Plana,0984245088,Alameda Rafa Blanes 48 Apt. 32 ,Pedro Gomez,en_camino,,efectivo,48.25,3.37,51.62
+2223,2026-01-11,10:36,Roberto Sandalio Falcó Arteaga,0939431290,C. de Anita Quintero 26,Luis Mendoza,entregado,,qr,129.75,1.9,131.65
+2224,2026-05-21,11:18,Trini Montalbán Almeida,0931491357,Urbanización Ana Belén Sancho 3 Piso 1 ,Kevin Torres,entregado,,transferencia,72.0,2.39,74.39
+2225,2026-03-20,21:37,Chema Bolaños,0964525777,Urbanización de Leyre Moliner 25,Sofia Lara,entregado,,transferencia,75.25,3.35,78.6
+2226,2026-05-05,18:06,Yolanda Samper,0908099693,Acceso Obdulia Donoso 80,Juan Perez,entregado,,transferencia,146.25,1.69,147.94
+2227,2026-05-20,18:30,Azucena de Nicolau,0942788165,Vial de Consuelo Rosell 53 Apt. 49 ,Luis Mendoza,entregado,,efectivo,34.5,3.33,37.83
+2228,2026-03-03,23:51,Melania Elorza Berenguer,0999275037,Glorieta Pánfilo Pons 7 Apt. 02 ,Pedro Gomez,en_camino,,efectivo,26.5,1.9,28.4
+2229,2026-03-09,15:14,Soledad Collado Hidalgo,0970051844,Callejón Ruperto Torre 35,Luis Mendoza,entregado,,tarjeta,32.0,2.67,34.67
+2230,2026-04-07,20:24,Román Hernández Perera,0938655779,Paseo de Teodoro Losa 54,Juan Perez,entregado,,tarjeta,21.0,2.44,23.44
+2231,2026-04-23,12:14,Fidel Peñalver Méndez,0913651777,Rambla de Luisina Iborra 805 Apt. 05 ,Pedro Gomez,entregado,,tarjeta,46.5,3.29,49.79
+2232,2026-04-16,10:15,Chus Monreal Peral,0928699041,Camino Fortunato Solano 67,Pedro Gomez,entregado,,qr,53.5,2.15,55.65
+2233,2026-05-01,23:30,Belén Mayol Valverde,0957991366,Glorieta Gervasio Echeverría 7,Pedro Gomez,entregado,,efectivo,106.25,1.92,108.17
+2234,2026-01-05,13:33,Marisol Tere Huertas Colom,0988117298,Avenida de Anita Grau 88 Apt. 10 ,Juan Perez,preparando,,qr,79.5,3.69,83.19
+2235,2026-05-14,16:23,Aura Peñas-Ariño,0947314986,Plaza de Florentino Arévalo 16,Sofia Lara,preparando,,tarjeta,156.0,2.56,158.56
+2236,2026-01-02,21:47,Elena Pina,0926944869,Glorieta Ligia Francisco 46,Sofia Lara,cancelado,Tiempo de espera excesivo,transferencia,147.25,2.41,149.66
+2237,2026-04-12,22:13,Miguel Ángel Gómez Pintor,0962137213,Alameda Magdalena Porras 1 Puerta 9 ,Luis Mendoza,entregado,,qr,107.0,3.44,110.44
+2238,2026-03-28,22:35,Vinicio del Alcalá,0901279611,Calle de Guiomar Pinilla 61 Apt. 09 ,Sofia Lara,entregado,,tarjeta,19.0,3.91,22.91
+2239,2026-04-05,11:38,Griselda Zaida Villaverde Barranco,0927703843,Vial de Domingo Zapata 88 Piso 2 ,Juan Perez,entregado,,tarjeta,52.5,3.86,56.36
+2240,2026-02-13,20:02,Adelia Acuña Sanchez,0965669380,Urbanización de Evangelina Bayón 60,Carlos Vera,entregado,,efectivo,9.5,3.99,13.49
+2241,2026-01-24,18:18,Ernesto Peñas Pizarro,0926818184,Urbanización de Olimpia Asensio 58 Apt. 72 ,Sofia Lara,cancelado,,transferencia,103.5,1.51,105.01
+2242,2026-05-18,23:50,Nico Boada,0907141633,Acceso José María Baeza 44,Sofia Lara,entregado,,qr,88.75,3.74,92.49
+2243,2026-04-01,18:34,Cosme del Frutos,0918275539,Pasadizo Leoncio Soler 96 Apt. 72 ,Sofia Lara,entregado,,tarjeta,111.25,3.55,114.8
+2244,2026-02-18,17:47,Cándido Silva Pulido,0939521117,Camino de Agapito Campoy 75 Apt. 53 ,Luis Mendoza,entregado,,efectivo,31.0,2.01,33.01
+2245,2026-05-19,10:54,Abel Estévez Valdés,0920867808,Pasadizo de Jordana Molins 74,Sofia Lara,entregado,,qr,98.75,3.38,102.13
+2246,2026-02-14,17:07,Carmen Solé Costa,0959428434,Cuesta de Jose Carlos Fonseca 59,Kevin Torres,entregado,,transferencia,92.0,1.75,93.75
+2247,2026-04-04,12:31,Paloma Pi Calderon,0993143866,Avenida José Mari Ruano 431,Pedro Gomez,entregado,,tarjeta,56.25,2.93,59.18
+2248,2026-02-08,17:51,Ximena Palmira Roselló Roman,0989061203,Cañada Chus Rodríguez 47 Piso 6 ,Sofia Lara,entregado,,qr,95.25,2.25,97.5
+2249,2026-01-25,17:47,Pedro Rico Leiva,0959399824,Glorieta Juan Manuel Pavón 41 Apt. 72 ,Sofia Lara,entregado,,transferencia,50.5,2.53,53.03
+2250,2026-05-11,17:49,Cipriano Benítez,0922569961,Callejón de Ani Aroca 10,Juan Perez,cancelado,Cliente no respondió,transferencia,22.5,2.22,24.72
+2251,2026-02-28,15:20,Rómulo de Madrigal,0987622023,C. Javiera Miró 11,Carlos Vera,entregado,,transferencia,33.0,3.37,36.37
+2252,2026-01-21,13:10,Mirta Alcalá Ferrándiz,0906811492,Cañada Eugenio Agullo 6 Piso 7 ,Juan Perez,entregado,,qr,30.0,2.87,32.87
+2253,2026-03-21,13:15,Daniela Miró,0957784872,Via Ibán Crespi 81 Piso 7 ,Carlos Vera,cancelado,Tiempo de espera excesivo,tarjeta,49.5,2.39,51.89
+2254,2026-04-27,20:47,Amanda Sastre-Ocaña,0974564240,Callejón Isaac Zapata 233 Puerta 0 ,Juan Perez,entregado,,tarjeta,55.0,3.51,58.51
+2255,2026-03-30,14:30,Inés Palmer Carretero,0985368663,Pasadizo de Julieta Solsona 877 Piso 1 ,Pedro Gomez,entregado,,qr,100.25,3.49,103.74
+2256,2026-04-07,13:16,Jose Francisco Campillo Cañellas,0948463122,Cuesta de Nélida Mena 77 Puerta 3 ,Sofia Lara,entregado,,efectivo,48.0,3.21,51.21
+2257,2026-04-27,19:28,Eutropio Saldaña Corral,0927031207,Calle de Lidia Hernández 9,Pedro Gomez,entregado,,transferencia,86.25,2.21,88.46
+2258,2026-04-18,14:50,Matilde Victoria Medina Baró,0961872346,Avenida de Ariel Girón 49 Apt. 51 ,Juan Perez,cancelado,,tarjeta,47.5,1.64,49.14
+2259,2026-04-09,22:28,Manuela Barba Benavides,0918376452,Pasadizo Eutropio Pulido 39,Carlos Vera,entregado,,efectivo,22.0,3.34,25.34
+2260,2026-05-21,18:07,María Ángeles Octavia Armas Cuéllar,0965024916,Plaza de Pepe Galvez 35 Piso 0 ,Pedro Gomez,entregado,,efectivo,63.5,2.09,65.59
+2261,2026-01-11,19:50,Fátima del Jordá,0900528127,Plaza de Marcela Morán 31,Pedro Gomez,entregado,,transferencia,141.5,3.83,145.33
+2262,2026-03-30,22:57,Ángeles Alsina,0940778487,Acceso de Leoncio Cerdán 7 Piso 7 ,Pedro Gomez,entregado,,tarjeta,42.0,3.31,45.31
+2263,2026-05-20,15:20,Juan Barrena Suarez,0944857086,Calle de Inmaculada Hoz 42 Apt. 83 ,Carlos Vera,cancelado,Cliente no respondió,efectivo,53.75,1.89,55.64
+2264,2026-04-04,22:39,Luisina Benavente Mateo,0938782945,Ronda Andrés Felipe Hierro 508,Kevin Torres,entregado,,transferencia,9.0,3.55,12.55
+2265,2026-01-29,11:33,Heriberto Feliu-Cabañas,0903173109,Urbanización de José Luis Benito 70,Carlos Vera,entregado,,qr,16.25,1.95,18.2
+2266,2026-05-06,18:39,Rufina del Girona,0937170586,Urbanización Pedro Comas 13 Puerta 4 ,Sofia Lara,cancelado,,transferencia,102.5,1.53,104.03
+2267,2026-05-16,10:46,Agapito Armas Agudo,0963383928,C. de Gloria Marcos 25,Carlos Vera,entregado,,qr,57.5,2.08,59.58
+2268,2026-01-28,22:40,Yaiza Lara Ferrer Enríquez,0928975585,Callejón Reyes Aragón 764 Piso 8 ,Sofia Lara,entregado,,qr,58.0,2.76,60.76
+2269,2026-04-21,23:46,Benjamín de Arroyo,0945776004,C. Juan José Río 284,Luis Mendoza,entregado,,efectivo,27.0,3.41,30.41
+2270,2026-05-13,12:56,Jimena Aramburu Figuerola,0988992107,Pasaje de Germán Jáuregui 68 Puerta 0 ,Sofia Lara,entregado,,tarjeta,83.75,3.8,87.55
+2271,2026-02-05,14:23,Ariadna Enríquez Pavón,0993157279,Avenida de Moisés Maestre 13 Piso 8 ,Juan Perez,preparando,,transferencia,36.75,2.93,39.68
+2272,2026-01-10,21:51,María Fernanda Belen Rocamora Guillén,0955661390,Urbanización Maximino Cabrero 22 Puerta 3 ,Carlos Vera,entregado,,qr,5.5,3.8,9.3
+2273,2026-01-14,14:33,Nieves Juliá Guijarro,0999813646,Paseo de Álvaro Cabeza 6 Piso 3 ,Pedro Gomez,entregado,,tarjeta,105.0,3.93,108.93
+2274,2026-03-28,11:30,Lorenzo Huerta Tejero,0968622783,Cuesta de Pascual Bartolomé 340 Apt. 61 ,Kevin Torres,entregado,,qr,21.0,2.16,23.16
+2275,2026-02-20,18:39,Emperatriz Sandoval Bayo,0965535590,C. de Amarilis Tamarit 80 Piso 4 ,Sofia Lara,en_camino,,tarjeta,138.0,3.18,141.18
+2276,2026-03-31,19:52,Pacífica Aguiló Arribas,0911039240,Alameda Cruz Bru 64 Piso 9 ,Sofia Lara,en_camino,,efectivo,92.25,1.89,94.14
+2277,2026-03-20,17:30,Hortensia Girona Llopis,0948792069,Paseo Magdalena Nicolau 17 Piso 3 ,Carlos Vera,entregado,,efectivo,13.0,2.87,15.87
+2278,2026-03-07,12:03,Fermín Castell Becerra,0951046368,Pasadizo de Plinio Lucena 38,Carlos Vera,entregado,,efectivo,114.0,3.63,117.63
+2279,2026-03-22,17:55,Pío Juárez Ramis,0978003845,Glorieta de Pedro Rius 49,Kevin Torres,entregado,,qr,9.5,2.75,12.25
+2280,2026-02-10,10:22,Andrés Felipe Mata Alba,0960843256,Vial Maxi Cuesta 42,Carlos Vera,entregado,,tarjeta,49.5,3.06,52.56
+2281,2026-01-23,21:24,Dominga Mariño Navarro,0957823298,Glorieta Vasco Portero 58 Piso 0 ,Carlos Vera,entregado,,tarjeta,67.75,3.77,71.52
+2282,2026-02-05,14:44,Maristela Quevedo Jerez,0912520566,Via de Filomena Verdejo 72,Sofia Lara,cancelado,Pago rechazado,transferencia,67.75,3.87,71.62
+2283,2026-02-08,22:12,Juan Carlos Hidalgo-Mulet,0999393305,Cuesta de Alex Macias 38 Apt. 07 ,Juan Perez,entregado,,qr,72.0,2.17,74.17
+2284,2026-02-04,18:54,Teófila de Muro,0906046333,Avenida Sebastián Almagro 81,Juan Perez,entregado,,tarjeta,39.75,1.98,41.73
+2285,2026-04-23,23:39,Jose Ignacio Angulo Valencia,0965699988,Plaza de Julieta Roselló 29,Carlos Vera,entregado,,efectivo,70.0,3.02,73.02
+2286,2026-05-14,11:28,Ani Linares Almansa,0908680347,Glorieta Baldomero Garzón 29,Kevin Torres,entregado,,transferencia,33.0,2.84,35.84
+2287,2026-03-15,17:10,Irene Loida Cadenas Pino,0998266570,Alameda Eva Lago 40,Pedro Gomez,entregado,,qr,139.25,1.78,141.03
+2288,2026-02-21,17:05,Victorino Garay Cabezas,0975186892,Calle de Soraya Cuéllar 536 Puerta 7 ,Kevin Torres,entregado,,qr,18.75,1.79,20.54
+2289,2026-01-12,22:10,Ruperto Gibert Vilanova,0974212309,Camino de Imelda Elorza 28,Sofia Lara,preparando,,efectivo,50.75,2.27,53.02
+2290,2026-04-28,17:54,Cosme Valenzuela,0997767199,Acceso Víctor Prada 90 Apt. 20 ,Juan Perez,entregado,,tarjeta,12.0,2.09,14.09
+2291,2026-05-21,14:39,Heraclio Montesinos Solera,0902099451,Via de Florentino Vázquez 3 Puerta 2 ,Juan Perez,entregado,,efectivo,28.0,3.13,31.13
+2292,2026-04-17,12:10,José Antonio Morillo Palomo,0901455616,Avenida Esperanza Valverde 96 Apt. 86 ,Luis Mendoza,entregado,,efectivo,89.25,2.4,91.65
+2293,2026-03-16,17:08,Javiera Abella Domingo,0901981794,Alameda Tamara Arnaiz 2,Kevin Torres,entregado,,transferencia,69.0,2.02,71.02
+2294,2026-03-08,18:36,Eva Aller,0972934301,Cuesta Onofre Tena 27,Juan Perez,en_camino,,qr,53.5,3.08,56.58
+2295,2026-01-31,21:54,Teo Barba Sáenz,0944144885,Vial de Sandalio Acero 55,Juan Perez,entregado,,efectivo,110.75,2.0,112.75
+2296,2026-03-27,15:25,Lucio Paredes Blanes,0927857608,Acceso Natanael Escobar 764,Sofia Lara,cancelado,Tiempo de espera excesivo,transferencia,117.5,1.84,119.34
+2297,2026-05-18,10:13,Consuela Lastra-Mariño,0956829962,Urbanización Segismundo Narváez 43,Luis Mendoza,entregado,,efectivo,45.75,3.6,49.35
+2298,2026-03-20,21:54,Mercedes Clemente Ferrández,0935743842,Calle de Emelina Solera 29 Apt. 42 ,Juan Perez,entregado,,transferencia,29.5,1.72,31.22
+2299,2026-01-10,22:12,Esteban de Pol,0984521823,Rambla Goyo Moraleda 81,Carlos Vera,preparando,,efectivo,88.0,3.33,91.33
+2300,2026-04-28,16:45,Loreto Pozo Bernal,0991570184,Camino Eli Pelayo 78 Piso 2 ,Juan Perez,preparando,,transferencia,37.0,3.83,40.83
+2301,2026-02-23,15:12,Desiderio Alcázar Varela,0941098813,Urbanización Simón Coronado 52 Piso 2 ,Luis Mendoza,entregado,,transferencia,70.0,1.87,71.87
+2302,2026-05-21,15:17,Virgilio Ciríaco Iriarte Calvet,0987020701,Cuesta Ramón Paz 39,Kevin Torres,entregado,,efectivo,56.5,3.73,60.23
+2303,2026-01-23,16:25,Eloísa Manjón Costa,0981792171,Alameda Amada Caro 15,Kevin Torres,entregado,,transferencia,85.0,3.4,88.4
+2304,2026-04-30,17:14,Macarena Roldan Lobo,0955770171,Plaza de Candelaria Lledó 145 Piso 9 ,Sofia Lara,en_camino,,qr,44.5,2.48,46.98
+2305,2026-04-29,23:10,Tatiana Huguet Vara,0915814876,Urbanización Marisol Contreras 4,Luis Mendoza,entregado,,qr,53.25,3.54,56.79
+2306,2026-03-03,19:15,Josefa Villanueva Aragonés,0958321971,Calle Xiomara Jover 52 Puerta 5 ,Luis Mendoza,entregado,,qr,113.5,2.92,116.42
+2307,2026-03-25,18:06,Iris Dorotea Palma Barberá,0996570132,Avenida Yolanda Bou 39,Luis Mendoza,preparando,,efectivo,37.25,1.77,39.02
+2308,2026-02-07,20:09,Eli Poza Calleja,0954946519,Cañada de Juan Bautista Roselló 83 Puerta 7 ,Juan Perez,entregado,,qr,26.5,3.2,29.7
+2309,2026-02-02,23:18,Paulino Barrera,0965666683,Paseo de Javi Calderon 13 Apt. 58 ,Carlos Vera,entregado,,tarjeta,88.0,3.26,91.26
+2310,2026-05-02,12:12,Juan Francisco Mesa Peñalver,0910276212,Cuesta Irene González 9 Apt. 76 ,Carlos Vera,entregado,,qr,64.5,1.84,66.34
+2311,2026-04-27,22:44,Rico Morillo Manrique,0926909738,Rambla Adriana Naranjo 21,Sofia Lara,entregado,,qr,88.0,2.39,90.39
+2312,2026-05-20,19:23,Maximino Mata Puig,0919712847,Glorieta Daniel Arroyo 445 Puerta 0 ,Luis Mendoza,entregado,,efectivo,12.0,3.26,15.26
+2313,2026-05-14,19:05,Eugenia Roxana Vidal Izaguirre,0994905807,Avenida de Cayetana Maestre 26,Kevin Torres,entregado,,qr,9.0,2.85,11.85
+2314,2026-03-26,16:22,Amarilis Alfaro Peinado,0994079290,Cuesta Ale Tur 699,Carlos Vera,en_camino,,transferencia,128.25,2.26,130.51
+2315,2026-01-07,14:31,Severo Murillo Álvarez,0992927524,Urbanización de Javi Plana 4,Carlos Vera,entregado,,tarjeta,100.0,3.35,103.35
+2316,2026-05-05,12:51,Eusebio Sanmartín García,0992766372,Ronda de Dorotea Salvà 88,Pedro Gomez,entregado,,transferencia,12.0,3.92,15.92
+2317,2026-01-14,20:16,Clímaco Ortiz Cabrero,0974783667,Acceso de Simón Salgado 34,Sofia Lara,cancelado,Cliente no respondió,qr,18.5,2.66,21.16
+2318,2026-01-04,14:59,Amelia Mercader Laguna,0969454414,Vial de Isidro Baeza 6 Puerta 1 ,Carlos Vera,cancelado,Tiempo de espera excesivo,qr,95.25,2.38,97.63
+2319,2026-04-29,22:43,Rafael Busquets Sanmiguel,0906181753,Alameda Coral Rozas 67 Apt. 70 ,Carlos Vera,cancelado,Dirección incorrecta,transferencia,100.0,3.58,103.58
+2320,2026-02-19,10:01,Maxi Micaela Salazar Godoy,0939111926,Plaza Hernando Vidal 81,Carlos Vera,entregado,,tarjeta,18.0,3.73,21.73
+2321,2026-01-29,21:11,Graciela Ramos Fuster,0954214066,Paseo de León Pavón 11,Sofia Lara,entregado,,efectivo,124.5,3.42,127.92
+2322,2026-03-08,23:16,Mamen Cerezo Saez,0927128639,Rambla de Ainara Cabeza 94 Piso 5 ,Carlos Vera,entregado,,efectivo,13.25,3.03,16.28
+2323,2026-04-24,21:16,Manolo Alfonso Tirado,0970720064,Paseo Atilio Buendía 1 Piso 9 ,Pedro Gomez,entregado,,transferencia,45.0,3.32,48.32
+2324,2026-04-11,19:00,Salvador Alba-Crespo,0971985546,Ronda de Demetrio Palmer 24,Juan Perez,entregado,,efectivo,82.75,3.89,86.64
+2325,2026-04-04,18:54,Tristán Cáceres Frías,0943280634,Pasaje de Nadia Armas 1 Piso 1 ,Carlos Vera,en_camino,,qr,32.5,3.4,35.9
+2326,2026-01-28,20:44,Pilar de Parra,0920309376,Callejón Gabriel Echeverría 59 Puerta 3 ,Juan Perez,entregado,,transferencia,6.0,3.34,9.34
+2327,2026-05-08,18:53,Bernabé Cornejo-Mur,0906138782,Rambla de María Pilar Padilla 32 Apt. 70 ,Carlos Vera,cancelado,Tiempo de espera excesivo,tarjeta,37.0,1.64,38.64
+2328,2026-01-19,10:47,Águeda Rios Rosselló,0920204179,Alameda de Salomé Recio 91 Apt. 43 ,Pedro Gomez,entregado,,efectivo,39.75,1.61,41.36
+2329,2026-01-28,11:31,Graciana Dávila Castelló,0998253092,Glorieta Remedios Plaza 7,Sofia Lara,entregado,,efectivo,137.5,3.94,141.44
+2330,2026-01-31,14:09,Soledad Rios Gimeno,0990219620,Glorieta de Chus Polo 56,Kevin Torres,cancelado,,efectivo,19.5,2.6,22.1
+2331,2026-01-02,12:59,Juana Rius Marín,0932909279,Paseo de María Tejero 2 Apt. 65 ,Juan Perez,entregado,,transferencia,84.75,2.63,87.38
+2332,2026-03-31,16:00,Mauricio Canales Benavente,0988373403,Plaza Esmeralda Leiva 17 Puerta 4 ,Juan Perez,entregado,,tarjeta,46.5,2.4,48.9
+2333,2026-05-02,17:11,Jose Antonio Villena-Barrios,0936459701,Acceso de Pánfilo Conesa 55 Apt. 94 ,Carlos Vera,entregado,,efectivo,55.5,2.41,57.91
+2334,2026-05-18,12:10,Ángeles Cal Bellido,0935315313,Ronda de Luna Ribes 68 Piso 0 ,Carlos Vera,cancelado,Pago rechazado,tarjeta,111.0,2.31,113.31
+2335,2026-04-07,13:04,Cayetana Teruel,0973543520,Alameda Curro Heras 28 Puerta 5 ,Carlos Vera,entregado,,efectivo,102.0,2.43,104.43
+2336,2026-03-13,12:07,José Ángel de Girona,0929831687,Vial de Nacho Osuna 91 Piso 9 ,Pedro Gomez,preparando,,qr,88.5,3.88,92.38
+2337,2026-04-29,14:00,Demetrio Carretero,0992906007,Avenida de Rosa Narváez 46 Apt. 04 ,Carlos Vera,cancelado,Tiempo de espera excesivo,efectivo,58.0,2.06,60.06
+2338,2026-04-19,18:25,Dorita Vicens Vizcaíno,0980632543,Vial Máxima Ariza 73,Carlos Vera,entregado,,efectivo,26.5,2.1,28.6
+2339,2026-01-05,17:42,Xiomara Baños Llabrés,0962570165,Pasadizo José Soriano 12,Luis Mendoza,entregado,,efectivo,38.75,3.69,42.44
+2340,2026-03-17,16:48,Tadeo Cleto Pareja Almansa,0950165790,C. de Rosa Ferrera 495 Apt. 15 ,Sofia Lara,entregado,,transferencia,124.5,3.86,128.36
+2341,2026-02-14,20:35,María Fernanda Gonzalo Aguiló,0993355486,Paseo Eustaquio Viana 9 Apt. 12 ,Sofia Lara,cancelado,,efectivo,82.5,3.34,85.84
+2342,2026-04-06,15:28,Alejandra Chaves Alcaraz,0913711624,Avenida de Juan Pablo Porcel 918,Juan Perez,entregado,,efectivo,132.25,3.86,136.11
+2343,2026-02-12,14:07,Josefina de Barrio,0927567043,Pasaje Marcela Dueñas 72,Juan Perez,entregado,,efectivo,61.5,2.85,64.35
+2344,2026-03-01,23:33,Máxima de Carnero,0987749242,Vial de Amancio Roman 28 Piso 4 ,Sofia Lara,entregado,,tarjeta,52.5,3.24,55.74
+2345,2026-05-04,15:18,Graciana Pulido,0929284222,Avenida Martina Benavides 2,Pedro Gomez,cancelado,Cliente no respondió,efectivo,19.0,2.21,21.21
+2346,2026-01-11,15:36,Porfirio Garriga-Cabañas,0952578284,Urbanización de Gil Arribas 82 Apt. 99 ,Juan Perez,entregado,,efectivo,75.5,3.16,78.66
+2347,2026-04-14,17:49,Asdrubal Garay Baquero,0949297517,Calle de Jose Ignacio Galvez 36,Juan Perez,entregado,,tarjeta,142.0,2.24,144.24
+2348,2026-01-30,14:01,Carlota Torrecilla Aguilar,0939834301,Camino Armando Ramirez 76,Luis Mendoza,entregado,,qr,37.25,1.64,38.89
+2349,2026-01-23,18:25,Isidoro Porcel-González,0965650455,C. David Manzano 85 Apt. 64 ,Sofia Lara,entregado,,qr,75.75,2.49,78.24
+2350,2026-01-23,13:46,Clementina Sacristán Valle,0999123478,Ronda Cipriano Agullo 489 Piso 9 ,Sofia Lara,preparando,,efectivo,106.25,1.85,108.1
+2351,2026-04-07,11:00,Victoriano Andrade Ibañez,0923264870,Via Diego Bermejo 17,Sofia Lara,entregado,,transferencia,75.0,3.39,78.39
+2352,2026-05-07,18:47,Tadeo Cantero-Menéndez,0947146273,Plaza Angelita Cortés 496 Piso 1 ,Juan Perez,entregado,,efectivo,5.5,1.89,7.39
+2353,2026-03-12,17:04,Lope Alcaraz,0915890429,Callejón Luna Rodrigo 91,Juan Perez,entregado,,tarjeta,87.25,3.21,90.46
+2354,2026-03-23,17:56,Isaura Morata,0950448183,Plaza Francisco Mendoza 735 Apt. 40 ,Carlos Vera,entregado,,tarjeta,100.25,3.78,104.03
+2355,2026-01-25,19:48,Teo del Franch,0951895202,Vial Zacarías Pulido 257,Luis Mendoza,entregado,,transferencia,65.5,3.24,68.74
+2356,2026-04-06,22:31,Martina Otero,0938988816,Pasaje Cosme Bayona 11 Piso 5 ,Kevin Torres,entregado,,efectivo,48.0,2.05,50.05
+2357,2026-01-30,23:08,Vanesa María Manuela Andreu Pintor,0952401322,Callejón de Emiliana Armengol 56 Puerta 2 ,Carlos Vera,en_camino,,tarjeta,97.75,3.41,101.16
+2358,2026-03-20,12:13,Marisa de Barco,0911076031,Cuesta de Cándido Mateu 88 Piso 0 ,Juan Perez,entregado,,efectivo,22.5,3.41,25.91
+2359,2026-05-01,11:58,Alejandro Lozano-Arcos,0911939325,Cañada Rafa Ayuso 93 Piso 3 ,Juan Perez,entregado,,efectivo,44.25,1.53,45.78
+2360,2026-02-07,23:47,Andrés Felipe Aguado Ferrero,0908334280,Camino Patricia Bertrán 94 Puerta 6 ,Carlos Vera,en_camino,,efectivo,105.75,3.55,109.3
+2361,2026-02-24,18:54,Eladio Cases Peral,0956638361,Camino Ileana Salazar 40,Sofia Lara,cancelado,,qr,32.5,1.95,34.45
+2362,2026-01-29,18:08,Leocadio Bosch-Nadal,0916479473,Vial de Águeda Correa 2 Apt. 32 ,Luis Mendoza,entregado,,qr,32.75,2.32,35.07
+2363,2026-03-16,23:27,Paola Sureda Borrás,0952071678,Alameda Luz Carlos 29,Carlos Vera,entregado,,efectivo,32.5,3.85,36.35
+2364,2026-01-31,12:25,Roldán Corbacho Saavedra,0967499465,Paseo José Antonio Corominas 45 Piso 4 ,Kevin Torres,entregado,,qr,102.25,1.81,104.06
+2365,2026-05-05,18:17,Germán Escamilla Cuadrado,0901702695,C. de Armida Cabo 99,Pedro Gomez,entregado,,transferencia,103.75,1.57,105.32
+2366,2026-01-25,22:04,Gilberto Río Tirado,0988006167,Ronda de León Galiano 74,Sofia Lara,entregado,,qr,138.0,2.86,140.86
+2367,2026-04-24,17:02,Montserrat Fernanda Buendía Flor,0919788977,Plaza de Nicolasa Cerezo 45 Piso 0 ,Luis Mendoza,entregado,,tarjeta,96.0,2.72,98.72
+2368,2026-05-10,10:25,Primitiva Villanueva Sanz,0955905616,Rambla de Sancho Arellano 901 Apt. 59 ,Sofia Lara,entregado,,transferencia,74.75,1.82,76.57
+2369,2026-04-16,15:03,Cayetana Vicens Jáuregui,0914152085,Glorieta de Adelaida Rubio 570 Apt. 49 ,Juan Perez,entregado,,qr,31.0,1.71,32.71
+2370,2026-04-19,19:32,Ramiro Paz Fuster,0965917135,Alameda Florina Pareja 23,Kevin Torres,preparando,,transferencia,84.5,2.44,86.94
+2371,2026-02-12,19:19,Isidora Pi,0996391919,Camino de Maxi Mariscal 32 Puerta 5 ,Sofia Lara,entregado,,transferencia,82.25,1.62,83.87
+2372,2026-01-18,19:51,Florentino Flor,0953664987,Pasadizo de Clementina Cuervo 56,Carlos Vera,entregado,,tarjeta,94.0,3.16,97.16
+2373,2026-01-05,20:45,Lourdes Ríos Méndez,0974896908,Camino de Bernardo Villalonga 547 Piso 9 ,Pedro Gomez,entregado,,transferencia,45.75,3.91,49.66
+2374,2026-04-29,12:15,Moreno Lasa-Gordillo,0964424936,Urbanización de Vanesa Elías 740,Pedro Gomez,entregado,,efectivo,56.5,2.01,58.51
+2375,2026-02-08,13:01,Martina Cabanillas Roldán,0932420448,Pasadizo de Pilar Cabezas 83,Pedro Gomez,entregado,,efectivo,90.5,3.76,94.26
+2376,2026-05-05,22:01,Melisa Delgado Doménech,0916516231,Avenida Vasco Jove 3 Puerta 2 ,Luis Mendoza,entregado,,efectivo,36.0,2.24,38.24
+2377,2026-05-14,20:53,Lupita Flor Valle Pizarro,0936321234,Pasaje de Mario Cornejo 810,Kevin Torres,entregado,,qr,122.25,2.47,124.72
+2378,2026-03-07,23:37,Goyo Miranda-Oliveras,0925754090,Avenida de Virgilio Sastre 56 Puerta 1 ,Carlos Vera,entregado,,efectivo,111.25,3.7,114.95
+2379,2026-03-03,14:35,Diego Peñas Rosales,0964413432,Ronda de Gonzalo Gomez 6 Apt. 21 ,Kevin Torres,entregado,,transferencia,49.5,2.47,51.97
+2380,2026-04-15,22:02,Lisandro Linares-Esteve,0965612481,Pasadizo de María Pilar Chaparro 52,Sofia Lara,entregado,,qr,32.5,2.68,35.18
+2381,2026-05-21,21:20,Alex Higueras Bayón,0927206345,Via de Nieves Iglesias 642,Luis Mendoza,entregado,,efectivo,5.5,3.1,8.6
+2382,2026-01-29,12:15,Eusebio del Solsona,0957724295,Acceso Maricela Blanes 93,Sofia Lara,entregado,,tarjeta,60.75,3.48,64.23
+2383,2026-01-22,16:23,Marisela Saura-Verdú,0917342069,Cuesta de Elba Marco 3 Piso 5 ,Kevin Torres,entregado,,transferencia,122.75,3.07,125.82
+2384,2026-02-08,11:23,Emigdio Ignacio Agustí Fajardo,0934476263,Rambla Maristela Molins 26 Puerta 8 ,Luis Mendoza,entregado,,tarjeta,108.5,3.28,111.78
+2385,2026-03-14,21:43,Heraclio del Franch,0943973597,Paseo de Donato Cerdán 54,Juan Perez,entregado,,efectivo,13.0,2.23,15.23
+2386,2026-05-01,12:55,Filomena Tur Roig,0918005375,Camino de Gustavo Castro 99,Luis Mendoza,entregado,,efectivo,61.0,2.14,63.14
+2387,2026-01-02,14:32,Marciano Amigó Raya,0942875721,Glorieta de Amancio López 48 Puerta 2 ,Sofia Lara,entregado,,qr,28.5,2.95,31.45
+2388,2026-02-06,14:07,Fito Reinaldo Blázquez Cepeda,0944948562,Avenida de Amando Lago 6 Puerta 5 ,Sofia Lara,entregado,,qr,69.25,3.82,73.07
+2389,2026-02-08,18:54,Constanza Trillo Posada,0976170758,Acceso de Montserrat Sanabria 64 Apt. 73 ,Kevin Torres,en_camino,,qr,71.5,2.15,73.65
+2390,2026-05-07,11:54,Trini Rocha Lamas,0922849939,Urbanización Graciana Priego 278 Apt. 52 ,Juan Perez,cancelado,Tiempo de espera excesivo,tarjeta,27.0,3.67,30.67
+2391,2026-04-17,11:15,Lucho Bustamante Roman,0916591520,Cañada Noé Serna 84,Juan Perez,cancelado,Pago rechazado,qr,12.0,2.21,14.21
+2392,2026-04-27,20:17,Valentina Alcolea Corbacho,0975923045,Alameda de Amando Carbonell 12 Apt. 67 ,Juan Perez,entregado,,efectivo,12.0,3.14,15.14
+2393,2026-05-21,19:24,Narciso Niño Miguel,0964214764,Alameda Abigaíl Cabrera 4 Puerta 1 ,Carlos Vera,entregado,,tarjeta,28.0,1.91,29.91
+2394,2026-04-02,20:06,Abilio Aragón,0959266108,Avenida de Tatiana Camacho 57,Sofia Lara,preparando,,qr,95.75,3.39,99.14
+2395,2026-02-27,20:43,Verónica Bauzà Lorenzo,0974224386,Cañada de Omar Casals 4 Piso 2 ,Sofia Lara,cancelado,Tiempo de espera excesivo,efectivo,60.0,1.7,61.7
+2396,2026-01-20,10:32,Catalina Arnau-Benavent,0918017226,Via Dalila Solsona 87,Juan Perez,entregado,,efectivo,100.0,2.14,102.14
+2397,2026-04-17,21:19,Balduino Alegre Company,0994168006,Urbanización Roxana Castañeda 33,Juan Perez,entregado,,efectivo,36.25,1.96,38.21
+2398,2026-02-13,20:30,Cristian Falcó Gimenez,0995641220,Calle Olegario Roig 59 Puerta 8 ,Pedro Gomez,entregado,,efectivo,77.75,3.53,81.28
+2399,2026-01-05,21:12,Fanny de Barceló,0983147276,Avenida de Pepito Bueno 5,Juan Perez,preparando,,efectivo,22.25,2.1,24.35
+2400,2026-02-12,12:47,Adriana Cózar Bolaños,0960501667,Paseo de Olalla Escalona 405 Piso 1 ,Carlos Vera,cancelado,Tiempo de espera excesivo,transferencia,82.25,3.57,85.82
+2401,2026-01-10,17:25,Dolores Trujillo-Pavón,0981467179,Callejón de Simón Gracia 1 Puerta 3 ,Carlos Vera,entregado,,transferencia,57.75,2.94,60.69
+2402,2026-04-25,21:27,Yéssica Beltran Ariza,0995972466,Urbanización de Verónica Roldán 9 Apt. 64 ,Carlos Vera,entregado,,transferencia,40.25,2.77,43.02
+2403,2026-05-01,22:54,René Riquelme,0922329716,Plaza de Ángela Pi 817 Apt. 88 ,Kevin Torres,entregado,,transferencia,46.75,3.17,49.92
+2404,2026-03-02,13:35,Rosa María Torrent Guzman,0922801561,Camino de Felipa Acedo 64 Piso 2 ,Luis Mendoza,entregado,,tarjeta,24.0,2.39,26.39
+2405,2026-01-31,18:14,Clara Rosa Rueda,0989107711,C. Obdulia Carrera 70 Puerta 2 ,Luis Mendoza,entregado,,efectivo,59.0,3.63,62.63
+2406,2026-01-11,18:06,Gil Oller Cornejo,0924787125,Ronda de Amando Vidal 6,Sofia Lara,entregado,,tarjeta,16.25,3.78,20.03
+2407,2026-02-01,23:12,Jenaro Joan Camino Escamilla,0945653286,Rambla de Leticia Barral 32,Pedro Gomez,entregado,,tarjeta,113.5,1.93,115.43
+2408,2026-04-20,16:58,Clotilde Abascal Acero,0981155626,Acceso de Virgilio Jáuregui 46,Juan Perez,entregado,,qr,52.25,3.29,55.54
+2409,2026-01-10,20:59,Delia Palomar Cárdenas,0945504892,Calle de Quirino Mas 956 Apt. 17 ,Carlos Vera,entregado,,qr,96.0,2.88,98.88
+2410,2026-04-25,20:13,Carolina Tejedor Hurtado,0956288431,Camino de Modesto Anguita 8 Piso 9 ,Luis Mendoza,preparando,,transferencia,70.0,1.59,71.59
+2411,2026-05-14,15:48,Daniel Tomas Bonet,0934681054,Urbanización de Lilia Molins 90 Puerta 2 ,Carlos Vera,entregado,,transferencia,55.5,2.98,58.48
+2412,2026-02-01,10:48,Iris García Carpio,0907539989,Callejón Íñigo Castillo 79,Pedro Gomez,entregado,,transferencia,26.5,2.93,29.43
+2413,2026-03-18,14:42,Amílcar Alcázar Pardo,0957126611,Alameda de Aitana Correa 73,Juan Perez,cancelado,Pago rechazado,tarjeta,67.5,2.96,70.46
+2414,2026-05-02,13:28,Celestina Adelaida Salvador Toledo,0976228277,Via Cecilia Gutierrez 46 Piso 8 ,Pedro Gomez,entregado,,efectivo,94.0,3.99,97.99
+2415,2026-02-24,17:30,Florencia Gil-Salamanca,0911594082,Via Modesta Pardo 58,Juan Perez,entregado,,transferencia,46.5,3.63,50.13
+2416,2026-03-20,15:19,Guillermo Rueda Verdú,0996044327,Paseo de Cristian Salom 54,Juan Perez,entregado,,efectivo,5.5,1.86,7.36
+2417,2026-05-21,15:04,Crescencia Almeida Salmerón,0992287772,Cañada de Victoriano Pol 6,Carlos Vera,preparando,,transferencia,79.0,3.59,82.59
+2418,2026-01-23,22:39,Sigfrido Carlos Rius,0912094818,Paseo de Paulino Villalonga 206,Juan Perez,entregado,,tarjeta,106.25,3.34,109.59
+2419,2026-05-19,19:48,Irene Oller Lasa,0933971895,Cañada de Dimas Pareja 70,Kevin Torres,entregado,,efectivo,118.0,2.19,120.19
+2420,2026-05-06,23:59,Telmo Gelabert-Cabanillas,0918242241,Urbanización José Antonio Valenciano 61 Piso 6 ,Pedro Gomez,entregado,,transferencia,81.5,1.79,83.29
+2421,2026-04-15,20:10,Emma Aznar Gracia,0926546103,Pasaje de Alcides Roura 44 Apt. 90 ,Pedro Gomez,entregado,,tarjeta,51.5,1.75,53.25
+2422,2026-05-07,18:48,Cloe Cózar Ribas,0986170630,Calle de Marita Crespo 191,Sofia Lara,entregado,,efectivo,14.75,2.3,17.05
+2423,2026-03-05,22:35,Manuel Bonifacio Caparrós Esteve,0983258238,Avenida de Inés Rivera 61,Kevin Torres,entregado,,qr,41.5,1.71,43.21
+2424,2026-01-11,10:52,Amalia Armas-Badía,0953984028,Vial de Pascuala Plana 610,Luis Mendoza,entregado,,efectivo,117.5,2.45,119.95
+2425,2026-03-18,11:25,Martín Bernad Ferrero,0985547435,Pasadizo de Reyes Leon 604,Sofia Lara,entregado,,tarjeta,26.0,2.03,28.03
+2426,2026-04-28,19:21,Regina Uría Macias,0902687681,Cañada de Gracia Tudela 89 Piso 2 ,Carlos Vera,entregado,,efectivo,46.0,1.51,47.51
+2427,2026-05-18,10:57,Dionisio Marí Almazán,0901753703,Via de Yéssica Llamas 41 Apt. 12 ,Carlos Vera,preparando,,efectivo,70.5,3.6,74.1
+2428,2026-03-13,20:58,Domingo Torralba,0933750479,Via Anunciación Bello 2 Piso 0 ,Pedro Gomez,cancelado,,tarjeta,57.0,3.52,60.52
+2429,2026-04-12,11:55,Samuel Paniagua Dominguez,0921249384,Plaza de Marita Suarez 18 Apt. 65 ,Pedro Gomez,entregado,,efectivo,138.75,1.66,140.41
+2430,2026-05-17,19:16,Asunción Bayona Nebot,0964187758,Urbanización Lino Carbó 4 Puerta 5 ,Juan Perez,entregado,,tarjeta,74.0,3.61,77.61
+2431,2026-01-13,14:58,Lupita Checa,0936133254,Via Bernardino Pareja 448 Puerta 5 ,Juan Perez,entregado,,efectivo,76.0,3.98,79.98
+2432,2026-01-08,17:27,Marc Valls Cid,0983199717,Alameda de Serafina Heras 78 Piso 6 ,Luis Mendoza,cancelado,,efectivo,64.0,3.55,67.55
+2433,2026-01-16,10:24,Miguel Pi,0970496110,Cañada de Candelario Bautista 41 Apt. 65 ,Luis Mendoza,entregado,,efectivo,5.5,1.66,7.16
+2434,2026-03-17,23:24,Teobaldo Baños,0991507859,Acceso de Isabel Armas 4 Apt. 83 ,Pedro Gomez,entregado,,efectivo,60.5,3.7,64.2
+2435,2026-01-27,10:38,Nando del León,0923200249,Paseo Ángela Toledo 59,Kevin Torres,cancelado,Tiempo de espera excesivo,transferencia,95.5,3.05,98.55
+2436,2026-03-21,19:56,Jesús Barrios Daza,0950892038,Urbanización Jessica Amorós 10,Luis Mendoza,entregado,,efectivo,58.75,2.36,61.11
+2437,2026-04-19,15:12,Graciana Isern Gabaldón,0979599594,Avenida Roque Uribe 50 Apt. 77 ,Kevin Torres,en_camino,,transferencia,26.0,3.17,29.17
+2438,2026-02-11,11:29,Isidro del Villena,0933793375,Acceso Renata Ferrando 11 Puerta 1 ,Carlos Vera,preparando,,qr,13.25,3.8,17.05
+2439,2026-02-22,16:11,Leonor Lobato Miranda,0908124739,Ronda de Mariano Chico 25,Sofia Lara,preparando,,efectivo,12.0,1.68,13.68
+2440,2026-01-08,13:12,Lourdes de Ortiz,0932302410,Acceso Íngrid Benitez 2,Carlos Vera,entregado,,tarjeta,19.75,3.62,23.37
+2441,2026-04-08,20:50,Fidela Gimeno Recio,0989611223,Calle Javier Sanjuan 8,Pedro Gomez,preparando,,qr,67.0,3.15,70.15
+2442,2026-04-06,15:38,Adrián Solé Ramírez,0984253042,Ronda de Manu Garriga 79 Piso 3 ,Luis Mendoza,entregado,,qr,72.0,1.97,73.97
+2443,2026-02-23,21:05,Concha Soler-Lucas,0958777496,Pasaje de Curro Ferrando 81,Carlos Vera,cancelado,Tiempo de espera excesivo,efectivo,98.0,2.3,100.3
+2444,2026-02-23,13:57,Rubén Desiderio Tormo Gual,0992548121,Callejón de Sosimo Carrión 484 Puerta 3 ,Sofia Lara,entregado,,qr,37.0,3.72,40.72
+2445,2026-05-13,15:14,Paulino de Font,0975460273,Ronda de Carmelo Mur 81,Sofia Lara,entregado,,efectivo,72.0,2.42,74.42
+2446,2026-04-02,11:18,Pío Olegario Vizcaíno Grande,0953544439,Glorieta Marcelino Moll 16 Apt. 63 ,Pedro Gomez,preparando,,transferencia,69.0,2.87,71.87
+2447,2026-01-03,22:19,Danilo Graciano Arribas Alfaro,0982633373,Urbanización de Dora Morell 48,Luis Mendoza,entregado,,qr,55.25,2.68,57.93
+2448,2026-04-29,15:50,Baldomero Baños,0978052924,Glorieta de Jacinto Asenjo 513 Piso 2 ,Carlos Vera,entregado,,efectivo,33.5,2.02,35.52
+2449,2026-05-08,22:42,Bernardino Diego-Gascón,0959090225,Cañada Gervasio Pallarès 195 Piso 7 ,Luis Mendoza,preparando,,qr,64.5,2.84,67.34
+2450,2026-04-08,13:25,Sandra de Mateos,0918209702,Camino Ciro Diego 41,Pedro Gomez,entregado,,efectivo,128.5,1.73,130.23
+2451,2026-04-09,14:13,Armida de Murillo,0912867163,Acceso Noé Ramón 9 Puerta 7 ,Pedro Gomez,entregado,,tarjeta,110.25,1.89,112.14
+2452,2026-03-21,16:52,Pepito Arana,0943027169,Avenida Carina Plana 86,Pedro Gomez,cancelado,Tiempo de espera excesivo,transferencia,95.25,3.21,98.46
+2453,2026-05-06,17:29,Jose Ramón de Gil,0975469263,Pasaje de Aureliano Osuna 36,Pedro Gomez,entregado,,qr,44.25,3.7,47.95
+2454,2026-04-28,16:58,María Pilar Garcia Escobar,0913768151,Via de Silvia Amador 270,Juan Perez,entregado,,transferencia,115.0,3.17,118.17
+2455,2026-04-15,17:10,Rebeca Badía Castelló,0904125777,Acceso Kike Torres 228,Juan Perez,entregado,,efectivo,147.75,2.49,150.24
+2456,2026-05-21,20:15,Alberto Lasa Nicolau,0918621042,Pasaje de Aroa Rodríguez 81 Puerta 9 ,Kevin Torres,cancelado,Dirección incorrecta,tarjeta,83.25,1.94,85.19
+2457,2026-02-25,21:02,Víctor Romero-Francisco,0947090063,Paseo Silvio Alcázar 65 Apt. 09 ,Pedro Gomez,preparando,,transferencia,146.25,2.48,148.73
+2458,2026-03-03,13:05,Santos Luz Fuster,0913122068,Plaza de Alonso Poza 41 Apt. 11 ,Juan Perez,entregado,,transferencia,37.0,3.55,40.55
+2459,2026-03-24,18:40,Heliodoro Manuel Arribas,0915520650,Vial Regina Collado 8 Apt. 20 ,Kevin Torres,entregado,,tarjeta,28.5,2.08,30.58
+2460,2026-04-28,13:04,Xiomara Mendoza,0997189241,Via Samu Marin 39 Piso 9 ,Luis Mendoza,entregado,,transferencia,21.0,2.53,23.53
+2461,2026-04-10,20:59,Julia Velasco Velázquez,0971509976,Camino de Seve Santos 39,Luis Mendoza,en_camino,,tarjeta,64.5,2.29,66.79
+2462,2026-05-09,19:45,Loida del Fernandez,0963910257,Pasadizo de Herberto Vallés 96,Sofia Lara,en_camino,,tarjeta,30.5,2.09,32.59
+2463,2026-02-08,16:13,Dorotea Oliver Aguilar,0924508640,Callejón Calisto Figueroa 27 Apt. 94 ,Pedro Gomez,entregado,,transferencia,23.0,3.69,26.69
+2464,2026-03-29,13:13,Dimas Gibert,0968527017,Cuesta Azeneth Serrano 5 Apt. 75 ,Juan Perez,entregado,,tarjeta,25.5,2.06,27.56
+2465,2026-01-14,20:09,Valentina Amaya Simó,0933816742,Pasaje Paola Reig 2 Puerta 7 ,Carlos Vera,en_camino,,tarjeta,73.5,3.58,77.08
+2466,2026-03-04,16:11,Manu Casas,0971566277,Calle Isaura Gómez 276 Piso 4 ,Kevin Torres,entregado,,qr,76.75,3.66,80.41
+2467,2026-02-09,23:50,Manuelita Bueno Zamorano,0967474689,Rambla Tomás Ojeda 67 Apt. 34 ,Kevin Torres,entregado,,efectivo,99.75,1.94,101.69
+2468,2026-03-27,12:45,Nazaret del Padilla,0957666567,Rambla Iker Coello 36,Sofia Lara,entregado,,efectivo,66.5,3.33,69.83
+2469,2026-04-15,10:58,Nazaret Marin Ortega,0906633705,Plaza de Jaime Anaya 31,Carlos Vera,entregado,,efectivo,156.75,2.42,159.17
+2470,2026-02-07,14:38,Itziar de Moreno,0920116691,Paseo de Tamara Ledesma 800,Luis Mendoza,entregado,,tarjeta,77.25,3.88,81.13
+2471,2026-04-19,12:53,Ismael Catalá Pellicer,0911952436,Callejón de Ariel Lucena 9,Carlos Vera,entregado,,transferencia,75.75,3.33,79.08
+2472,2026-01-02,12:52,Soledad Jimenez Casal,0964622522,Pasaje Liliana Belda 14,Pedro Gomez,entregado,,qr,45.0,2.54,47.54
+2473,2026-02-16,18:07,Seve de Rozas,0934679121,Glorieta de Verónica Morales 379 Puerta 0 ,Sofia Lara,entregado,,efectivo,42.5,1.96,44.46
+2474,2026-04-07,11:17,Victor Manuel Montaña Benavent,0910040901,C. de Berto Mármol 76 Puerta 7 ,Pedro Gomez,entregado,,efectivo,6.0,2.69,8.69
+2475,2026-04-07,19:33,Chema Artigas Bermudez,0955356690,Paseo Calisto Tolosa 31 Puerta 5 ,Sofia Lara,en_camino,,transferencia,96.25,2.43,98.68
+2476,2026-01-26,10:29,Flora Carrasco Trillo,0935797863,Urbanización Miguel Ángel Peiró 9,Juan Perez,preparando,,transferencia,86.0,3.38,89.38
+2477,2026-01-05,20:23,Luisina Roda Pellicer,0915671649,Pasadizo de Yaiza Romero 245,Pedro Gomez,preparando,,tarjeta,57.5,3.35,60.85
+2478,2026-05-14,19:50,Pelayo Velázquez-Girón,0978333211,Glorieta de Luisa Cantón 2,Kevin Torres,preparando,,efectivo,155.0,3.89,158.89
+2479,2026-02-11,15:57,Román del Velasco,0928715399,Ronda de Urbano Vallejo 68 Puerta 2 ,Juan Perez,entregado,,transferencia,82.25,1.81,84.06
+2480,2026-04-07,21:47,Javiera Rico Seco,0911593195,Vial de Pili Barreda 991 Apt. 89 ,Pedro Gomez,cancelado,Dirección incorrecta,qr,47.75,2.23,49.98
+2481,2026-01-01,14:03,Dominga Llabrés Infante,0928993160,Acceso Pancho Baró 49,Luis Mendoza,entregado,,qr,47.5,3.43,50.93
+2482,2026-03-22,12:52,María Luisa Moreno-Barroso,0920954814,Camino Emma Vendrell 580,Carlos Vera,en_camino,,qr,29.5,3.0,32.5
+2483,2026-02-25,17:18,Carlito Buendía Rocamora,0902764208,Acceso Cruz Peral 59 Puerta 7 ,Kevin Torres,cancelado,Dirección incorrecta,qr,106.5,3.25,109.75
+2484,2026-05-02,15:48,Sergio de Aguilar,0938612590,Glorieta Luna Segovia 5 Apt. 93 ,Carlos Vera,entregado,,transferencia,31.5,2.21,33.71
+2485,2026-04-28,20:10,Eugenia Valls Cuervo,0905912662,Cuesta Plácido Monreal 914,Juan Perez,entregado,,efectivo,69.5,3.34,72.84
+2486,2026-04-02,17:11,Héctor Quintero,0962630136,Camino Luis Sastre 71,Kevin Torres,en_camino,,transferencia,31.5,2.35,33.85
+2487,2026-02-14,20:47,Clarisa Sofía Guillen Pavón,0964750111,Paseo Sofía Torralba 4,Juan Perez,entregado,,qr,11.0,3.66,14.66
+2488,2026-05-11,13:01,Jose Luis del Gomez,0992151826,Avenida Custodio Velasco 5,Carlos Vera,entregado,,efectivo,110.75,2.58,113.33
+2489,2026-04-11,18:52,Angelina Mariño,0929208751,Pasadizo de Yago Alegre 51 Apt. 22 ,Juan Perez,entregado,,tarjeta,108.75,3.74,112.49
+2490,2026-02-22,20:10,Ambrosio Arregui,0982603408,Via de Berto Seco 84 Puerta 9 ,Sofia Lara,entregado,,qr,77.25,2.25,79.5
+2491,2026-02-05,19:31,Dionisio Adán Doménech,0924329839,Callejón Florinda Guerrero 7,Sofia Lara,entregado,,transferencia,87.0,1.59,88.59
+2492,2026-02-02,21:39,Juan José Milla Donoso,0928314359,Glorieta Flavia Guitart 4 Puerta 7 ,Carlos Vera,entregado,,tarjeta,104.0,2.56,106.56
+2493,2026-04-18,23:09,Luisa Benavent Revilla,0986151554,Plaza Trinidad Andrés 147 Piso 1 ,Pedro Gomez,entregado,,tarjeta,83.5,1.77,85.27
+2494,2026-03-12,10:06,María Luisa Carretero Carranza,0949718594,Via de Remigio Sebastián 33,Luis Mendoza,entregado,,transferencia,22.5,2.82,25.32
+2495,2026-01-26,10:10,Carmen Flor Cañas,0924082226,Avenida de Gerardo Aliaga 5 Puerta 0 ,Luis Mendoza,entregado,,transferencia,78.0,2.69,80.69
+2496,2026-01-14,21:40,Crescencia Padilla,0975784468,Via de Vera Molins 87 Puerta 6 ,Carlos Vera,en_camino,,tarjeta,24.0,2.64,26.64
+2497,2026-03-20,20:54,Elvira Hernández,0931290148,Vial Quique Aliaga 16,Kevin Torres,entregado,,efectivo,36.0,1.69,37.69
+2498,2026-04-19,20:32,Maximiliano Posada Arribas,0981609306,Alameda de Leire Valenzuela 2 Puerta 5 ,Carlos Vera,en_camino,,transferencia,88.5,3.99,92.49
+2499,2026-03-04,21:42,Javier Granados-Castells,0928506762,Plaza Urbano Ureña 9 Apt. 81 ,Sofia Lara,en_camino,,efectivo,95.25,1.69,96.94
+2500,2026-03-28,20:15,Román Barragán Cortina,0943096348,Cuesta de Rita Llobet 51,Juan Perez,preparando,,qr,29.5,2.71,32.21
+2501,2026-05-05,10:22,Paca Nebot Gonzalo,0901673188,C. Manolo Ribas 8,Pedro Gomez,entregado,,qr,105.25,2.51,107.76
+2502,2026-02-01,17:00,Leyre Casado Bartolomé,0928417722,Cañada de María Manuela Goñi 86,Sofia Lara,entregado,,qr,63.5,2.57,66.07
+2503,2026-01-02,15:56,Nélida Vélez Múñiz,0965023741,Acceso Román Giner 41,Kevin Torres,preparando,,qr,41.0,1.83,42.83
+2504,2026-05-21,17:51,Sigfrido Escamilla Bosch,0962110225,Pasadizo de Josefina Porcel 324,Luis Mendoza,entregado,,efectivo,40.5,3.31,43.81
+2505,2026-03-02,10:43,Chus Barriga,0963928234,Urbanización de Nidia Tapia 2 Piso 3 ,Juan Perez,preparando,,transferencia,69.0,1.71,70.71
+2506,2026-03-05,20:52,Odalis Alsina-Moles,0923126043,Ronda de Octavia Nevado 8,Pedro Gomez,entregado,,qr,59.5,3.07,62.57
+2507,2026-01-05,19:12,Joaquina Peiró-Aramburu,0933567086,Acceso Dulce Yáñez 373 Apt. 15 ,Carlos Vera,entregado,,efectivo,15.0,2.81,17.81
+2508,2026-03-19,11:17,Andrés Che Tapia Portillo,0905347491,Avenida Felicidad Valcárcel 72,Kevin Torres,entregado,,tarjeta,23.5,1.6,25.1
+2509,2026-03-06,17:23,Tiburcio Sanabria Mateos,0982555989,Rambla Gracia Noriega 8,Sofia Lara,entregado,,tarjeta,45.0,1.53,46.53
+2510,2026-03-12,13:37,Miguela Vendrell-Bernad,0910933711,C. Ruth Diego 7 Puerta 4 ,Luis Mendoza,entregado,,transferencia,28.5,3.36,31.86
+2511,2026-03-19,21:30,Espiridión Espinosa Valero,0968485571,Urbanización de Macario Aguilera 58,Kevin Torres,en_camino,,efectivo,13.0,1.82,14.82
+2512,2026-05-04,16:33,Jose Montoya,0936788127,Ronda de Carina Hoyos 78 Piso 1 ,Luis Mendoza,en_camino,,qr,104.25,1.65,105.9
+2513,2026-04-10,16:38,Mariano Matías Larrañaga Rosell,0908788443,Cañada Vicente Elías 770,Sofia Lara,entregado,,transferencia,65.0,2.98,67.98
+2514,2026-01-31,12:14,Leyre Rosalina Acevedo Aroca,0942403381,C. Hortensia Pinedo 12 Apt. 03 ,Juan Perez,entregado,,transferencia,62.75,3.86,66.61
+2515,2026-04-05,15:05,Amado Galan Asensio,0934240891,Paseo María Del Carmen Elías 99,Carlos Vera,en_camino,,qr,72.5,3.56,76.06
+2516,2026-03-07,23:40,Vinicio del Leon,0965271727,Avenida Ernesto Morcillo 28,Pedro Gomez,entregado,,tarjeta,138.25,2.62,140.87
+2517,2026-02-18,19:31,Julio César Porras Valera,0926931216,Rambla de Mayte Vega 6 Apt. 17 ,Pedro Gomez,en_camino,,qr,32.5,1.91,34.41
+2518,2026-04-14,11:46,Adalberto Cisneros,0901002314,C. Gaspar Batalla 1,Pedro Gomez,entregado,,efectivo,6.0,2.44,8.44
+2519,2026-01-03,22:06,Maximino Gabaldón Redondo,0972457230,Cuesta de Florina Rojas 33,Luis Mendoza,entregado,,transferencia,48.75,3.4,52.15
+2520,2026-05-20,11:01,León Pont,0962030366,Via de Josué Sarabia 17,Pedro Gomez,preparando,,transferencia,21.0,1.76,22.76
+2521,2026-03-15,13:58,Luis Sanmiguel Manzanares,0945195151,Vial Susanita Rodriguez 6 Piso 4 ,Juan Perez,preparando,,tarjeta,33.75,3.89,37.64
+2522,2026-02-15,16:33,Kike Cuervo Abad,0994514754,Rambla de Gema Álamo 59 Piso 0 ,Carlos Vera,entregado,,efectivo,25.5,3.22,28.72
+2523,2026-01-01,23:59,Melchor Farré Ros,0971196421,Cuesta Alex Escobar 70 Piso 2 ,Sofia Lara,en_camino,,tarjeta,43.0,3.3,46.3
+2524,2026-02-16,22:24,Estefanía Marcos-Viana,0936687887,Plaza de María Mayo 846 Apt. 58 ,Luis Mendoza,entregado,,tarjeta,83.5,3.51,87.01
+2525,2026-04-09,11:37,Hipólito del Molina,0972105524,Avenida de Santos Goicoechea 80 Piso 2 ,Kevin Torres,cancelado,Cliente no respondió,qr,45.5,2.41,47.91
+2526,2026-03-04,13:52,Abel Barroso Palacios,0906501917,Cañada de Aarón Garrido 5,Luis Mendoza,entregado,,tarjeta,47.5,2.44,49.94
+2527,2026-01-08,12:23,Nicolás Diez Parra,0927284765,Callejón de Epifanio Iñiguez 5 Apt. 31 ,Kevin Torres,entregado,,efectivo,82.0,1.87,83.87
+2528,2026-03-15,11:09,Merche Álamo Morata,0906678498,Calle Ezequiel Berenguer 15,Sofia Lara,entregado,,tarjeta,6.0,2.76,8.76
+2529,2026-04-19,12:17,Plácido Roldan Céspedes,0989177566,Urbanización Narciso Barrera 256,Pedro Gomez,en_camino,,efectivo,72.75,3.56,76.31
+2530,2026-04-06,20:27,Bienvenida Cecilia Beltran Velázquez,0950342811,Via Glauco Giralt 973 Piso 2 ,Pedro Gomez,entregado,,efectivo,15.0,2.41,17.41
+2531,2026-03-21,13:35,Benjamín Lucena Casals,0999097005,Via de Felisa Naranjo 9 Puerta 4 ,Juan Perez,entregado,,transferencia,22.0,1.71,23.71
+2532,2026-01-03,15:48,Violeta del Valbuena,0956818209,Plaza Estefanía Dueñas 2,Kevin Torres,entregado,,qr,88.0,3.19,91.19
+2533,2026-01-10,14:10,Nicanor Cabañas,0928898572,Calle de Andrés Felipe Marín 70,Sofia Lara,entregado,,transferencia,83.75,3.42,87.17
+2534,2026-04-03,19:54,Loreto del Camacho,0939912971,Pasadizo Leocadia Aliaga 92 Apt. 81 ,Juan Perez,en_camino,,tarjeta,7.5,2.47,9.97
+2535,2026-03-21,18:55,Lupe del Gascón,0924214955,Pasaje Máxima Tamarit 61,Juan Perez,en_camino,,efectivo,13.25,2.64,15.89
+2536,2026-02-15,21:49,Lorena de Ramos,0946692758,Pasadizo Yésica Benavent 1 Piso 1 ,Luis Mendoza,entregado,,transferencia,66.0,1.6,67.6
+2537,2026-04-06,11:43,Noé Valera Benitez,0980214629,Callejón de Américo Peñalver 901,Kevin Torres,entregado,,efectivo,108.75,3.25,112.0
+2538,2026-02-27,16:55,Aurelia Bilbao Sevilla,0987112166,Pasaje Jose Luis Téllez 515,Pedro Gomez,entregado,,qr,24.0,2.67,26.67
+2539,2026-03-26,11:20,Carolina Miguel Bello,0923590960,C. Emiliana Roselló 1,Sofia Lara,entregado,,qr,114.75,3.87,118.62
+2540,2026-05-02,13:03,Alfredo del Barón,0942121461,Acceso de Octavio Berrocal 94 Apt. 31 ,Sofia Lara,entregado,,qr,16.5,2.56,19.06
+2541,2026-04-18,18:13,Maricela Alcalá Cánovas,0956778265,Via Mariana Ros 812 Puerta 1 ,Carlos Vera,entregado,,qr,86.0,1.91,87.91
+2542,2026-01-03,18:50,Nico de Jordá,0955027275,Pasaje de Teodosio Mora 82,Juan Perez,preparando,,qr,52.5,3.04,55.54
+2543,2026-03-09,18:46,Juan Manuel Alberola Bonet,0936829635,Glorieta de Olimpia Barba 16,Pedro Gomez,entregado,,tarjeta,93.5,2.05,95.55
+2544,2026-01-04,15:52,Cipriano del Zorrilla,0966558685,Urbanización de Jose Manuel Batlle 63 Apt. 09 ,Juan Perez,entregado,,tarjeta,110.25,4.0,114.25
+2545,2026-04-28,16:23,Noa Bravo Piñeiro,0991111096,Ronda de Albert Morell 673,Juan Perez,entregado,,qr,131.75,2.21,133.96
+2546,2026-05-20,11:40,Reyes del Pla,0971576605,Alameda de Eutropio Pazos 85,Pedro Gomez,entregado,,transferencia,89.25,1.79,91.04
+2547,2026-03-10,20:16,Luis Godoy,0989552963,Ronda Nicodemo Torrens 2 Apt. 48 ,Luis Mendoza,entregado,,qr,40.0,3.48,43.48
+2548,2026-02-19,19:41,Marino Campillo Marcos,0962658263,Paseo Manu Conde 26 Apt. 75 ,Juan Perez,entregado,,tarjeta,16.5,2.57,19.07
+2549,2026-05-10,11:40,Guiomar Duran-Coloma,0906092098,Cuesta de Jose Angel Pintor 36 Apt. 58 ,Juan Perez,entregado,,qr,75.0,1.73,76.73
+2550,2026-01-07,21:46,Federico Posada Gutiérrez,0936404120,Ronda de Casandra Valderrama 40,Carlos Vera,entregado,,efectivo,82.75,1.98,84.73
+2551,2026-01-29,17:59,Marcos Jose Angel Madrid Quirós,0921175361,Callejón Cruz Castells 752 Apt. 59 ,Kevin Torres,entregado,,efectivo,19.0,2.15,21.15
+2552,2026-04-16,11:31,Morena Beltrán-Chaves,0957224029,Alameda Albert Puig 13,Carlos Vera,en_camino,,efectivo,33.0,2.55,35.55
+2553,2026-01-31,15:22,Florencio Mosquera Palacio,0908823513,C. Marisa Pinto 456,Juan Perez,entregado,,transferencia,83.5,1.57,85.07
+2554,2026-02-05,13:05,Gerónimo del Navarro,0958477686,Plaza de Ale Vilar 1 Piso 6 ,Pedro Gomez,cancelado,Dirección incorrecta,tarjeta,45.75,3.88,49.63
+2555,2026-02-20,20:54,Tatiana Checa Vicens,0976769459,Cañada Ema Puga 8 Apt. 75 ,Juan Perez,preparando,,qr,58.5,3.49,61.99
+2556,2026-04-20,13:36,Nacho Pi,0984964985,Callejón Flavio Blanch 66,Kevin Torres,entregado,,efectivo,13.25,3.72,16.97
+2557,2026-01-30,12:51,Cristina Martinez Becerra,0952510505,Pasaje Felix Palacios 69 Piso 7 ,Pedro Gomez,entregado,,qr,23.0,3.14,26.14
+2558,2026-03-24,13:35,Celestino Sáez,0991966553,Paseo de Amílcar Ayala 49,Pedro Gomez,entregado,,efectivo,48.5,2.2,50.7
+2559,2026-05-07,17:02,María Del Carmen Izaguirre Valle,0904090742,C. Marisol Collado 9,Kevin Torres,en_camino,,efectivo,136.25,2.09,138.34
+2560,2026-05-17,18:02,Antonia Priego Morell,0964455618,Rambla Flor Villaverde 9 Apt. 14 ,Sofia Lara,entregado,,qr,30.0,1.74,31.74
+2561,2026-01-13,16:19,Aureliano del Torrent,0902156321,Paseo Ariel Bilbao 92 Puerta 9 ,Pedro Gomez,entregado,,transferencia,69.75,1.62,71.37
+2562,2026-05-18,10:59,Araceli Coll,0941459642,Pasadizo de Marianela Tur 20,Pedro Gomez,entregado,,qr,14.75,1.78,16.53
+2563,2026-01-31,12:20,Valentina Evangelina Manjón Pascual,0945731441,Alameda de Óscar Otero 216 Puerta 4 ,Sofia Lara,preparando,,tarjeta,144.0,3.15,147.15
+2564,2026-02-22,21:04,Purificación de Sabater,0953988547,Camino de Amarilis Bayona 593,Carlos Vera,entregado,,tarjeta,76.0,2.72,78.72
+2565,2026-05-10,11:58,Evita Navas Roldan,0946249127,Urbanización de María Carmen Juliá 42 Piso 1 ,Juan Perez,entregado,,efectivo,47.75,1.97,49.72
+2566,2026-03-03,10:57,Olegario Salazar-Aguilera,0981563268,Pasadizo Malena Anglada 4 Puerta 4 ,Kevin Torres,entregado,,transferencia,88.0,2.16,90.16
+2567,2026-01-14,17:17,Silvestre Vila Viñas,0963436294,Ronda Manuel Cabrera 41 Piso 3 ,Luis Mendoza,entregado,,qr,6.0,3.33,9.33
+2568,2026-05-13,16:06,Marciano Sastre Valera,0994318143,Ronda Eloy Vizcaíno 510,Luis Mendoza,entregado,,qr,26.0,3.74,29.74
+2569,2026-04-11,16:06,Amador del Morillo,0994012897,Plaza Juanito Atienza 9 Apt. 37 ,Carlos Vera,entregado,,transferencia,63.75,2.22,65.97
+2570,2026-03-03,12:20,Amaya Saldaña Bosch,0976502412,Pasaje Loreto Patiño 91,Carlos Vera,entregado,,efectivo,31.0,3.91,34.91
+2571,2026-04-01,17:37,Fernando Guardiola,0943882211,Paseo de Gertrudis Lozano 378,Sofia Lara,entregado,,transferencia,28.25,2.92,31.17
+2572,2026-04-26,17:47,Félix Cruz Mas,0989714802,Cuesta Wálter Alberto 755,Kevin Torres,entregado,,tarjeta,127.5,2.33,129.83
+2573,2026-02-06,15:31,Celso Frutos Gomez,0948782455,Glorieta de Calixto Planas 2,Kevin Torres,entregado,,qr,88.25,1.77,90.02
+2574,2026-03-12,14:12,Celestina de Figuerola,0972728498,Glorieta de Calisto Fuster 3,Carlos Vera,entregado,,tarjeta,90.5,3.92,94.42
+2575,2026-03-19,17:18,Esteban de Pou,0974065004,Calle Liliana Alarcón 727,Pedro Gomez,entregado,,transferencia,93.75,1.81,95.56
+2576,2026-03-14,22:54,Anna Ledesma Martin,0907536661,Cuesta Feliciano Perea 20 Apt. 04 ,Sofia Lara,entregado,,transferencia,109.0,2.23,111.23
+2577,2026-03-21,12:36,Chelo Roselló Acevedo,0983441497,Camino Juan Bautista Ferrando 25 Apt. 08 ,Luis Mendoza,entregado,,tarjeta,41.5,1.84,43.34
+2578,2026-04-07,22:56,Ramona Garcia,0958575676,C. de Martirio Bayona 94 Piso 8 ,Kevin Torres,preparando,,qr,28.5,2.6,31.1
+2579,2026-01-08,18:01,Javier Zamora Marco,0998940626,Plaza Adelia Fabregat 30 Apt. 36 ,Carlos Vera,en_camino,,efectivo,82.0,2.43,84.43
+2580,2026-04-29,22:48,Lucio Mariscal,0949750198,Cañada Débora Pedraza 5 Puerta 7 ,Carlos Vera,preparando,,efectivo,114.0,2.99,116.99
+2581,2026-02-22,18:09,Manuel Verdugo Fabregat,0907931102,Plaza de Aroa Cabrera 53 Apt. 38 ,Luis Mendoza,entregado,,efectivo,45.5,3.3,48.8
+2582,2026-05-14,11:15,Juan Carlos Arenas Manzanares,0923849791,Avenida de Gema Pomares 5 Piso 4 ,Kevin Torres,entregado,,tarjeta,70.5,2.71,73.21
+2583,2026-01-06,12:09,Humberto Mascaró Ibarra,0977441975,Via de Lilia Rivas 39 Apt. 26 ,Carlos Vera,cancelado,Dirección incorrecta,qr,60.0,2.87,62.87
+2584,2026-04-09,21:51,José Manuel Canet Narváez,0994097052,Plaza Juan Manuel Hernandez 93,Kevin Torres,entregado,,qr,112.5,2.47,114.97
+2585,2026-03-12,10:10,Dolores Acedo,0995724461,Paseo Chucho Tormo 78,Carlos Vera,entregado,,qr,86.5,2.38,88.88
+2586,2026-04-07,17:38,Apolonia Mateos Raya,0996100231,Camino Mauricio Delgado 309 Puerta 9 ,Carlos Vera,entregado,,efectivo,100.75,2.37,103.12
+2587,2026-05-08,20:30,León Sanabria-Alcolea,0926610941,Callejón Pelayo Zabala 959,Juan Perez,entregado,,efectivo,32.75,1.76,34.51
+2588,2026-04-24,22:23,Reina Palacios Zaragoza,0976298334,Avenida de Angélica Roura 6 Piso 9 ,Kevin Torres,entregado,,qr,19.0,1.77,20.77
+2589,2026-03-15,13:12,Cristóbal Carbonell Pino,0902056981,Camino de Marco Carreras 40,Sofia Lara,cancelado,Cliente no respondió,qr,137.25,1.74,138.99
+2590,2026-02-18,23:13,Leonel Lupe Tenorio Barragán,0961912841,C. de Jordi Toledo 3,Juan Perez,entregado,,qr,61.0,2.57,63.57
+2591,2026-03-01,10:38,Albert Pagès Alegria,0946512418,Vial de Carlos Arnal 26 Piso 4 ,Luis Mendoza,entregado,,tarjeta,22.0,3.81,25.81
+2592,2026-05-13,19:32,Salomón Chico Agudo,0943502385,Cuesta de Emma Salazar 87,Carlos Vera,entregado,,efectivo,86.5,2.35,88.85
+2593,2026-03-02,17:04,Blanca Revilla Saez,0972401078,Ronda Borja Azorin 835 Piso 4 ,Pedro Gomez,cancelado,Dirección incorrecta,qr,126.0,3.72,129.72
+2594,2026-05-03,14:50,Damián Valero Pérez Valencia,0960870662,Callejón de Juan Francisco Báez 23,Kevin Torres,preparando,,qr,34.75,2.84,37.59
+2595,2026-05-21,12:07,Sigfrido Poza Peláez,0968900301,Camino Felipa Alegria 13 Puerta 7 ,Juan Perez,entregado,,tarjeta,67.25,1.53,68.78
+2596,2026-04-23,12:18,Casandra Piquer Andrade,0911148375,Camino Gisela Hierro 4,Pedro Gomez,entregado,,qr,48.0,2.49,50.49
+2597,2026-03-19,15:49,Héctor Vilar,0910569741,Cañada Juanito Ramirez 809,Pedro Gomez,entregado,,tarjeta,65.25,2.85,68.1
+2598,2026-05-14,13:19,Eugenia Zabala Hoz,0937710704,Urbanización Angelina Calderón 651,Sofia Lara,cancelado,Tiempo de espera excesivo,qr,57.0,1.59,58.59
+2599,2026-03-18,23:05,Humberto Pavón Serna,0968040850,Callejón Efraín Sabater 396,Luis Mendoza,entregado,,transferencia,69.0,1.96,70.96
+2600,2026-03-09,22:48,Macaria Montoya Piñeiro,0966018648,Alameda de Manu Estevez 25,Kevin Torres,entregado,,qr,36.0,3.57,39.57
+2601,2026-05-13,14:10,Eutropio Flor Sancho,0984596094,Cañada Adalberto Vilalta 51 Apt. 72 ,Sofia Lara,en_camino,,transferencia,75.5,4.0,79.5
+2602,2026-03-06,22:41,Nerea Gonzalo Cañas,0970578360,Rambla José Antonio Vives 1,Luis Mendoza,cancelado,,transferencia,105.5,2.6,108.1
+2603,2026-03-22,11:28,Blas Ferrer Moraleda,0990310287,Plaza Ana Sofía Simó 95,Luis Mendoza,entregado,,transferencia,64.0,1.87,65.87
+2604,2026-01-11,18:45,Lucas Garcés Naranjo,0935118718,Vial Chuy Lamas 353 Piso 7 ,Juan Perez,entregado,,tarjeta,94.0,1.61,95.61
+2605,2026-02-22,15:36,Pastor Arsenio Pedro Girón,0956574902,Vial Odalis Belda 11,Sofia Lara,entregado,,efectivo,77.25,3.47,80.72
+2606,2026-03-16,12:58,Loida del Robledo,0988953690,Plaza Duilio Barroso 70 Piso 0 ,Carlos Vera,entregado,,tarjeta,6.0,3.52,9.52
+2607,2026-04-08,22:41,Mayte Morata Carrillo,0998681809,Pasaje de Pancho Sáez 36 Apt. 65 ,Kevin Torres,entregado,,qr,33.0,2.76,35.76
+2608,2026-03-23,14:12,Esther Cabrero Lara,0913765158,Ronda de Albino Trillo 85 Apt. 01 ,Luis Mendoza,preparando,,efectivo,66.5,2.29,68.79
+2609,2026-04-03,20:30,Gustavo Cantero-Serrano,0929445511,Calle Oriana Feijoo 2 Apt. 91 ,Kevin Torres,entregado,,qr,51.0,3.19,54.19
+2610,2026-05-10,12:36,Rafaela Diéguez-Carballo,0948712060,Avenida de Candelario Garcia 633,Carlos Vera,entregado,,tarjeta,22.75,1.8,24.55
+2611,2026-01-19,12:32,José Manuel Mínguez Sabater,0955999101,Alameda Geraldo Ordóñez 310,Carlos Vera,preparando,,transferencia,116.75,2.23,118.98
+2612,2026-04-25,16:40,Lourdes Paniagua,0981209957,Paseo de Mamen Izaguirre 377 Puerta 9 ,Kevin Torres,entregado,,transferencia,118.0,3.79,121.79
+2613,2026-04-23,12:32,Leocadia de Leiva,0988986456,Plaza de Federico Contreras 62,Sofia Lara,cancelado,Cliente no respondió,tarjeta,63.0,1.62,64.62
+2614,2026-01-11,23:47,Fermín Iglesias Garay,0951542144,Plaza de Macario Herrera 9 Piso 0 ,Kevin Torres,preparando,,qr,46.5,3.7,50.2
+2615,2026-02-27,12:18,Hernán Albero Quintanilla,0938820908,Plaza Paula Herrera 37,Luis Mendoza,en_camino,,tarjeta,52.5,1.85,54.35
+2616,2026-01-02,17:53,José Roselló Amor,0974117674,Glorieta Fulgencio Salinas 18,Juan Perez,preparando,,tarjeta,78.25,2.8,81.05
+2617,2026-03-13,21:42,Clímaco Conde Garcia,0985478150,Acceso de Manuelita Bertrán 158 Puerta 4 ,Kevin Torres,entregado,,efectivo,53.0,2.32,55.32
+2618,2026-05-14,15:12,Ciríaco Becerra Campoy,0929633472,Pasadizo de Francisco Gonzalo 60,Kevin Torres,preparando,,tarjeta,9.0,1.52,10.52
+2619,2026-05-08,14:08,Gerónimo Quirós,0906178932,C. de Luis Prieto 40,Juan Perez,entregado,,qr,31.5,3.37,34.87
+2620,2026-03-09,19:24,José María Peñas López,0924347769,Ronda Carmina Aparicio 47,Sofia Lara,entregado,,qr,42.0,3.14,45.14
+2621,2026-03-17,11:14,Mireia Santos Cuevas,0975156277,Via Fausto Izquierdo 26 Puerta 5 ,Luis Mendoza,entregado,,qr,71.25,1.79,73.04
+2622,2026-03-02,10:18,Joan Sancho Pedraza,0954566766,Alameda Macario Pérez 688,Sofia Lara,entregado,,efectivo,38.0,2.91,40.91
+2623,2026-03-10,17:46,Ezequiel Rivero-Vilalta,0992831995,Cuesta de Severiano Cáceres 8 Puerta 5 ,Pedro Gomez,entregado,,efectivo,29.5,2.52,32.02
+2624,2026-01-06,22:24,Rafael Tomé-Bastida,0958328634,Acceso de María Soto 82,Pedro Gomez,entregado,,transferencia,39.0,2.8,41.8
+2625,2026-03-26,16:13,Luisa Gallego,0967024403,Glorieta Graciano Arellano 33,Carlos Vera,entregado,,tarjeta,67.25,1.76,69.01
+2626,2026-01-09,14:47,Candelaria Diego-Peralta,0960089219,Acceso Adoración Guerra 87 Apt. 98 ,Kevin Torres,entregado,,tarjeta,64.25,3.31,67.56
+2627,2026-03-21,22:20,Reyes Aramburu Palomo,0914976461,Calle de Candelario Bru 33 Piso 9 ,Pedro Gomez,entregado,,qr,29.5,2.65,32.15
+2628,2026-03-13,17:18,Celestina Maestre Vicens,0939063757,Urbanización de Gastón Llobet 993 Apt. 79 ,Luis Mendoza,preparando,,efectivo,163.75,1.77,165.52
+2629,2026-03-21,15:09,Edu Fuente Gelabert,0979312697,Avenida Aitana Madrid 10,Luis Mendoza,cancelado,Tiempo de espera excesivo,tarjeta,45.0,1.92,46.92
+2630,2026-01-16,22:31,Fortunato Donaire,0960438787,Cañada Venceslás Garzón 125 Piso 0 ,Sofia Lara,entregado,,tarjeta,55.0,2.91,57.91
+2631,2026-03-24,17:45,Cloe Martínez Camino,0928123710,Ronda Sigfrido Lumbreras 4,Kevin Torres,entregado,,qr,78.5,3.39,81.89
+2632,2026-02-13,20:51,Benito Torrent Palomar,0916448595,Rambla de Anastasio Gómez 6 Apt. 02 ,Luis Mendoza,entregado,,tarjeta,26.0,1.52,27.52
+2633,2026-02-06,14:33,Dora Priscila Bru Checa,0922870562,Plaza de Santiago Clavero 60,Pedro Gomez,entregado,,qr,95.75,3.3,99.05
+2634,2026-01-18,10:19,Belén Roselló Bou,0909792158,Vial Ambrosio Coronado 37 Puerta 3 ,Pedro Gomez,cancelado,Dirección incorrecta,efectivo,37.5,2.33,39.83
+2635,2026-02-19,14:18,Joaquín Pazos Martin,0931921342,Cuesta de Elena Morillo 2 Apt. 61 ,Sofia Lara,preparando,,efectivo,88.5,2.85,91.35
+2636,2026-02-02,22:33,Baudelio Bueno Galan,0932033192,Vial de Pelayo Gual 30 Piso 7 ,Pedro Gomez,entregado,,tarjeta,66.0,3.77,69.77
+2637,2026-05-02,23:00,Clotilde Serna,0967548138,Plaza de María Fernanda Espinosa 51 Apt. 96 ,Kevin Torres,entregado,,qr,28.5,3.52,32.02
+2638,2026-04-09,21:30,Godofredo Arenas Almazán,0987741865,Rambla de Amador Baeza 972 Apt. 51 ,Pedro Gomez,entregado,,efectivo,102.5,3.6,106.1
+2639,2026-04-04,23:29,María Belén Higueras Reig,0920375830,Glorieta Guillermo Heredia 72,Luis Mendoza,cancelado,Dirección incorrecta,transferencia,41.0,2.46,43.46
+2640,2026-01-25,15:58,Ignacia Manuelita Castejón Catalá,0947604409,Vial Emilio Berrocal 1 Puerta 8 ,Juan Perez,entregado,,qr,12.0,1.58,13.58
+2641,2026-04-27,17:11,Íngrid Ariño Olivares,0921610705,C. de Bárbara Aguirre 80,Juan Perez,entregado,,transferencia,123.5,1.94,125.44
+2642,2026-02-19,20:39,Vasco Haroldo Barral Benito,0958066013,Pasadizo Emma Barreda 81 Puerta 0 ,Luis Mendoza,cancelado,Cliente no respondió,transferencia,87.75,3.31,91.06
+2643,2026-01-22,12:28,Lucio Sastre-Céspedes,0915791971,C. de Regina Tejera 156 Apt. 03 ,Juan Perez,entregado,,efectivo,85.0,2.9,87.9
+2644,2026-02-16,21:05,Lucas Borja Carranza Santamaria,0943240642,Cañada Leopoldo Aguiló 97 Piso 4 ,Sofia Lara,entregado,,tarjeta,103.5,3.86,107.36
+2645,2026-03-22,16:14,Áurea Zurita Borrego,0975955872,Pasaje Angelina Blanes 45,Juan Perez,preparando,,qr,80.0,2.16,82.16
+2646,2026-02-09,18:36,Nazaret Ágata Burgos Lumbreras,0941834374,Acceso de Maite Cañas 4 Piso 2 ,Juan Perez,entregado,,efectivo,78.75,2.88,81.63
+2647,2026-05-13,20:40,Teodora Modesta Azorin Gibert,0990515026,Via de Samuel Llopis 71 Apt. 48 ,Kevin Torres,entregado,,transferencia,38.5,2.91,41.41
+2648,2026-03-28,20:57,David Medina Menendez,0997996673,Vial Faustino Montalbán 38,Sofia Lara,entregado,,transferencia,67.0,2.6,69.6
+2649,2026-03-28,17:43,Iván Wilfredo Bayo Morales,0964969028,Callejón de Teo Cortes 298 Puerta 7 ,Pedro Gomez,entregado,,transferencia,33.0,1.77,34.77
+2650,2026-05-15,13:36,Mamen del Villena,0925762702,Urbanización Rosa María Vendrell 47,Pedro Gomez,cancelado,Cliente no respondió,transferencia,15.0,2.27,17.27
+2651,2026-03-20,11:11,Bárbara Andrés Nogués,0985072517,Cuesta Fernanda Carreras 66,Luis Mendoza,entregado,,qr,37.5,1.89,39.39
+2652,2026-02-24,17:42,Ricarda Anabel Oliva Carrillo,0946968157,Camino de Roberta Figuerola 32 Apt. 82 ,Carlos Vera,entregado,,efectivo,54.5,3.43,57.93
+2653,2026-02-26,19:11,Omar Álvaro Zamora,0913273034,Via de Rosendo Molins 568,Kevin Torres,cancelado,,transferencia,92.25,3.38,95.63
+2654,2026-04-09,20:11,Angelino Grande Rocha,0962268171,Glorieta de Palmira Milla 54 Puerta 7 ,Sofia Lara,entregado,,efectivo,43.0,3.9,46.9
+2655,2026-04-14,22:51,Alejandra del Casanova,0966046419,Plaza Sandra Riba 258 Piso 6 ,Kevin Torres,entregado,,transferencia,58.0,1.53,59.53
+2656,2026-05-02,21:21,Efraín Villena Sánchez,0912059438,Via Marta Valenzuela 94 Apt. 55 ,Luis Mendoza,preparando,,qr,65.5,3.68,69.18
+2657,2026-04-22,10:29,Graciela Gelabert,0909546540,Calle de Guiomar Lobato 9,Luis Mendoza,entregado,,transferencia,32.5,2.65,35.15
+2658,2026-02-15,14:22,Olimpia Candelas Salmerón Rincón,0963218122,Urbanización de Áurea Juárez 79 Puerta 4 ,Carlos Vera,entregado,,qr,112.25,1.59,113.84
+2659,2026-04-21,14:22,Carmelita Guerra Ureña,0916815466,Calle Bárbara Jiménez 52 Apt. 86 ,Juan Perez,en_camino,,tarjeta,59.75,1.87,61.62
+2660,2026-03-07,21:41,Luisa del Barberá,0939449883,Pasaje de Maximino Garrido 58,Carlos Vera,cancelado,,transferencia,32.5,3.91,36.41
+2661,2026-05-02,13:48,Aroa del Checa,0962440630,Ronda de Wilfredo Ramirez 725,Kevin Torres,en_camino,,tarjeta,82.25,1.61,83.86
+2662,2026-03-12,14:29,Amancio Galván Manuel,0994979695,Avenida de Eric Iborra 285 Piso 9 ,Luis Mendoza,entregado,,qr,59.0,2.05,61.05
+2663,2026-05-02,18:00,Alejandra Vilanova Batalla,0926460917,Acceso Pili Vendrell 13 Apt. 66 ,Luis Mendoza,entregado,,transferencia,82.75,2.03,84.78
+2664,2026-01-22,13:47,Rosa María Palomino Barriga,0999295966,Camino de Milagros Jurado 31 Puerta 1 ,Juan Perez,en_camino,,transferencia,102.25,1.57,103.82
+2665,2026-05-06,13:24,Venceslás Gálvez Franco,0931942268,Via de Bernardino Calzada 2 Apt. 76 ,Kevin Torres,en_camino,,transferencia,13.5,2.49,15.99
+2666,2026-02-25,16:57,Gema Peral Ávila,0958886367,Urbanización de Cruz Amat 10,Kevin Torres,entregado,,transferencia,50.5,3.9,54.4
+2667,2026-04-26,12:59,Rosalva Cerro Mateu,0969666309,Urbanización Germán Porras 44 Puerta 8 ,Pedro Gomez,preparando,,tarjeta,131.5,3.77,135.27
+2668,2026-05-09,11:38,David Gelabert Ayala,0950968832,Rambla de José Ángel Durán 5,Kevin Torres,entregado,,transferencia,94.5,3.21,97.71
+2669,2026-03-03,12:30,Camilo Jódar Crespi,0939773973,Glorieta Gloria Landa 4,Pedro Gomez,en_camino,,qr,33.5,3.74,37.24
+2670,2026-05-09,20:07,Águeda Belda Aznar,0906876164,Plaza Candela Borja 9 Puerta 2 ,Carlos Vera,cancelado,Tiempo de espera excesivo,efectivo,72.0,1.52,73.52
+2671,2026-05-17,21:01,Heriberto Diaz Bustos,0905687611,Vial de Sancho Montoya 267 Apt. 88 ,Pedro Gomez,entregado,,transferencia,29.5,3.57,33.07
+2672,2026-01-29,21:10,Mauricio Rosales,0917734547,Calle de María Jesús Carreño 34,Sofia Lara,entregado,,qr,44.75,2.33,47.08
+2673,2026-03-08,19:17,Juanita Figueroa Navarro,0959544294,Via Ana Belén Cabezas 23 Puerta 7 ,Kevin Torres,entregado,,qr,29.5,2.05,31.55
+2674,2026-03-17,12:47,Máxima Sevillano Marqués,0930394290,Ronda Ruy Perez 88 Apt. 74 ,Sofia Lara,cancelado,Dirección incorrecta,qr,31.0,2.14,33.14
+2675,2026-05-03,19:57,Sebastián Palacio Iniesta,0972872760,Glorieta de Zoraida Ayllón 14,Carlos Vera,entregado,,efectivo,46.0,2.44,48.44
+2676,2026-03-29,13:19,Bernabé Alba Huerta,0957790833,Urbanización Cristina Gutiérrez 8 Puerta 1 ,Sofia Lara,entregado,,efectivo,50.25,3.12,53.37
+2677,2026-04-13,20:06,Azahara Frutos,0942337209,Alameda Jose Ignacio Castrillo 6,Sofia Lara,en_camino,,transferencia,67.25,2.12,69.37
+2678,2026-01-24,21:12,Daniel de Méndez,0933399771,Ronda de Dolores Arrieta 5,Luis Mendoza,cancelado,,transferencia,28.5,2.26,30.76
+2679,2026-01-19,13:30,Rico Infante Acosta,0993974909,Pasadizo de Candelario Guzman 411 Puerta 4 ,Kevin Torres,entregado,,efectivo,13.25,1.75,15.0
+2680,2026-04-24,22:41,Saturnino Cuervo Palau,0978444835,Ronda de Gracia Gutiérrez 6,Sofia Lara,entregado,,transferencia,131.75,2.32,134.07
+2681,2026-04-23,11:48,Ester Cepeda Expósito,0941758231,Rambla de Tito Dávila 2,Pedro Gomez,en_camino,,tarjeta,72.75,3.4,76.15
+2682,2026-03-20,18:19,Melania Campo,0962292587,Alameda de Adoración Terrón 22 Piso 9 ,Carlos Vera,entregado,,qr,94.0,1.89,95.89
+2683,2026-03-10,13:59,Federico Artemio Cardona Miguel,0957469660,Plaza de Albina Martín 2,Kevin Torres,entregado,,efectivo,82.0,3.57,85.57
+2684,2026-04-15,15:41,Aurelio Requena-Santamaria,0950566588,Rambla Apolonia Mendez 56 Puerta 3 ,Carlos Vera,cancelado,Cliente no respondió,tarjeta,127.25,2.24,129.49
+2685,2026-05-09,17:54,Teodora Haydée Bermejo Cerro,0979706734,Rambla Aura Cuéllar 9,Luis Mendoza,entregado,,qr,11.0,2.31,13.31
+2686,2026-01-16,11:03,Margarita Molins Tenorio,0915622949,Ronda Nacho Hierro 2 Apt. 86 ,Pedro Gomez,entregado,,efectivo,59.5,1.84,61.34
+2687,2026-04-23,13:20,Américo Pintor Nuñez,0915573257,Camino Dimas Vallés 3 Puerta 2 ,Pedro Gomez,entregado,,qr,62.5,3.43,65.93
+2688,2026-04-03,15:12,Elisa Pagès-Gracia,0966708085,Alameda Alonso Bosch 583 Piso 3 ,Juan Perez,entregado,,qr,23.25,3.11,26.36
+2689,2026-01-09,18:55,Vicenta Pinto Verdugo,0982819793,Plaza Ana Belén Prieto 659 Apt. 50 ,Juan Perez,cancelado,Pago rechazado,transferencia,129.5,3.45,132.95
+2690,2026-04-30,17:56,Ciro Roman Aragonés,0957860694,Vial Constanza Estevez 2 Apt. 96 ,Juan Perez,preparando,,qr,15.0,3.12,18.12
+2691,2026-01-05,10:14,Fidel Rebollo Lasa,0987395923,Callejón Ascensión Vila 39,Pedro Gomez,entregado,,tarjeta,77.25,3.42,80.67
+2692,2026-03-20,12:06,Iris Lasa Manjón,0942643350,Cuesta de Jessica Burgos 69 Puerta 0 ,Pedro Gomez,entregado,,qr,118.75,2.02,120.77
+2693,2026-02-01,23:24,Darío Escudero Ferrera,0936911289,Via de Abraham García 761,Carlos Vera,entregado,,efectivo,52.0,2.5,54.5
+2694,2026-02-11,22:13,Moisés Macias Trillo,0957481700,Urbanización de Quique Hurtado 22 Puerta 4 ,Kevin Torres,entregado,,qr,39.25,3.5,42.75
+2695,2026-04-13,23:06,Gisela Carbó Esteve,0916704502,Cañada Feliciana Cabrera 22 Apt. 74 ,Pedro Gomez,entregado,,tarjeta,86.25,4.0,90.25
+2696,2026-01-03,12:33,Flavia Rojas,0962622822,Pasaje de Lola Higueras 54,Sofia Lara,entregado,,efectivo,121.75,2.43,124.18
+2697,2026-02-11,10:31,Florentino Llabrés Requena,0970260869,Vial de Jose Manuel Lara 56,Carlos Vera,entregado,,tarjeta,44.75,1.57,46.32
+2698,2026-02-10,11:00,Domingo de Dalmau,0976872904,Glorieta de Crescencia Sáez 34,Kevin Torres,entregado,,qr,22.5,3.92,26.42
+2699,2026-03-07,12:20,Teodora Dora Otero Iriarte,0993238223,Avenida Luis Ángel Ortuño 14,Carlos Vera,entregado,,efectivo,17.0,3.37,20.37
+2700,2026-01-25,21:25,Luis Ángel Niño Alonso,0998894256,Ronda de Fabiola Cuevas 34 Piso 9 ,Sofia Lara,entregado,,tarjeta,147.0,3.93,150.93
+2701,2026-01-09,21:57,Nazaret Blanco,0902032650,Callejón Rosaura Benavent 425,Luis Mendoza,cancelado,Pago rechazado,qr,5.5,3.95,9.45
+2702,2026-03-30,13:40,Nazaret Sosa Cuadrado,0985524578,Via de Trini Ortega 53 Apt. 89 ,Kevin Torres,preparando,,efectivo,100.25,2.2,102.45
+2703,2026-03-29,22:33,Teodosio Pozuelo Requena,0971184254,Urbanización Rosaura Sedano 62,Kevin Torres,entregado,,qr,44.0,2.07,46.07
+2704,2026-01-22,23:32,Miguel Edelmiro Rebollo Barros,0929880858,Rambla René Villalba 87 Apt. 01 ,Pedro Gomez,entregado,,tarjeta,136.5,3.0,139.5
+2705,2026-04-06,12:06,Rafael Roca Coloma,0964686775,Pasaje de Juanito Uribe 281 Apt. 46 ,Pedro Gomez,entregado,,transferencia,76.0,3.9,79.9
+2706,2026-01-01,11:16,Maura Mónica Belda Cáceres,0922723626,Cañada de Eliana Mármol 223 Apt. 31 ,Kevin Torres,cancelado,Tiempo de espera excesivo,tarjeta,41.5,3.39,44.89
+2707,2026-03-05,23:22,José Mari de Oliveras,0923724501,Via Eloísa Arnau 979 Apt. 63 ,Luis Mendoza,entregado,,transferencia,96.0,3.86,99.86
+2708,2026-05-15,11:49,Manu Colom Ríos,0915406417,Calle de Agustín Niño 67 Puerta 7 ,Kevin Torres,entregado,,tarjeta,104.0,2.64,106.64
+2709,2026-05-05,22:18,María Cristina Vicens Peralta,0995376601,Rambla Eva María Silva 627,Sofia Lara,entregado,,transferencia,45.0,3.01,48.01
+2710,2026-03-06,20:32,Eulalia Cadenas-Lladó,0973964178,C. Remedios Gilabert 73 Apt. 50 ,Luis Mendoza,entregado,,qr,94.0,2.11,96.11
+2711,2026-05-13,23:59,Aníbal Muñoz Santana,0919113599,Cuesta Esther Gras 474 Apt. 40 ,Kevin Torres,entregado,,qr,6.0,2.98,8.98
+2712,2026-01-11,15:41,Pastor del Espinosa,0939205146,Pasadizo Eliana Quintero 2 Piso 5 ,Juan Perez,cancelado,Pago rechazado,transferencia,109.0,3.77,112.77
+2713,2026-04-02,23:43,Jorge Marti-Pascual,0942388565,Glorieta de Feliciana Robles 9,Pedro Gomez,entregado,,qr,41.25,2.65,43.9
+2714,2026-01-23,15:22,Maura del Laguna,0965972634,Vial Joaquina Álamo 26,Carlos Vera,entregado,,qr,56.25,1.73,57.98
+2715,2026-03-31,15:51,Gabino Vargas-Reina,0948848826,Vial Luis Ángel Llanos 49,Luis Mendoza,entregado,,efectivo,36.75,1.97,38.72
+2716,2026-02-20,11:05,Porfirio Joaquín Lobato Gilabert,0914991537,Acceso Corona Acedo 57,Juan Perez,cancelado,Cliente no respondió,tarjeta,109.25,3.8,113.05
+2717,2026-03-12,10:31,Adela Ramirez Ibarra,0920430977,Alameda de Fabricio Tirado 43 Piso 4 ,Kevin Torres,entregado,,tarjeta,70.75,3.53,74.28
+2718,2026-04-16,12:54,Victoria Débora Puente Quintanilla,0935851253,Calle de Belén Ferrández 389 Puerta 4 ,Luis Mendoza,entregado,,tarjeta,65.5,2.43,67.93
+2719,2026-01-25,22:32,Sol Arteaga-Font,0990797796,Rambla Fabricio Ponce 7,Juan Perez,cancelado,Cliente no respondió,efectivo,148.25,2.66,150.91
+2720,2026-04-25,18:41,Olimpia Leiva-Tamarit,0949409762,Acceso de Javier Anaya 2 Piso 9 ,Kevin Torres,entregado,,tarjeta,39.75,1.66,41.41
+2721,2026-04-26,14:34,Juan Luis Meléndez Mariscal,0995090591,Pasadizo de Damián Figuerola 5,Juan Perez,entregado,,efectivo,64.0,3.42,67.42
+2722,2026-05-16,16:46,Josué de Corbacho,0971511696,Cañada María Fernanda Manjón 64 Apt. 06 ,Kevin Torres,entregado,,qr,17.0,1.57,18.57
+2723,2026-05-02,12:54,Aroa Gonzalo Zaragoza,0964712463,Glorieta de Edgardo Mayo 91 Apt. 21 ,Pedro Gomez,entregado,,transferencia,29.5,1.94,31.44
+2724,2026-01-21,15:28,Concha Diaz Batlle,0980056409,Callejón de Ovidio Bello 81 Piso 5 ,Luis Mendoza,cancelado,Dirección incorrecta,efectivo,98.25,1.5,99.75
+2725,2026-02-14,13:40,Yéssica Huerta Perez,0929592728,Cañada Águeda Páez 652 Piso 6 ,Pedro Gomez,entregado,,qr,32.0,3.68,35.68
+2726,2026-01-08,19:02,Lucio de Valenzuela,0915298217,Callejón de Caridad Ballester 9,Pedro Gomez,en_camino,,tarjeta,11.0,3.84,14.84
+2727,2026-03-28,17:59,Nilda del Cañellas,0937360507,Cuesta Maristela Cornejo 93,Carlos Vera,entregado,,efectivo,62.75,2.41,65.16
+2728,2026-05-14,11:42,Elodia Pedraza Balaguer,0973466661,Calle de Apolinar Iñiguez 2 Puerta 7 ,Kevin Torres,entregado,,efectivo,84.75,2.3,87.05
+2729,2026-05-06,11:20,Lucila del Iborra,0998250800,Vial Sarita Ayuso 249,Sofia Lara,entregado,,qr,93.0,3.73,96.73
+2730,2026-02-18,15:34,Duilio Martínez Espinosa,0931723513,Cañada de Máximo Isern 30,Kevin Torres,entregado,,tarjeta,73.5,1.61,75.11
+2731,2026-01-04,10:59,Olalla Tovar Garcia,0952635602,Acceso Almudena Gordillo 30,Pedro Gomez,entregado,,tarjeta,14.75,3.76,18.51
+2732,2026-03-08,16:43,Rosario Bru Juárez,0966437490,Glorieta de Tecla Rius 43 Puerta 7 ,Carlos Vera,entregado,,qr,35.5,1.53,37.03
+2733,2026-01-11,21:49,Aureliano Cortes Gelabert,0971285246,Pasadizo de Miriam Guillen 2 Puerta 2 ,Sofia Lara,entregado,,transferencia,18.0,1.9,19.9
+2734,2026-03-14,23:36,Mónica Calzada Gámez,0987328077,Ronda Filomena Miguel 82 Puerta 4 ,Juan Perez,entregado,,efectivo,7.5,3.88,11.38
+2735,2026-02-28,10:53,Silvio Bustamante Sala,0936957279,Plaza de Chita Leal 62 Piso 4 ,Juan Perez,entregado,,tarjeta,16.5,3.52,20.02
+2736,2026-02-23,21:20,Luciana Padilla,0942573066,Plaza de Damián Simó 21 Piso 3 ,Pedro Gomez,entregado,,transferencia,19.0,3.65,22.65
+2737,2026-05-10,11:14,Fabricio Plana Caballero,0971398482,Pasadizo de Ana Saura 32 Puerta 3 ,Pedro Gomez,entregado,,transferencia,42.0,1.56,43.56
+2738,2026-01-15,11:43,Blas Benito Neira,0960906913,Camino Evangelina Velasco 467 Piso 8 ,Carlos Vera,entregado,,efectivo,91.0,2.08,93.08
+2739,2026-05-20,11:01,Cipriano Gras Alvarado,0937945772,Pasaje de Pía Barbero 203,Kevin Torres,entregado,,transferencia,71.5,3.78,75.28
+2740,2026-02-27,12:18,Agustín Gracia Mendoza,0964207683,Callejón de Evaristo Olmo 8,Kevin Torres,entregado,,tarjeta,37.0,3.35,40.35
+2741,2026-04-01,13:25,Estrella de Fábregas,0962833339,C. de Carolina Cabrero 68,Pedro Gomez,entregado,,transferencia,75.0,2.32,77.32
+2742,2026-04-29,18:55,Tecla Domínguez-Casal,0974960335,Callejón de Marcial Sabater 47 Puerta 5 ,Luis Mendoza,cancelado,Cliente no respondió,qr,67.5,2.86,70.36
+2743,2026-05-13,16:11,Obdulia Tenorio Olivé,0924926932,Urbanización Rufino Mínguez 4 Puerta 5 ,Kevin Torres,en_camino,,transferencia,2.5,2.46,4.96
+2744,2026-04-30,13:55,Edelmira Niño Ripoll,0911000515,Paseo Oriana Hernández 43,Sofia Lara,cancelado,Cliente no respondió,tarjeta,91.0,1.74,92.74
+2745,2026-02-24,14:53,Espiridión Segarra Gámez,0922261896,Ronda Eduardo Ortega 71 Piso 9 ,Pedro Gomez,entregado,,qr,89.75,3.51,93.26
+2746,2026-03-13,21:54,Oriana Pont,0910267672,Cuesta Susana Ordóñez 58 Apt. 37 ,Juan Perez,preparando,,transferencia,3.0,3.77,6.77
+2747,2026-04-23,19:36,Efraín Fajardo Sobrino,0951512294,Pasaje Evaristo Morata 56,Carlos Vera,entregado,,qr,39.75,2.92,42.67
+2748,2026-02-08,11:59,Andrea Valenciano Chacón,0915970996,Cañada de Trinidad Gomis 330 Puerta 7 ,Pedro Gomez,cancelado,Dirección incorrecta,transferencia,42.0,3.48,45.48
+2749,2026-02-19,18:17,Ramiro Diego Español,0903447650,Acceso de Julio Laguna 9,Sofia Lara,en_camino,,qr,26.5,3.76,30.26
+2750,2026-01-21,15:35,Edmundo Roldán Roda,0946558665,Avenida de León Cuervo 98,Pedro Gomez,entregado,,transferencia,113.5,1.59,115.09
+2751,2026-03-08,18:12,Marcelo de Monreal,0910213125,Paseo de Dorotea Pont 98,Juan Perez,entregado,,tarjeta,60.75,3.65,64.4
+2752,2026-03-02,22:05,Ruperto Cifuentes-Revilla,0959129751,Via de Ale Ribas 60,Luis Mendoza,preparando,,efectivo,2.5,3.34,5.84
+2753,2026-01-15,21:08,Violeta del Amat,0910633016,Calle de Elba Calzada 11 Piso 6 ,Sofia Lara,entregado,,tarjeta,9.5,3.3,12.8
+2754,2026-05-02,23:12,Lina Real,0907280123,Glorieta de Agustín Naranjo 280 Puerta 2 ,Sofia Lara,cancelado,Cliente no respondió,tarjeta,87.75,3.66,91.41
+2755,2026-02-01,21:48,Juanito Caro Sedano,0994968436,Avenida de Josep Cabeza 52 Puerta 9 ,Sofia Lara,entregado,,transferencia,28.25,2.49,30.74
+2756,2026-03-03,18:00,Ruy Cañas Olmo,0909617015,Paseo de Buenaventura Romeu 825 Puerta 9 ,Luis Mendoza,entregado,,transferencia,29.75,2.73,32.48
+2757,2026-01-17,19:16,Ruben Castillo Peiró,0975833920,Glorieta de Nazaret Ramírez 1,Carlos Vera,cancelado,Dirección incorrecta,qr,55.5,2.25,57.75
+2758,2026-04-30,17:20,Abraham Méndez Coca,0925626506,Pasaje Juanita Ramón 84 Piso 1 ,Carlos Vera,en_camino,,tarjeta,92.0,3.87,95.87
+2759,2026-02-08,19:11,Emiliano Atienza Egea,0953076248,Cañada Edmundo Amaya 282 Puerta 1 ,Sofia Lara,entregado,,tarjeta,15.0,1.87,16.87
+2760,2026-02-18,17:38,Felicia Huerta Falcón,0979423873,Glorieta Leonardo Mendizábal 82,Kevin Torres,cancelado,Pago rechazado,efectivo,42.75,3.88,46.63
+2761,2026-03-20,20:10,Tamara Royo-Rosa,0945525971,Glorieta Jenny Ricart 51,Juan Perez,entregado,,qr,37.5,1.82,39.32
+2762,2026-04-05,16:15,Felicidad Correa Acedo,0995325939,Vial Ámbar Gonzalo 43 Apt. 77 ,Luis Mendoza,entregado,,tarjeta,53.5,2.89,56.39
+2763,2026-03-05,17:36,Felipe Boix Molins,0962951877,Glorieta Aureliano Millán 3 Apt. 35 ,Luis Mendoza,entregado,,transferencia,36.0,3.7,39.7
+2764,2026-01-18,17:24,Cipriano Revilla Gras,0905597824,Pasadizo Rufina Valls 15 Apt. 73 ,Sofia Lara,cancelado,Pago rechazado,transferencia,33.5,2.06,35.56
+2765,2026-05-18,13:52,Vicenta Losa Sevilla,0938843660,Vial de Lupita Perea 506 Piso 3 ,Sofia Lara,cancelado,Dirección incorrecta,tarjeta,38.5,3.33,41.83
+2766,2026-02-06,14:01,Ligia Rius Bru,0975147439,Pasaje de Primitivo Sotelo 784,Kevin Torres,entregado,,transferencia,121.0,1.89,122.89
+2767,2026-02-11,19:08,Miriam Girón Quero,0987525680,Ronda Dominga Bonet 802 Puerta 9 ,Carlos Vera,entregado,,qr,15.0,3.67,18.67
+2768,2026-03-24,16:11,Quique Cervera Peñas,0990802711,Cuesta de Adolfo Benavent 15 Apt. 76 ,Pedro Gomez,entregado,,tarjeta,6.0,2.31,8.31
+2769,2026-01-27,18:10,Jessica Serrano Oliva,0965176808,Glorieta Lucila Anaya 171 Piso 2 ,Kevin Torres,en_camino,,qr,41.0,2.35,43.35
+2770,2026-02-09,18:52,Édgar Hernando,0908003700,Avenida Clemente Villalonga 76 Apt. 45 ,Pedro Gomez,entregado,,tarjeta,32.25,2.07,34.32
+2771,2026-02-09,23:08,Kike Mascaró Bru,0947068103,Calle Marcelo Sureda 60 Puerta 4 ,Luis Mendoza,entregado,,efectivo,36.5,2.78,39.28
+2772,2026-02-23,13:37,Corona Dalmau Diego,0928094485,Alameda Emilia Gascón 2 Piso 4 ,Luis Mendoza,entregado,,qr,56.0,2.49,58.49
+2773,2026-02-10,23:12,Jimena Valderrama Duque,0970798632,Pasadizo de Haroldo Frías 13,Juan Perez,cancelado,,qr,62.25,3.13,65.38
+2774,2026-01-28,21:59,Lola Benavent Ortiz,0939457039,Pasadizo de Rodolfo Ordóñez 980,Sofia Lara,preparando,,tarjeta,34.5,2.25,36.75
+2775,2026-05-11,10:19,Gustavo Patricio Planas Exposito,0965769277,Plaza Ambrosio Aroca 9,Luis Mendoza,entregado,,transferencia,40.25,3.87,44.12
+2776,2026-03-05,11:39,Mariano Agudo,0904047692,Cañada de Itziar Vélez 84,Juan Perez,entregado,,efectivo,16.25,3.05,19.3
+2777,2026-04-05,13:41,Octavia Pera Sáez,0914247310,Via de Olalla Cuadrado 17,Kevin Torres,entregado,,tarjeta,85.5,3.43,88.93
+2778,2026-01-04,11:05,Francisca Zamorano Rojas,0912316600,Ronda Óscar Pazos 885,Kevin Torres,cancelado,Pago rechazado,qr,78.5,2.91,81.41
+2779,2026-04-16,12:00,Custodia Magdalena Prats Gutierrez,0944734043,Ronda de María Cerdán 93,Pedro Gomez,entregado,,qr,3.0,3.9,6.9
+2780,2026-01-01,20:02,Vera Estévez Carlos,0995778255,Vial de Custodia Berrocal 10 Apt. 93 ,Carlos Vera,preparando,,tarjeta,74.25,2.41,76.66
+2781,2026-03-24,21:40,Irma Rosales Porcel,0942786561,Acceso Benigna Arenas 590,Luis Mendoza,entregado,,transferencia,27.0,3.96,30.96
+2782,2026-02-05,15:59,Tatiana Gutiérrez Gordillo,0929582923,Rambla de Anastasio Colom 27 Piso 6 ,Carlos Vera,entregado,,qr,48.75,3.8,52.55
+2783,2026-01-21,23:26,Rodolfo Pastor Pedrosa,0957155868,Alameda de Bartolomé García 32 Piso 4 ,Carlos Vera,preparando,,qr,147.25,3.35,150.6
+2784,2026-02-26,19:22,José Luis de Hernandez,0923081721,Pasaje de Belén Escrivá 732 Piso 8 ,Carlos Vera,cancelado,Dirección incorrecta,tarjeta,33.0,3.11,36.11
+2785,2026-04-14,14:52,Irene Rodríguez Luna,0904132114,Cuesta Corona Falcón 68 Puerta 7 ,Kevin Torres,entregado,,efectivo,16.25,1.56,17.81
+2786,2026-04-19,15:42,Edmundo Sebastián Atienza,0990707550,Cuesta Paulino Quero 41 Apt. 14 ,Sofia Lara,entregado,,qr,114.5,3.09,117.59
+2787,2026-04-09,22:34,Mercedes Parra Aragonés,0971748113,Cañada Nacho Bolaños 1,Carlos Vera,cancelado,,qr,49.0,1.6,50.6
+2788,2026-04-08,21:21,Jeremías Amigó Feijoo,0902908718,Cañada Milagros Pinilla 34,Pedro Gomez,entregado,,qr,125.75,2.53,128.28
+2789,2026-03-12,21:36,Consuelo del Benavente,0942049561,Alameda Ruben Villalobos 20 Puerta 4 ,Carlos Vera,entregado,,tarjeta,101.5,3.76,105.26
+2790,2026-01-20,13:30,Ángel Eusebio Serna Acosta,0926042359,Alameda Benigna Montserrat 42,Kevin Torres,entregado,,tarjeta,22.5,3.52,26.02
+2791,2026-04-24,22:44,Feliciano Serrano Marqués,0999077560,Paseo Pascual Aparicio 14,Carlos Vera,en_camino,,transferencia,15.0,1.85,16.85
+2792,2026-05-20,11:26,Ulises Posada Quintanilla,0957683210,Plaza Maximiliano Chaparro 508,Pedro Gomez,entregado,,efectivo,28.0,1.72,29.72
+2793,2026-02-17,20:12,Xavier Solano Noriega,0933242605,Plaza Merche Granados 578 Puerta 6 ,Juan Perez,entregado,,efectivo,132.25,2.9,135.15
+2794,2026-01-29,18:42,Adelaida Ramírez,0931268812,C. Juan Manuel Escobar 6 Puerta 0 ,Carlos Vera,entregado,,tarjeta,119.25,2.7,121.95
+2795,2026-05-11,12:55,Dan Catalán Torrents,0934606056,Acceso Hermenegildo Casado 54,Juan Perez,cancelado,Cliente no respondió,transferencia,96.0,2.4,98.4
+2796,2026-04-11,17:38,Florina Alemán-Coello,0986239847,Callejón de Donato Fuente 5,Juan Perez,preparando,,qr,33.5,3.87,37.37
+2797,2026-01-08,16:04,Abigaíl Niño,0947548954,Vial Dalila Palomar 31 Apt. 25 ,Kevin Torres,entregado,,qr,11.5,2.19,13.69
+2798,2026-04-09,22:55,Cornelio Rico-Pintor,0975889144,Pasadizo de Rosalía Pazos 12 Puerta 6 ,Sofia Lara,preparando,,transferencia,86.5,1.73,88.23
+2799,2026-05-12,13:20,Tiburcio Noguera Pinto,0986449639,Avenida Eligio Reig 73 Puerta 7 ,Pedro Gomez,en_camino,,transferencia,50.25,3.56,53.81
+2800,2026-02-18,20:43,Jose Francisco Silva Casanovas,0933952753,Ronda de Ana Belén Millán 5,Kevin Torres,entregado,,qr,112.25,3.69,115.94
+2801,2026-03-11,19:29,Rosalina Posada Rojas,0968601347,Plaza Héctor Mosquera 56,Kevin Torres,entregado,,transferencia,26.75,1.81,28.56
+2802,2026-05-11,19:26,Violeta Bejarano Bayona,0991766512,Calle Nuria Hernando 34 Puerta 1 ,Pedro Gomez,entregado,,efectivo,22.5,3.95,26.45
+2803,2026-04-03,22:51,José Manuel del Jover,0988421630,Paseo de Milagros Villanueva 90,Carlos Vera,en_camino,,efectivo,16.25,2.19,18.44
+2804,2026-01-03,11:21,Eli Moles Canales,0948532089,Ronda de Belén Carrillo 7 Piso 2 ,Sofia Lara,en_camino,,tarjeta,55.25,3.01,58.26
+2805,2026-02-13,22:52,Wálter Moll Ocaña,0963379223,Via Nuria Asensio 46,Sofia Lara,entregado,,efectivo,138.75,1.74,140.49
+2806,2026-01-01,13:42,Zacarías de Sainz,0926960843,Vial Ruben Navarrete 48 Puerta 7 ,Carlos Vera,entregado,,qr,89.25,2.61,91.86
+2807,2026-04-22,22:56,Arsenio Porfirio Soto Villalobos,0952196263,Camino Simón Pedro 51,Pedro Gomez,entregado,,transferencia,103.0,3.02,106.02
+2808,2026-04-01,16:17,Graciano Álvarez,0931706955,Vial de Hilda Castrillo 710,Kevin Torres,entregado,,efectivo,47.5,3.84,51.34
+2809,2026-05-06,16:46,Iván Esparza Valdés,0923989830,C. Sancho Cal 53,Kevin Torres,entregado,,transferencia,83.5,2.7,86.2
+2810,2026-01-13,22:14,Jose Francisco Barriga Cadenas,0918472426,Cuesta de Leyre Alcaraz 82 Piso 0 ,Sofia Lara,entregado,,tarjeta,63.0,1.63,64.63
+2811,2026-02-28,16:19,Maristela Madrid-Benito,0992487623,Calle Teodoro Domínguez 8,Juan Perez,entregado,,tarjeta,11.0,3.05,14.05
+2812,2026-01-20,11:49,Rafael Vera,0922823052,Camino Máximo Bermudez 2,Sofia Lara,entregado,,efectivo,66.0,3.4,69.4
+2813,2026-05-09,18:57,Xavier de Novoa,0939594737,Pasadizo Roberto Estrada 96,Pedro Gomez,entregado,,efectivo,37.5,3.62,41.12
+2814,2026-03-05,12:40,Aitor Cárdenas Maza,0947876886,Acceso de Itziar Baños 3 Piso 0 ,Luis Mendoza,entregado,,qr,30.0,1.84,31.84
+2815,2026-05-14,15:50,Berta Castellanos Villalonga,0931954196,Paseo Jorge Figueroa 872 Piso 7 ,Kevin Torres,entregado,,qr,78.25,3.51,81.76
+2816,2026-03-18,15:01,Joaquín Maldonado Iñiguez,0927924632,C. Héctor Ramírez 26 Puerta 3 ,Juan Perez,entregado,,tarjeta,42.5,3.44,45.94
+2817,2026-04-23,14:31,Tomasa Iniesta Pi,0914505766,Calle Lupe Gascón 1,Juan Perez,entregado,,transferencia,57.75,3.74,61.49
+2818,2026-04-01,23:32,Jenny del Pedro,0953482012,Urbanización Galo Rios 20,Carlos Vera,entregado,,transferencia,32.5,1.67,34.17
+2819,2026-01-16,10:32,Camilo de Donoso,0908917768,Via Pilar Pellicer 2 Apt. 25 ,Juan Perez,entregado,,efectivo,154.5,2.21,156.71
+2820,2026-02-09,23:24,Ismael Busquets Alemany,0946300402,Glorieta Rocío Barrena 710 Piso 4 ,Pedro Gomez,entregado,,qr,36.5,3.04,39.54
+2821,2026-02-19,16:51,Emma Caridad Bermúdez Izquierdo,0930120471,Cuesta Vera Quero 55 Apt. 53 ,Pedro Gomez,preparando,,qr,43.5,3.98,47.48
+2822,2026-02-12,20:31,Clotilde Ochoa Falcón,0955829849,Urbanización de Edu Hidalgo 1 Puerta 5 ,Pedro Gomez,entregado,,tarjeta,101.75,2.87,104.62
+2823,2026-01-06,16:30,Brígida Benítez Arranz,0933721885,Callejón Regina Casanova 5,Kevin Torres,entregado,,qr,101.75,2.89,104.64
+2824,2026-04-18,19:21,Cirino Carrillo Cabello,0950666267,Plaza de Alejandro Narváez 21,Juan Perez,entregado,,transferencia,37.0,1.67,38.67
+2825,2026-04-05,11:19,Apolinar Mariño Barrios,0925295961,Calle de Geraldo Torrijos 665,Juan Perez,entregado,,efectivo,59.25,3.03,62.28
+2826,2026-01-22,22:47,Perla del Herranz,0955910245,Callejón Vilma Pintor 6 Apt. 16 ,Juan Perez,entregado,,efectivo,63.25,1.83,65.08
+2827,2026-01-22,10:39,Régulo Valencia-Vera,0994981942,Callejón Glauco Coloma 692,Juan Perez,entregado,,qr,30.0,1.77,31.77
+2828,2026-03-08,12:41,Blas Melero Cabañas,0975844663,Glorieta de Fabiola Laguna 996,Sofia Lara,cancelado,Dirección incorrecta,tarjeta,101.25,3.24,104.49
+2829,2026-03-03,17:09,Hipólito Abad Pizarro,0912172214,Cañada de Juan Pablo Páez 891 Apt. 86 ,Sofia Lara,cancelado,Dirección incorrecta,tarjeta,15.0,2.97,17.97
+2830,2026-05-04,16:26,María Fernanda Girón Castañeda,0910046277,C. de Sofía Nogués 35,Carlos Vera,entregado,,qr,80.5,1.98,82.48
+2831,2026-03-24,17:08,Salomón Andrade Cabo,0952023897,Via de Román Peiró 72,Sofia Lara,cancelado,Cliente no respondió,tarjeta,46.0,1.73,47.73
+2832,2026-04-17,10:49,Jennifer Poza Exposito,0983325848,Urbanización Conrado Estrada 59 Apt. 41 ,Kevin Torres,entregado,,tarjeta,35.0,1.76,36.76
+2833,2026-04-22,22:46,Nidia Pi Arnal,0969176799,Paseo de Eliana Pastor 33,Pedro Gomez,cancelado,Dirección incorrecta,tarjeta,59.5,2.33,61.83
+2834,2026-04-26,14:19,Nicodemo Roldán Tur Cal,0994640830,Alameda de Inés Saldaña 13 Apt. 29 ,Pedro Gomez,preparando,,qr,16.25,3.17,19.42
+2835,2026-03-03,16:00,Luís Cárdenas,0986084907,Glorieta Abel Narváez 64 Puerta 0 ,Luis Mendoza,entregado,,tarjeta,11.0,2.84,13.84
+2836,2026-05-17,20:35,Federico Alcaraz,0968528306,Paseo Borja Arévalo 53 Puerta 5 ,Juan Perez,entregado,,transferencia,16.25,3.81,20.06
+2837,2026-03-04,17:01,Enrique Camino Ródenas,0963251448,Calle de Leonardo Sierra 65,Carlos Vera,entregado,,efectivo,64.0,1.9,65.9
+2838,2026-01-20,12:55,Cristina Natalia Dávila Exposito,0942175188,Plaza de Bartolomé Fortuny 4 Piso 9 ,Kevin Torres,entregado,,efectivo,11.0,3.45,14.45
+2839,2026-05-04,20:39,Norberto Font Martínez,0963840911,C. de Maximiano Vizcaíno 10,Pedro Gomez,entregado,,tarjeta,12.0,2.38,14.38
+2840,2026-03-29,12:33,Brunilda Nevado Carmona,0963239791,C. Gala Chacón 14,Carlos Vera,cancelado,Cliente no respondió,qr,122.0,3.44,125.44
+2841,2026-04-28,16:20,Miguela Reina Giner,0950556057,Acceso Germán Folch 27,Juan Perez,entregado,,tarjeta,53.25,1.51,54.76
+2842,2026-01-25,19:33,Natalio Lorenzo-Barriga,0988519053,Ronda de Francisco Jose Quiroga 66,Sofia Lara,entregado,,qr,6.0,2.68,8.68
+2843,2026-03-17,10:54,Rubén Anguita Pujol,0961851744,Calle Mariana Juliá 700 Apt. 74 ,Kevin Torres,entregado,,efectivo,27.5,2.2,29.7
+2844,2026-01-07,14:20,Emma Adoración Agustí Ferrero,0999151145,Avenida Encarnacion Núñez 57,Sofia Lara,entregado,,efectivo,16.25,3.83,20.08
+2845,2026-02-16,19:13,Arturo René Escamilla Romeu,0988189848,Ronda de Diego Bonet 6 Apt. 31 ,Carlos Vera,entregado,,transferencia,11.0,2.19,13.19
+2846,2026-01-26,16:48,Concepción Cámara-Vigil,0911901707,Via Patricio Tur 42,Sofia Lara,en_camino,,qr,54.0,1.63,55.63
+2847,2026-05-19,11:16,Felisa Moraleda Mur,0907322836,Plaza de Basilio Jurado 59,Juan Perez,entregado,,transferencia,129.0,3.08,132.08
+2848,2026-02-18,17:35,María Jesús del Pedrosa,0996944391,Callejón Luís Lumbreras 69,Carlos Vera,entregado,,qr,50.0,1.84,51.84
+2849,2026-03-07,20:38,Florencio Pons Mendizábal,0942929132,Urbanización de Simón Olmo 7,Carlos Vera,entregado,,efectivo,22.5,1.98,24.48
+2850,2026-03-01,13:47,José Mari Álvarez,0934190310,Acceso de Flor Elías 9,Kevin Torres,entregado,,efectivo,6.0,1.83,7.83
+2851,2026-03-29,13:28,Isabela Alarcón Bonet,0966847323,Plaza Miguela Coll 292 Apt. 58 ,Kevin Torres,entregado,,transferencia,32.5,2.31,34.81
+2852,2026-02-18,23:42,Alfredo Crespo,0906720078,Callejón de Omar Cifuentes 52 Puerta 1 ,Sofia Lara,preparando,,tarjeta,59.0,1.62,60.62
+2853,2026-04-16,11:56,Nicodemo de Adán,0975437347,Pasadizo de Rosa López 74 Apt. 36 ,Kevin Torres,entregado,,transferencia,56.25,1.66,57.91
+2854,2026-02-11,17:14,Leoncio Caro Lamas,0938821458,Calle Mirta Casanovas 66 Apt. 66 ,Sofia Lara,entregado,,efectivo,35.0,2.71,37.71
+2855,2026-03-11,23:42,Cruz Gascón Valenzuela,0944389982,Urbanización Jordana Valverde 33,Carlos Vera,entregado,,qr,43.5,2.1,45.6
+2856,2026-05-16,10:09,Melania Solana Zamora,0932146449,Plaza de Azucena Palomino 93,Pedro Gomez,en_camino,,qr,39.5,1.5,41.0
+2857,2026-04-02,11:24,Víctor Alemán Llamas,0938573680,Cuesta de Ana Sofía Robles 690,Carlos Vera,entregado,,efectivo,35.0,2.39,37.39
+2858,2026-01-27,19:57,Heriberto Antón Cabrero,0987233351,Camino Ainara Asensio 80 Piso 5 ,Juan Perez,entregado,,transferencia,134.25,1.76,136.01
+2859,2026-01-03,19:26,Borja Reyes Iglesia,0991149830,Urbanización Carmina Garriga 6,Kevin Torres,entregado,,transferencia,35.5,3.81,39.31
+2860,2026-05-19,12:42,Francisco Jose de Garrido,0936511893,Rambla de María Fernanda Alberdi 70,Luis Mendoza,cancelado,Dirección incorrecta,efectivo,32.5,3.54,36.04
+2861,2026-04-20,21:22,Mariana del Dueñas,0943223023,Ronda Berta Ramírez 8 Apt. 40 ,Pedro Gomez,en_camino,,tarjeta,118.0,1.55,119.55
+2862,2026-02-03,14:29,Belén Adán Menéndez,0946212760,Rambla de Octavia Vélez 84,Pedro Gomez,entregado,,transferencia,76.0,2.42,78.42
+2863,2026-01-09,18:11,Armida Perelló Salas,0924888995,Calle de Manolo Bayón 262,Kevin Torres,entregado,,tarjeta,61.25,2.59,63.84
+2864,2026-05-17,20:36,Omar Abril Fuentes,0903646871,Cuesta de Charo Ródenas 322 Puerta 0 ,Luis Mendoza,entregado,,efectivo,85.75,2.04,87.79
+2865,2026-02-02,10:14,Reyes del Artigas,0928323089,Paseo Roberto Puig 72,Luis Mendoza,cancelado,,tarjeta,172.5,1.63,174.13
+2866,2026-05-18,18:05,Eulalia Angelina Berenguer Rivera,0932318297,Cañada de Maricela Maestre 75 Piso 8 ,Juan Perez,entregado,,qr,80.25,3.63,83.88
+2867,2026-05-20,11:47,Pedro Quirós-Pereira,0900152911,Cañada de Francisco Izquierdo 56,Carlos Vera,cancelado,Cliente no respondió,qr,39.25,3.44,42.69
+2868,2026-01-26,17:50,Adoración Simó,0955618444,Glorieta de Javier Asenjo 5 Apt. 83 ,Pedro Gomez,preparando,,efectivo,75.0,3.3,78.3
+2869,2026-05-20,23:09,Artemio Diaz Zaragoza,0905670867,Glorieta Sigfrido Agustín 5 Puerta 4 ,Juan Perez,entregado,,efectivo,98.25,3.05,101.3
+2870,2026-01-13,10:42,Venceslás Planas Vaquero,0984826691,Calle de Angelino Sosa 41 Puerta 9 ,Pedro Gomez,entregado,,qr,46.5,1.72,48.22
+2871,2026-02-08,22:17,Aristides Nicolás-Pino,0960807063,Paseo de Camilo Solsona 651,Pedro Gomez,entregado,,qr,48.5,3.46,51.96
+2872,2026-04-28,19:22,Rosalva Olivares Rivero,0982210401,Calle de Fausto Prats 20 Piso 0 ,Kevin Torres,cancelado,Dirección incorrecta,efectivo,16.5,3.45,19.95
+2873,2026-05-16,21:00,Estefanía Hoyos Blanch,0938363816,Plaza Calista Velázquez 191,Sofia Lara,entregado,,tarjeta,73.75,3.7,77.45
+2874,2026-02-09,20:04,Ruperta Alemán Batalla,0946420362,Cañada Lola Ugarte 274 Puerta 3 ,Sofia Lara,entregado,,qr,99.75,3.17,102.92
+2875,2026-02-24,11:19,Marcio Ferrero Gómez,0955402635,Plaza de Noemí Moliner 16 Puerta 7 ,Sofia Lara,en_camino,,tarjeta,112.0,2.47,114.47
+2876,2026-03-17,13:55,Samu Pedro Escrivá,0946448988,Ronda Almudena Tejada 11,Juan Perez,preparando,,tarjeta,3.0,2.67,5.67
+2877,2026-01-28,15:15,Bartolomé Torrijos Miró,0904043333,Pasaje Antonia Cobo 21,Sofia Lara,entregado,,tarjeta,122.25,3.22,125.47
+2878,2026-05-15,14:37,Edelmira Valero Mercader,0921119787,Acceso de Haydée Gimeno 4,Carlos Vera,entregado,,efectivo,22.5,2.05,24.55
+2879,2026-05-20,10:38,Agapito Nicodemo Armengol Lastra,0932653060,Vial Georgina Ramón 53,Carlos Vera,en_camino,,efectivo,63.0,1.99,64.99
+2880,2026-01-22,22:39,Anastasia Barón Talavera,0980023009,Urbanización Paco Garmendia 37 Piso 1 ,Juan Perez,cancelado,Dirección incorrecta,qr,107.0,3.3,110.3
+2881,2026-01-29,18:08,Begoña Diaz Capdevila,0991609365,Calle Noelia Acosta 64 Puerta 8 ,Luis Mendoza,preparando,,transferencia,116.5,3.32,119.82
+2882,2026-02-04,10:04,Rómulo Vizcaíno,0994184336,Vial Delia Parejo 8,Luis Mendoza,entregado,,qr,5.5,3.68,9.18
+2883,2026-03-29,23:01,Reyna Armengol Madrigal,0937455611,Urbanización Maximino Jaume 4,Sofia Lara,entregado,,efectivo,63.5,1.87,65.37
+2884,2026-03-17,12:33,Hipólito Carreras Cabrera,0953766608,Acceso de Esperanza Chacón 38 Piso 6 ,Carlos Vera,entregado,,efectivo,32.5,3.08,35.58
+2885,2026-01-30,21:08,Lupita Nadal Conde,0908356691,Glorieta de Fidel Pomares 31,Juan Perez,entregado,,qr,18.5,3.69,22.19
+2886,2026-02-09,20:29,Ruy Baños Mercader,0950688269,Camino Nieves Mancebo 25,Juan Perez,entregado,,qr,34.0,3.74,37.74
+2887,2026-05-05,16:48,Alejo Nicolau,0901348087,Via Fortunata Ramón 50 Puerta 2 ,Pedro Gomez,entregado,,transferencia,40.0,2.23,42.23
+2888,2026-03-18,13:30,Santiago del Barranco,0901570908,Calle de Valeria Salom 71 Puerta 4 ,Sofia Lara,preparando,,efectivo,112.0,3.31,115.31
+2889,2026-03-16,14:36,Sosimo Garriga-Marti,0992699969,C. de Calixta Alcaraz 306,Luis Mendoza,entregado,,qr,5.0,3.98,8.98
+2890,2026-03-17,23:35,Florinda Fuentes Bas,0996932591,C. de Curro Tello 30 Apt. 68 ,Sofia Lara,entregado,,efectivo,102.5,3.46,105.96
+2891,2026-05-09,14:36,Diana Andres-Espinosa,0934266980,Calle José Luis Farré 572,Kevin Torres,entregado,,efectivo,20.5,3.6,24.1
+2892,2026-05-02,12:25,Leyre Coello Ordóñez,0938935953,Via Jesús Soler 85 Apt. 61 ,Luis Mendoza,entregado,,tarjeta,77.0,2.27,79.27
+2893,2026-01-05,23:52,Feliciano del Rueda,0912996508,Glorieta Luisa Huguet 500,Pedro Gomez,en_camino,,qr,24.0,3.72,27.72
+2894,2026-04-02,18:43,Adalberto Mascaró Arévalo,0913087612,Avenida de Rebeca Frutos 642,Pedro Gomez,entregado,,transferencia,67.5,2.36,69.86
+2895,2026-03-28,22:07,Pilar Torrecilla Nieto,0994840027,Camino América Cuadrado 653 Piso 7 ,Pedro Gomez,entregado,,efectivo,55.25,1.87,57.12
+2896,2026-01-02,20:54,Débora Hernandez Vega,0995001680,Plaza de Ámbar Marco 52,Luis Mendoza,entregado,,transferencia,99.75,3.17,102.92
+2897,2026-01-21,14:40,Luis Ángel Gomez Casanova,0997620534,Acceso Malena Millán 1 Piso 9 ,Sofia Lara,entregado,,efectivo,80.75,1.99,82.74
+2898,2026-05-07,17:28,Jose Ignacio Pereira Morante,0992508177,Plaza Melania Camacho 42 Piso 4 ,Kevin Torres,entregado,,efectivo,96.5,3.18,99.68
+2899,2026-02-11,19:44,Anselma Calleja,0988413337,Avenida Loreto Ballester 53,Pedro Gomez,en_camino,,efectivo,11.0,1.56,12.56
+2900,2026-02-03,15:22,Gregorio Sandoval Cañas,0917032119,Pasadizo Lucas Catalán 3,Pedro Gomez,cancelado,,qr,34.0,2.67,36.67
+2901,2026-01-29,13:48,Celso Amor,0971844490,Callejón Zaira Corominas 51 Puerta 6 ,Carlos Vera,entregado,,tarjeta,106.75,1.98,108.73
+2902,2026-03-24,10:09,Bartolomé Clemente Diéguez,0937341678,Cañada Pelayo Royo 557 Apt. 37 ,Juan Perez,preparando,,tarjeta,88.0,3.99,91.99
+2903,2026-04-29,21:50,Emilia Salinas Rosado,0913486298,Urbanización Luis Miguel Nicolás 70 Piso 1 ,Sofia Lara,entregado,,qr,146.75,3.57,150.32
+2904,2026-04-23,13:48,Antonia Crespi-Ballester,0928560539,Avenida de Graciano Ureña 861 Piso 8 ,Kevin Torres,entregado,,efectivo,26.75,3.62,30.37
+2905,2026-05-07,22:44,Ágata Baquero Trillo,0973682050,Avenida de Régulo Amat 29 Puerta 8 ,Kevin Torres,entregado,,tarjeta,65.5,3.65,69.15
+2906,2026-01-22,20:53,Calisto Luján Bayón,0965058714,Via Imelda Ferrando 32,Kevin Torres,entregado,,tarjeta,42.0,1.9,43.9
+2907,2026-01-19,18:41,Carmelita Moll,0979089843,C. Nicanor Bartolomé 738 Apt. 07 ,Kevin Torres,cancelado,Tiempo de espera excesivo,transferencia,27.0,2.92,29.92
+2908,2026-05-20,23:01,Mario Sevillano Carballo,0938694842,Via de Fátima Duque 2,Sofia Lara,en_camino,,transferencia,54.5,3.23,57.73
+2909,2026-05-12,18:40,Fernanda Lledó Higueras,0988707152,Via Agustina Sandoval 61,Pedro Gomez,entregado,,qr,29.5,2.63,32.13
+2910,2026-04-25,16:30,Remedios Castro Campillo,0919177987,C. de Herberto Saldaña 10,Kevin Torres,entregado,,tarjeta,49.0,2.45,51.45
+2911,2026-04-22,18:31,Irene Fonseca Maldonado,0970858062,Via Miguela Heras 15,Carlos Vera,cancelado,Cliente no respondió,transferencia,61.0,2.94,63.94
+2912,2026-01-14,21:17,Matilde Mena Palma,0990012482,Acceso de Marciano Atienza 81,Carlos Vera,preparando,,transferencia,71.5,3.21,74.71
+2913,2026-04-06,14:16,Rocío Quintana López,0928946338,Glorieta de Jose Angel Romero 95,Luis Mendoza,entregado,,efectivo,95.5,3.1,98.6
+2914,2026-03-29,16:10,Alonso Camps,0956292693,C. de Angelita Marti 2 Piso 3 ,Carlos Vera,entregado,,tarjeta,61.5,3.78,65.28
+2915,2026-03-29,18:38,Reina Torrecilla-Heredia,0950784685,Pasaje Lucila Perez 81 Piso 4 ,Juan Perez,cancelado,Tiempo de espera excesivo,transferencia,79.5,2.48,81.98
+2916,2026-05-05,22:43,Osvaldo Andrés Jódar,0989117972,Cañada Américo Agustí 98,Juan Perez,entregado,,tarjeta,126.25,1.8,128.05
+2917,2026-05-14,23:45,Lucila Marqués Perez,0936415471,Cuesta de Gil Jara 48,Sofia Lara,entregado,,transferencia,20.25,3.6,23.85
+2918,2026-02-21,11:13,Galo Guardiola Neira,0967500942,Cañada Jose Manuel Martin 24 Puerta 1 ,Carlos Vera,cancelado,,transferencia,67.5,1.74,69.24
+2919,2026-01-23,10:49,Lucila Huguet Mercader,0992704523,Vial de Balduino Gimenez 48,Luis Mendoza,entregado,,transferencia,102.0,2.9,104.9
+2920,2026-04-13,12:56,Elena Cifuentes Núñez,0998678744,Plaza de Paula Viñas 5 Apt. 95 ,Pedro Gomez,entregado,,tarjeta,41.5,3.66,45.16
+2921,2026-05-07,21:21,Leocadia Oliva,0959428249,Glorieta Elías Jara 70 Piso 1 ,Juan Perez,entregado,,efectivo,64.5,3.91,68.41
+2922,2026-04-20,15:01,Porfirio Jacinto Alemany Salas,0945393132,Pasaje de Ascensión Lozano 8,Carlos Vera,entregado,,efectivo,18.5,1.89,20.39
+2923,2026-03-25,23:20,Florina Pagès Ugarte,0983682144,Alameda de Isaías Baró 12,Sofia Lara,entregado,,qr,24.0,2.7,26.7
+2924,2026-04-09,19:39,María Belén Cañas Santana,0946202582,Callejón Valeria Rodriguez 25 Piso 6 ,Sofia Lara,en_camino,,transferencia,75.0,3.3,78.3
+2925,2026-02-23,11:33,Clementina del Montserrat,0912392049,Calle de Cecilia Azorin 34,Juan Perez,entregado,,efectivo,34.0,1.83,35.83
+2926,2026-04-07,21:00,Olga Ponce Clemente,0927681722,Cuesta de Julio Velasco 5,Sofia Lara,preparando,,qr,123.25,1.56,124.81
+2927,2026-04-29,15:16,Cleto Díez Carnero,0990529187,Vial Luna Palma 23 Puerta 0 ,Kevin Torres,cancelado,Tiempo de espera excesivo,tarjeta,53.5,1.89,55.39
+2928,2026-01-27,16:03,Nando Cerdá Ribas,0917337399,Pasaje Luisina Ramón 87,Pedro Gomez,entregado,,efectivo,42.25,2.67,44.92
+2929,2026-03-25,12:11,Primitivo Ruben Cobos Cabo,0914388232,C. de Fabián Álvarez 14 Puerta 7 ,Sofia Lara,entregado,,transferencia,87.5,3.63,91.13
+2930,2026-03-04,22:36,Brígida Atienza Arteaga,0973264309,Vial de Isabel Novoa 47 Puerta 6 ,Sofia Lara,preparando,,transferencia,108.25,2.66,110.91
+2931,2026-03-06,19:51,Vilma Cantón Frías,0929271205,Pasaje Dorotea Quero 70 Piso 2 ,Pedro Gomez,en_camino,,qr,72.5,2.6,75.1
+2932,2026-05-15,17:46,Ricardo Gámez Gámez,0912560832,Paseo Jose Larrañaga 6,Juan Perez,entregado,,efectivo,59.0,1.87,60.87
+2933,2026-03-09,22:35,Sebastián de Jurado,0958523860,Urbanización de Eligia Barriga 1 Apt. 97 ,Juan Perez,entregado,,tarjeta,76.0,3.23,79.23
+2934,2026-01-05,14:19,Sancho Pedraza,0923910292,Via de Alejandra Moll 5 Puerta 3 ,Carlos Vera,entregado,,transferencia,35.5,2.37,37.87
+2935,2026-01-07,11:19,Marcelo Pereira,0909671397,C. de Candela Cepeda 15,Juan Perez,entregado,,efectivo,37.0,3.56,40.56
+2936,2026-02-07,16:03,María Manuela Castells Gisbert,0976720191,Cuesta de Soledad Belmonte 75 Puerta 5 ,Juan Perez,entregado,,efectivo,26.0,3.67,29.67
+2937,2026-04-08,16:06,Luz Nogués,0925873393,Avenida de Gabriela Bautista 52 Apt. 57 ,Juan Perez,entregado,,transferencia,100.5,1.58,102.08
+2938,2026-02-19,16:24,Nydia Collado-Lobo,0940868250,Paseo Ibán Iñiguez 30,Luis Mendoza,entregado,,transferencia,109.25,1.75,111.0
+2939,2026-02-04,12:38,Vanesa Solera-Gallo,0956103995,Calle de Laura Barón 12,Pedro Gomez,entregado,,qr,36.5,3.62,40.12
+2940,2026-01-05,22:06,Araceli Bueno Guzman,0964230412,Cañada Gisela Salamanca 140 Piso 8 ,Juan Perez,entregado,,tarjeta,115.25,2.85,118.1
+2941,2026-05-04,10:27,Susana Mur Salcedo,0916690632,Glorieta de Emilio Quero 45 Piso 1 ,Pedro Gomez,entregado,,transferencia,91.25,1.65,92.9
+2942,2026-05-16,20:57,Luna Lupe Benítez Ochoa,0940301095,Via Adalberto Arellano 6,Kevin Torres,entregado,,qr,75.75,2.05,77.8
+2943,2026-04-26,15:27,Valero Merino-Ayllón,0955462347,Vial de Amada Alfonso 82 Piso 9 ,Juan Perez,preparando,,tarjeta,93.0,3.45,96.45
+2944,2026-03-06,17:27,Kike Valencia Granados,0981030683,Alameda Tomasa Terrón 40 Piso 2 ,Juan Perez,entregado,,qr,10.5,3.42,13.92
+2945,2026-04-13,14:48,José Manuel del Planas,0957129015,Alameda de Sandra Paniagua 52,Carlos Vera,en_camino,,efectivo,86.0,3.53,89.53
+2946,2026-04-29,11:12,Candela Nicolás Manjón,0904584743,Callejón de Carmela Cifuentes 52,Kevin Torres,entregado,,tarjeta,119.5,1.7,121.2
+2947,2026-01-30,21:12,Pascual Gutierrez Aguirre,0947031805,C. de Mirta Carvajal 831,Pedro Gomez,entregado,,tarjeta,95.5,2.57,98.07
+2948,2026-04-14,12:52,Vito de Zabala,0932700046,Pasaje Blanca Gallart 53 Apt. 00 ,Kevin Torres,cancelado,Pago rechazado,efectivo,40.75,1.66,42.41
+2949,2026-03-21,15:40,Guadalupe Llabrés Amigó,0997714004,Camino Roldán Nevado 1,Luis Mendoza,entregado,,tarjeta,5.5,1.63,7.13
+2950,2026-05-20,22:35,Victorino del Ruano,0915204998,Rambla Manuel Somoza 6 Piso 8 ,Juan Perez,entregado,,transferencia,98.75,3.99,102.74
+2951,2026-05-08,16:50,Leire Ramis-Tamayo,0966984166,Pasadizo de José Ferrer 637,Juan Perez,entregado,,tarjeta,103.75,3.21,106.96
+2952,2026-02-25,17:18,Amaro Frías-Mosquera,0989949919,Calle de Ramona Barbero 954,Kevin Torres,en_camino,,efectivo,70.75,1.96,72.71
+2953,2026-01-18,21:52,Mónica Riquelme Barrera,0908782116,Plaza Aránzazu Chico 90,Juan Perez,preparando,,tarjeta,10.5,2.04,12.54
+2954,2026-01-08,20:51,Lucila Gallart Ayllón,0999898972,Avenida Calixta Acero 56,Juan Perez,entregado,,efectivo,84.75,3.25,88.0
+2955,2026-04-24,10:46,Rosendo Alberto Cuadrado,0922175883,Cañada de Carmelo Cuadrado 557,Luis Mendoza,preparando,,qr,106.75,2.26,109.01
+2956,2026-05-10,15:28,Edu Soler Gonzalez,0923691496,Camino Primitiva Fernandez 246 Piso 2 ,Juan Perez,en_camino,,efectivo,108.0,3.17,111.17
+2957,2026-02-10,18:57,Albano Ródenas Peña,0997040953,Cañada Salvador Cuervo 31 Puerta 0 ,Carlos Vera,entregado,,efectivo,104.75,3.38,108.13
+2958,2026-03-08,22:05,Natalia Carlota Pelayo Amor,0948835651,Pasadizo de Adelina Campo 563,Kevin Torres,cancelado,Tiempo de espera excesivo,qr,107.0,1.94,108.94
+2959,2026-02-16,14:40,Ariadna Calderon Pombo,0996047842,Ronda Casemiro Ortega 62,Juan Perez,entregado,,qr,61.75,2.16,63.91
+2960,2026-01-03,12:35,Victor Díez Cordero,0920893486,Pasaje de Baltasar Lerma 8 Puerta 5 ,Luis Mendoza,entregado,,tarjeta,94.25,2.86,97.11
+2961,2026-01-11,16:08,Paco Segismundo Sanchez Robles,0911413193,Rambla de Guadalupe Palomo 223 Piso 3 ,Sofia Lara,en_camino,,tarjeta,111.25,1.56,112.81
+2962,2026-02-22,21:26,Mónica Luisina Español Castelló,0930458816,Calle de Fulgencio Vila 47,Sofia Lara,entregado,,efectivo,29.0,2.35,31.35
+2963,2026-02-12,15:58,Celso Diego-Larrea,0903440966,Via Simón Coll 85 Apt. 99 ,Juan Perez,en_camino,,qr,56.5,2.57,59.07
+2964,2026-05-04,21:04,Trini Ruperta Barranco Anglada,0980880678,Avenida Cándida Coloma 44 Apt. 87 ,Pedro Gomez,cancelado,,transferencia,51.75,2.93,54.68
+2965,2026-01-21,17:17,Sofía Noemí Esteve Maldonado,0992664869,Pasaje Cintia Lopez 27 Puerta 2 ,Carlos Vera,entregado,,tarjeta,5.5,3.6,9.1
+2966,2026-04-12,21:39,Gala Tomé Ramírez,0994501192,Plaza Matías Delgado 97,Carlos Vera,entregado,,tarjeta,49.5,2.32,51.82
+2967,2026-01-15,23:43,Emilio Alvarado,0971603988,Via Atilio Osorio 444 Piso 3 ,Kevin Torres,cancelado,Cliente no respondió,qr,50.5,1.78,52.28
+2968,2026-03-22,13:26,Cristian Martínez Peinado,0990670009,Via Lupe Acero 71 Piso 8 ,Carlos Vera,en_camino,,transferencia,66.0,2.32,68.32
+2969,2026-02-04,14:33,Segismundo Cabrera Ramirez,0989667605,Avenida Melchor Gutiérrez 56,Kevin Torres,en_camino,,transferencia,100.25,3.66,103.91
+2970,2026-02-11,10:52,Merche Barreda Mir,0909745338,Glorieta de Rocío Bastida 757 Apt. 22 ,Luis Mendoza,cancelado,,qr,71.5,2.84,74.34
+2971,2026-02-03,13:54,Emperatriz Díaz Goicoechea,0954016599,Vial Espiridión Amores 7 Puerta 8 ,Sofia Lara,cancelado,Cliente no respondió,efectivo,44.25,3.43,47.68
+2972,2026-01-03,21:59,Sancho Plaza Viana,0927677462,Glorieta Emiliana Tejada 65,Sofia Lara,entregado,,efectivo,25.75,1.88,27.63
+2973,2026-04-10,10:06,Miguel Peláez-Soriano,0986008017,Paseo Sonia Carreras 430,Luis Mendoza,entregado,,qr,61.0,2.83,63.83
+2974,2026-05-04,21:31,Rómulo Taboada Benavente,0957047264,Urbanización de Anabel Luz 72 Piso 2 ,Pedro Gomez,en_camino,,qr,56.0,2.99,58.99
+2975,2026-01-20,12:46,Áurea Albina Morell Ibáñez,0975365968,Calle Candelas Ferrández 150 Puerta 5 ,Juan Perez,entregado,,qr,77.5,2.07,79.57
+2976,2026-03-31,23:40,María Teresa Barriga Fabra,0938545400,Cañada Marina Carreño 90 Apt. 95 ,Carlos Vera,entregado,,qr,64.25,2.89,67.14
+2977,2026-03-07,14:41,Artemio Tirado-Sureda,0974897917,Alameda Alejandra Carbonell 40 Puerta 3 ,Kevin Torres,entregado,,qr,35.0,1.89,36.89
+2978,2026-02-22,13:42,Lalo Arnaiz Pinedo,0988621750,Via Ricardo Pablo 22 Apt. 54 ,Carlos Vera,entregado,,efectivo,22.75,3.67,26.42
+2979,2026-01-18,19:50,Tania Merino Calleja,0930693588,Via Adrián Jerez 910 Puerta 7 ,Pedro Gomez,entregado,,transferencia,69.5,3.29,72.79
+2980,2026-02-28,15:54,Heriberto Moll Peñalver,0967784816,Rambla de Primitiva Páez 4 Apt. 22 ,Sofia Lara,entregado,,tarjeta,106.75,2.79,109.54
+2981,2026-03-13,14:16,Juana Cerro Mata,0951799378,Pasadizo de Eduardo Quevedo 834 Puerta 7 ,Juan Perez,preparando,,efectivo,71.0,3.55,74.55
+2982,2026-03-24,13:41,Moisés Palmer Galiano,0986999698,Glorieta de Adelardo Bejarano 5,Luis Mendoza,entregado,,tarjeta,71.25,3.15,74.4
+2983,2026-01-16,14:20,Leoncio Linares-Roura,0924630198,Rambla de Angelina Alonso 83,Carlos Vera,entregado,,qr,42.75,3.6,46.35
+2984,2026-03-06,12:17,Casemiro Camino Andres,0928339121,Acceso Leandra Tejero 95,Carlos Vera,entregado,,qr,59.25,2.98,62.23
+2985,2026-01-08,16:58,María José Aguiló,0901023200,Pasaje Angélica Castell 6 Apt. 74 ,Juan Perez,cancelado,Tiempo de espera excesivo,qr,114.0,1.86,115.86
+2986,2026-04-29,16:24,César Baños Carbonell,0987610814,Glorieta Adelaida Rius 37,Pedro Gomez,entregado,,transferencia,31.5,2.99,34.49
+2987,2026-04-09,22:05,Amanda Andrés-Andres,0919807468,Ronda Vicenta Criado 140 Puerta 0 ,Carlos Vera,entregado,,tarjeta,65.25,2.11,67.36
+2988,2026-02-19,15:19,Victor Manuel Ledesma Manrique,0905459671,Callejón de Bárbara Ariño 731,Sofia Lara,entregado,,efectivo,84.0,3.79,87.79
+2989,2026-01-12,16:27,Reina Peláez Gutiérrez,0911340785,Via de Violeta Vallejo 8 Piso 8 ,Juan Perez,en_camino,,qr,86.75,2.25,89.0
+2990,2026-03-10,22:39,Matilde Jódar-Miralles,0968999626,C. Haydée Zabaleta 48,Luis Mendoza,entregado,,qr,117.5,2.88,120.38
+2991,2026-01-04,18:14,Hipólito de Calatayud,0991505962,C. de Porfirio Baquero 36 Piso 2 ,Sofia Lara,entregado,,qr,141.75,2.71,144.46
+2992,2026-01-20,19:29,Adelaida Castell Borrell,0901265789,Acceso Áurea Murcia 62,Luis Mendoza,preparando,,tarjeta,7.5,2.09,9.59
+2993,2026-04-08,10:19,Nando Cabrera,0917774127,Ronda Leocadio Roda 87,Sofia Lara,en_camino,,qr,117.75,2.29,120.04
+2994,2026-02-17,22:04,Arsenio Ortiz Tomé,0997589170,Cuesta de Carlos Cerro 799,Carlos Vera,entregado,,transferencia,78.75,1.91,80.66
+2995,2026-04-04,14:58,Amada Sánchez-Cañete,0992257090,Callejón Otilia Vicens 40 Piso 5 ,Carlos Vera,entregado,,efectivo,109.5,1.51,111.01
+2996,2026-01-17,20:25,Prudencio Salvador Noriega Bejarano,0947282895,Plaza de Perla Mínguez 48 Piso 7 ,Carlos Vera,entregado,,transferencia,48.25,3.57,51.82
+2997,2026-01-02,10:05,Charo de Valbuena,0985071058,Paseo Eli Cabello 52,Carlos Vera,entregado,,efectivo,71.0,2.47,73.47
+2998,2026-01-24,11:36,Prudencio Mohamed Larrañaga Espinosa,0911526105,Alameda de Aroa Moreno 9,Pedro Gomez,entregado,,qr,6.0,3.61,9.61
+2999,2026-01-14,23:36,África Valentina Cepeda Carretero,0969500741,Callejón Conrado Jara 66 Puerta 2 ,Luis Mendoza,entregado,,transferencia,37.0,1.68,38.68
